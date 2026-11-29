@@ -44,7 +44,8 @@ class RegularInflectionFallbackLookup:
     def __getitem__(self, tags):
         if tags in self.inflection_for_tags:
             return self.inflection_for_tags[tags]
-        elif tags in self.lemma_for_tags:
+        elif (tags in self.lemma_for_tags and 
+              tags.get('noun-form', 'lexical') not in set('personal interrogative demonstrative'.split())):
             lemma = self.lemma_for_tags[tags]
             patterns = self.patterns_for_tags[tags] if tags in self.patterns_for_tags else []
             for pattern, representative, replaced in patterns:
