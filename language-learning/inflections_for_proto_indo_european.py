@@ -145,7 +145,7 @@ foreign_termaxis_to_terms = {
         degree :  positive comparative
     '''),
     **parse_any.token_to_tokens('''
-        verb : be become carry leave work do ask stretch know sit protect be-red set-down want-to-see renew say point-out
+        verb : be become carry leave work do ask stretch know set protect be-red set-down want-to-see renew say point-out
         noun : man mare animal enemy seed father water cow sea fight cloud stone woman brother sister
         adjective: young old upset
     '''),

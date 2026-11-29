@@ -288,15 +288,15 @@ be	active	3	dual	h₁stés	h₁stā́m	h₁stā́m	h₁ésetes	h₁sih₁tā́m
 be	active	1	plural	h₁smós	h₁smé	—	h₁ésomos	h₁sih₁mé		
 be	active	2	plural	h₁sté	h₁sté	h₁sté	h₁ésete	h₁sih₁té		
 be	active	3	plural	h₁sénti	h₁sént	h₁séntu	h₁ésonti	h₁sih₁ént		
-become	active	1	singular	*bʰúHm̥ 	—	— 	*bʰúHoh₂ 	*bʰúHyeh₁m̥		
-become	active	2	singular	*bʰúHs 	—	*bʰúH, *bʰúHdʰi 	*bʰúHesi 	*bʰúHyeh₁s		
-become	active	3	singular	*bʰúHt 	—	*bʰúHtu 	*bʰúHeti 	*bʰúHyeh₁t		
-become	active	1	dual	*bʰúHwe 	—	— 	*bʰúHowos 	*bʰúHih₁we		
-become	active	2	dual	*bʰúHtom 	—	*bʰúHtom 	*bʰúHetes 	*bʰúHih₁tom		
-become	active	3	dual	*bʰúHtām 	—	*bʰúHtām 	*bʰúHetes 	*bʰúHih₁tām		
-become	active	1	plural	*bʰúHme 	—	— 	*bʰúHomos 	*bʰúHih₁me		
-become	active	2	plural	*bʰúHte 	—	*bʰúHte 	*bʰúHete 	*bʰúHih₁te		
-become	active	3	plural	*bʰúHn̥t 	—	*bʰúHn̥tu 	*bʰúHonti 	*bʰúHih₁n̥t 		
+become	active	1	singular	bʰúHm̥ 	—	— 	bʰúHoh₂ 	bʰúHyeh₁m̥		
+become	active	2	singular	bʰúHs 	—	bʰúH, bʰúHdʰi 	bʰúHesi 	bʰúHyeh₁s		
+become	active	3	singular	bʰúHt 	—	bʰúHtu 	bʰúHeti 	bʰúHyeh₁t		
+become	active	1	dual	bʰúHwe 	—	— 	bʰúHowos 	bʰúHih₁we		
+become	active	2	dual	bʰúHtom 	—	bʰúHtom 	bʰúHetes 	bʰúHih₁tom		
+become	active	3	dual	bʰúHtām 	—	bʰúHtām 	bʰúHetes 	bʰúHih₁tām		
+become	active	1	plural	bʰúHme 	—	— 	bʰúHomos 	bʰúHih₁me		
+become	active	2	plural	bʰúHte 	—	bʰúHte 	bʰúHete 	bʰúHih₁te		
+become	active	3	plural	bʰúHn̥t 	—	bʰúHn̥tu 	bʰúHonti 	bʰúHih₁n̥t 		
 leave	active	1	singular	léykʷm̥	❔	—	léykʷoh₂	likʷyéh₁m̥		
 leave	active	2	singular	léykʷs	❔	léykʷ, likʷdʰí	léykʷesi	likʷyéh₁s		
 leave	active	3	singular	léykʷt	❔	léykʷtu	léykʷeti	likʷyéh₁t		
@@ -396,24 +396,24 @@ know	active	3	dual	❔	❔	widtā́m	wéydetes	widih₁tā́m
 know	active	1	plural	widmé	❔	—	wéydomos	widih₁mé		
 know	active	2	plural	widé	❔	widté	wéydete	widih₁té		
 know	active	3	plural	widḗr	❔	widéntu	wéydonti	widih₁ént		
-sit	active	1	singular	sédm̥ 	❔	— 	sédoh₂ 	sdyéh₁m̥		
-sit	active	2	singular	séds 	❔	séd, sddʰí 	sédesi 	sdyéh₁s		
-sit	active	3	singular	sédt 	❔	sédtu 	sédeti 	sdyéh₁t		
-sit	active	1	dual	sdwé 	❔	— 	sédowos 	sdih₁wé		
-sit	active	2	dual	sdtóm 	❔	sdtóm 	sédetes 	sdih₁tóm		
-sit	active	3	dual	sdtā́m 	❔	sdtā́m 	sédetes 	sdih₁tā́m		
-sit	active	1	plural	sdmé 	❔	— 	sédomos 	sdih₁mé		
-sit	active	2	plural	sdté 	❔	sdté 	sédete 	sdih₁té		
-sit	active	3	plural	sdént 	❔	sdéntu 	sédonti 	sdih₁ént 		
-sit	middle	1	singular	sdh₂é 	❔	— 	sédoh₂er 	sdih₁h₂é		
-sit	middle	2	singular	sdth₂é 	❔	sdsó 	sédeth₂er 	sdih₁th₂é		
-sit	middle	3	singular	sdtó, sdó 	❔	❔	sédetor 	sdih₁tó, sdih₁ó		
-sit	middle	1	dual	sdwédʰh₂ 	❔	— 	sédowosdʰh₂ 	sdih₁wédʰh₂		
-sit	middle	2	dual	❔	❔	❔	❔	❔		
-sit	middle	3	dual	❔	❔	❔	❔	❔		
-sit	middle	1	plural	sdmédʰh₂ 	❔	— 	sédomosdʰh₂ 	sdih₁médʰh₂		
-sit	middle	2	plural	sddʰh₂wé 	❔	sddʰh₂wé 	sédedʰh₂we 	sdih₁dʰh₂wé		
-sit	middle	3	plural	sdn̥tó, sdró 	❔	❔	sédontor 	sdih₁ró 		
+set	active	1	singular	sodéyoh₂ 	sodéyom 	— 	sodéyōh₂ 	sodéyoyh₁m̥		
+set	active	2	singular	sodéyesi 	sodéyes 	sodéye 	sodéyēsi 	sodéyoys		
+set	active	3	singular	sodéyeti 	sodéyet 	sodéyetu 	sodéyēti 	sodéyoyt		
+set	active	1	dual	sodéyowos 	sodéyowe 	— 	sodéyōwos 	sodéyoywe		
+set	active	2	dual	sodéyetes 	sodéyetom 	sodéyetom 	sodéyētes 	sodéyoytom		
+set	active	3	dual	sodéyetes 	sodéyetām 	sodéyetām 	sodéyētes 	sodéyoytām		
+set	active	1	plural	sodéyomos 	sodéyome 	— 	sodéyōmos 	sodéyoyme		
+set	active	2	plural	sodéyete 	sodéyete 	sodéyete 	sodéyēte 	sodéyoyte		
+set	active	3	plural	sodéyonti 	sodéyont 	sodéyontu 	sodéyōnti 	sodéyoyh₁n̥t 		
+set	middle	1	singular	sodéyoh₂er 	sodéyoh₂e 	— 	sodéyōh₂er 	sodéyoyh₂e		
+set	middle	2	singular	sodéyeth₂er 	sodéyeth₂e 	sodéyeso 	sodéyēth₂er 	sodéyoyth₂e		
+set	middle	3	singular	sodéyetor 	sodéyeto 	❔	sodéyētor 	sodéyoyto, sodéyoyh₁o		
+set	middle	1	dual	sodéyowosdʰh₂ 	sodéyowedʰh₂ 	— 	sodéyōwosdʰh₂ 	sodéyoywedʰh₂		
+set	middle	2	dual	❔	❔	❔	❔	❔		
+set	middle	3	dual	❔	❔	❔	❔	❔		
+set	middle	1	plural	sodéyomosdʰh₂ 	sodéyomedʰh₂ 	— 	sodéyōmosdʰh₂ 	sodéyoymedʰh₂		
+set	middle	2	plural	sodéyedʰh₂we 	sodéyedʰh₂we 	sodéyedʰh₂we 	sodéyēdʰh₂we 	sodéyoydʰh₂we		
+set	middle	3	plural	sodéyontor 	sodéyonto 	❔	sodéyōntor 	sodéyoyro 		
 protect	active	1	singular	h₂léksoh₂	h₂léksom	—	h₂léksōh₂	h₂léksoyh₁m̥		
 protect	active	2	singular	h₂léksesi	h₂lékses	h₂lékse	h₂léksēsi	h₂léksoys		
 protect	active	3	singular	h₂lékseti	h₂lékset	h₂léksetu	h₂léksēti	h₂léksoyt		
