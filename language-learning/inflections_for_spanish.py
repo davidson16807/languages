@@ -538,7 +538,7 @@ write('flashcards/romance/spanish/pronoun-possessives.html',
                * possessor_pronoun_traversal)
               & possessor_possession_whitelist)
              * constant['exclusive-possessor']  
-             * constant['familiar-possessor']
+             * axis['possessor-formality']
             )
             & noun_template_whitelist
         ),
