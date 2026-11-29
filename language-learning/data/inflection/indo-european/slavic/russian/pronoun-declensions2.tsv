@@ -1,0 +1,32 @@
+*	*	*	singular	singular	plural	plural	reflexive	reflexive	# this file is intended as an eventual replacement to pronoun-declensions.tsv
+*	*	*	latin	cyrillic	latin	cyrillic	latin	cyrillic	
+nominative	1-possessor		ja 	я	my 	мы	—	—	
+nominative	2-possessor		ty 	ты	vy 	вы	—	—	
+nominative	3-possessor	masculine	on 	он	oní	они́ᴬ	—	—	
+nominative	3-possessor	neuter	onó 	оно́	oní	они́ᴬ	—	—	
+nominative	3-possessor	feminine	oná	она́	oní	они́ᴬ	—	—	
+genitive	1-possessor		menjá 	меня́	nas 	нас	sebjá	себя́	
+genitive	2-possessor		tebjá 	тебя́	vas 	вас	sebjá	себя́	
+genitive	3-possessor	masculine	jevó, nevó 	его́, него́	ix, nix	их, них	sebjá	себя́	
+genitive	3-possessor	neuter	jevó, nevó 	его́, него́	ix, nix	их, них	sebjá	себя́	
+genitive	3-possessor	feminine	jejó, nejó	еёᴬ, неёᴬ	ix, nix	их, них	sebjá	себя́	
+dative	1-possessor		mne 	мне	nam 	нам	sebé	себе́	
+dative	2-possessor		tebé 	тебе́	vam 	вам	sebé	себе́	
+dative	3-possessor	masculine	jemú, nemú 	ему́, нему́	im, nim	им, ним	sebé	себе́	
+dative	3-possessor	neuter	jemú, nemú 	ему́, нему́	im, nim	им, ним	sebé	себе́	
+dative	3-possessor	feminine	jej, nej	ей, ней	im, nim	им, ним	sebé	себе́	
+accusative	1-possessor		menjá 	меня́	nas 	нас	sebjá	себя́	
+accusative	2-possessor		tebjá 	тебя́	vas 	вас	sebjá	себя́	
+accusative	3-possessor	masculine	jevó, nevó 	его́, него́	ix, nix	их, них	sebjá	себя́	
+accusative	3-possessor	neuter	jevó, nevó 	его́, него́	ix, nix	их, них	sebjá	себя́	
+accusative	3-possessor	feminine	jejó, nejó	её, неё	ix, nix	их, них	sebjá	себя́	
+instrumental	1-possessor		mnoj, mnóju 	мной, мно́юᴰᴾ	námi 	на́ми	sobój, sobóju	собо́й, собо́юᴰᴾ	
+instrumental	2-possessor		tobój, tobóju 	тобо́й, тобо́юᴰᴾ	vámi 	ва́ми	sobój, sobóju	собо́й, собо́юᴰᴾ	
+instrumental	3-possessor	masculine	im, nim 	им, ним	ími, ními	и́ми, ни́ми	sobój, sobóju	собо́й, собо́юᴰᴾ	
+instrumental	3-possessor	neuter	im, nim 	им, ним	ími, ními	и́ми, ни́ми	sobój, sobóju	собо́й, собо́юᴰᴾ	
+instrumental	3-possessor	feminine	jej, nej, jéju, néju	ей, ней, е́юᴰᴾ, не́ю ᴰᴾ	ími, ními	и́ми, ни́ми	sobój, sobóju	собо́й, собо́юᴰᴾ	
+prepositional	1-possessor		mne 	мне	nas 	нас	sebé 	себе́	
+prepositional	2-possessor		tebé 	тебе́	vas 	вас	sebé 	себе́	
+prepositional	3-possessor	masculine	njom 	нём	nix 	них	sebé 	себе́	
+prepositional	3-possessor	neuter	njom 	нём	nix 	них	sebé 	себе́	
+prepositional	3-possessor	feminine	nej 	ней	nix 	них	sebé 	себе́	

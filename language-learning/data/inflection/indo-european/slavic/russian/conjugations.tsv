@@ -1542,27 +1542,27 @@ convey	finite	indicative	2	plural	во́зите	vózite	во́зите	vózite
 convey	finite	indicative	3	plural	во́зят	vózjat	во́зят	vózjat		
 convey	finite	imperative	2	singular	вози́	vozí				
 convey	finite	imperative	2	plural	вози́те	vozíte 				
-convey	finite	indicative	masculine	singular	вози́л	vozíl				
-convey	finite	indicative	feminine	singular	вози́ла	vozíla				
-convey	finite	indicative	neuter	singular	вози́ло	vozílo 				
-convey	finite	indicative	masculine	plural	вози́ли	vozíli 				
-convey	finite	indicative	feminine	plural	вози́ли	vozíli 				
-convey	finite	indicative	neuter	plural	вози́ли	vozíli 				
+convey	finite	indicative	masculine	singular					вози́л	vozíl
+convey	finite	indicative	feminine	singular					вози́ла	vozíla
+convey	finite	indicative	neuter	singular					вози́ло	vozílo 
+convey	finite	indicative	masculine	plural					вози́ли	vozíli 
+convey	finite	indicative	feminine	plural					вози́ли	vozíli 
+convey	finite	indicative	neuter	plural					вози́ли	vozíli 
 forgive	infinitive				прости́ть	prostítʹ 				
 forgive	participle		active		—	—			прости́вший	prostívšij
 forgive	participle		passive		—	—			прощённый	proščónnyj
 forgive	participle		adverbial		—	—			прости́в, прости́вши	prostív, prostívši
-forgive	finite	indicative	1	singular	—	—			прощу́	proščú
-forgive	finite	indicative	2	singular	—	—			прости́шь	prostíšʹ
-forgive	finite	indicative	3	singular	—	—			прости́т	prostít
-forgive	finite	indicative	1	plural	—	—			прости́м	prostím
-forgive	finite	indicative	2	plural	—	—			прости́те	prostíte
-forgive	finite	indicative	3	plural	—	—			простя́т	prostját 
+forgive	finite	indicative	1	singular	—	—	прощу́	proščú		
+forgive	finite	indicative	2	singular	—	—	прости́шь	prostíšʹ		
+forgive	finite	indicative	3	singular	—	—	прости́т	prostít		
+forgive	finite	indicative	1	plural	—	—	прости́м	prostím		
+forgive	finite	indicative	2	plural	—	—	прости́те	prostíte		
+forgive	finite	indicative	3	plural	—	—	простя́т	prostját 		
 forgive	finite	imperative	2	singular	прости́	prostí				
 forgive	finite	imperative	2	plural	прости́те	prostíte 				
-forgive	finite	indicative	masculine	singular	прости́л	prostíl				
-forgive	finite	indicative	feminine	singular	прости́ла	prostíla				
-forgive	finite	indicative	neuter	singular	прости́ло	prostílo 				
-forgive	finite	indicative	masculine	plural	прости́ли	prostíli 				
-forgive	finite	indicative	feminine	plural	прости́ли	prostíli 				
-forgive	finite	indicative	neuter	plural	прости́ли	prostíli 				
+forgive	finite	indicative	masculine	singular					прости́л	prostíl
+forgive	finite	indicative	feminine	singular					прости́ла	prostíla
+forgive	finite	indicative	neuter	singular					прости́ло	prostílo 
+forgive	finite	indicative	masculine	plural					прости́ли	prostíli 
+forgive	finite	indicative	feminine	plural					прости́ли	prostíli 
+forgive	finite	indicative	neuter	plural					прости́ли	prostíli 
