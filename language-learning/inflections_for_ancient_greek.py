@@ -23,6 +23,7 @@ from tools.terms import (
     conjugation_population, declension_population, 
     case_usage_annotation, mood_usage_annotation, aspect_usage_annotation,
     case_usage_population, mood_usage_population, aspect_usage_population,
+    noun_gender_annotation, noun_gender_population,
     termaxis_to_terms,
     tag_defaults, 
     parse_any,
@@ -465,116 +466,10 @@ gender_agreement_traversal = parse.tokenpath(
     neuter     animal
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender',
-    '''
-    animal     neuter
-    attention  feminine
-    bird       masculine
-    bird       feminine
-    boat       feminine
-    book       neuter
-    bug        neuter
-    dog        masculine
-    dog        feminine
-    door       feminine
-    clothing   feminine
-    daughter   feminine
-    drum       neuter
-    enemy      masculine
-    fire       neuter
-    food       neuter
-    gift       neuter
-    glass      feminine
-    guard      masculine
-    horse      masculine
-    horse      feminine
-    house      masculine
-    livestock  neuter
-    love       feminine
-    idea       feminine
-    man        masculine
-    money      neuter
-    monster    neuter
-    name       neuter
-    name       feminine
-    rock       masculine
-    rock       feminine
-    rock       neuter
-    rope       feminine
-    size       neuter
-    son        masculine
-    sound      masculine
-    warmth     feminine
-    water      neuter
-    way        feminine
-    wind       masculine
-    window     feminine
-    woman      feminine
-    work       neuter
-
-    young-man  neuter
-    soldier    masculine
-    polity     masculine
-    village    feminine
-    village    neuter
-    person     feminine
-    street     masculine
-    street     feminine
-    hero       neuter
-    fish       masculine
-    oak        masculine
-    city       feminine
-    axe        feminine
-    town       masculine
-    town       neuter
-    master     neuter
-    old-woman  masculine
-    cow        feminine
-    echo       masculine
-    echo       feminine
-    Clio       feminine
-    Clio       masculine
-    crow       feminine
-    vulture    masculine
-    rug        masculine
-    giant      masculine
-    tooth      masculine
-    old-man    masculine
-    property   masculine
-    Greek      neuter
-    winter     masculine
-    Titan      masculine
-    light-ray  masculine
-    shepherd   feminine
-    guide      masculine
-    neighbor   masculine
-    ichor      masculine
-    ichor      feminine
-    chaff      masculine
-    orator     masculine
-    father     masculine
-    Demeter    masculine
-    Socrates   feminine
-    Socrates   masculine
-    Socrates   neuter
-    Pericles   masculine
-    arrow      masculine
-    shame      neuter
-    Ares       feminine
-    Thales     masculine
-    Oedipus    masculine
-    Apollo     masculine
-    knee       masculine
-    wood       neuter
-    Zeus       neuter
-    Zeus       feminine
-    liver      masculine
-    ship       neuter
-    ear        feminine
-    hand       neuter
-    '''
+gender_noun_whitelist = (
+    noun_gender_population.index(
+        noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/greek/attic/genders.tsv')))
 )
 
 possession_traversal = parse.tokenpath(

@@ -431,6 +431,7 @@ template_verb_annotation = CellAnnotation(
 template_dummy_annotation = RowAnnotation('flag subjectivity verb voice valency dummy-motion dummy-role dummy-subjectivity dummy-definiteness dummy-noun'.split())
 template_tree_annotation = RowAnnotation('flag valency subjectivity tree'.split())
 noun_template_annotation = RowAnnotation('noun template'.split())
+noun_gender_annotation = RowAnnotation('noun gender'.split())
 # adjectives are indexed by 'noun' within tables of agreements, so they use the `noun_lemma_*` annotation and population
 verb_lemma_annotation = RowAnnotation('verb lemma'.split())
 noun_lemma_annotation = RowAnnotation('noun lemma'.split())
@@ -446,6 +447,7 @@ noun_lemma_population = FlatLookupPopulation(DictLookup('noun lemmas', DictTuple
 emoji_noun_declensions_population = FlatLookupPopulation(DictLookup('declension-templates', DictTupleIndexing('valency subjectivity motion role'.split())), KeyEvaluation('inflection'))
 mood_population = FlatLookupPopulation(DictLookup('mood', DictTupleIndexing('mood column'.split())), KeyEvaluation('inflection'))
 noun_template_population = DictSetPopulation(DictSet('noun-template', DictTupleIndexing('noun template'.split()), set()))
+noun_gender_population = DictSetPopulation(DictSet('noun-gender', DictTupleIndexing('noun gender'.split()), set()))
 template_verb_population = DictSetPopulation(DictSet('template-verb', DictTupleIndexing('template role subjectivity valency verb'.split()), set()))
 template_tree_population = FlatLookupPopulation(DictLookup('template-tree', DictTupleIndexing('valency subjectivity'.split())), KeyEvaluation('tree'))
 template_dummy_population = FlatLookupPopulation(
