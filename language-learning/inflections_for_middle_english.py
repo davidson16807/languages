@@ -20,7 +20,7 @@ from tools.terms import (
     card_formatting,
     tsv_parsing,
     finite_annotation,
-    pronoun_annotation, lexical_noun_annotation, 
+    pronoun_annotation, lexical_noun_annotation, possessive_pronoun_annotation,
     conjugation_population, declension_population, 
     noun_lemma_population, noun_lemma_annotation, 
     verb_lemma_population, verb_lemma_annotation, 
@@ -106,8 +106,8 @@ foreign_language = Language(
                     tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/adjective-lemmas.tsv'))),
             NestedDictLookup(
                 declension_population.index([
-                    # *possessive_pronoun_annotation.annotate(
-                    #     tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/pronoun-possessives.tsv')),
+                    *possessive_pronoun_annotation.annotate(
+                        tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/pronoun-possessives.tsv')),
                     *lexical_noun_annotation.annotate(
                         tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/adjective-agreements.tsv')),
                 ])),
