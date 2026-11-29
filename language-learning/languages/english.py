@@ -274,13 +274,14 @@ class EnglishListSubstitution:
         subjectivity = memory['subjectivity']
         number = memory['number']
         noun = memory['noun']
+        noun_form = memory['noun-form']
         number_lookup = {
             'dual': 'two',
             'trial': 'three',
             'paucal': 'few',
             'superplural': 'lot of',
         }
-        if tree[-1] == 'hello':
+        if tree[-1] == 'hello' or noun_form == 'personal':
             return tree
         elif number in number_lookup: 
             if subjectivity=='addressee':
