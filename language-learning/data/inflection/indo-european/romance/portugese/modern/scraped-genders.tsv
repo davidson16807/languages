@@ -1,156 +1,224 @@
-focus	masculine
-focus	masculine
-focus	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-ball	feminine
-ball	feminine
-bridge	feminine
-sparrow	masculine
-sparrow	feminine
-sparrow	masculine
-swallow	feminine
-finch	masculine
-eagle	feminine
-swan	masculine
-goose	masculine
-goose	feminine
-chicken	masculine
-chicken	feminine
-dove	masculine
-dove	feminine
-pigeon	masculine
-pigeon	feminine
-crow	feminine
-crow	masculine
-chick	masculine
-child	masculine
-child	feminine
-child	feminine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-egg	masculine
-nest	masculine
-nest	masculine
-tree	feminine
-insect	masculine
-insect	masculine
-insect	masculine
-beetle	masculine
-beetle	masculine
-louse	masculine
-garment	feminine
-garment	feminine
-garment	feminine
-garment	masculine
-door	feminine
-fish	masculine
-forest	feminine
-forest	feminine
-forest	masculine
-forest	feminine
-gate	masculine
-gate	masculine
-glass	masculine
-hill	feminine
-hill	masculine
-log	feminine
-log	masculine
-money	masculine
-money	feminine
-money	masculine
-money	masculine
-money	masculine
-money	feminine
-coin	feminine
-coin	feminine
-wealth	feminine
-beast	feminine
-beast	feminine
-stone	feminine
-stone	feminine
-stone	feminine
-stone	feminine
-stone	masculine
-stone	masculine
-tool	masculine
-tool	feminine
-tool	masculine
-tool	feminine
-treasure	masculine
-treasure	masculine
-heat	masculine
-heat	masculine
-wind	masculine
-wolf	masculine
-wood	feminine
-wood	feminine
-worker	masculine
-worm	feminine
-worm	masculine
-language	masculine
-language	feminine
-town	feminine
-river	masculine
-river	masculine
-river	masculine
-summer	masculine
-summer	masculine
-spring	feminine
-autumn	masculine
-winter	masculine
-year	masculine
-year	masculine
-year	masculine
-day	masculine
-day	masculine
-day	masculine
-day	masculine
-moon	feminine
-moon	masculine
-moon	feminine
-sun	masculine
-planet	feminine
-planet	masculine
-planet	feminine
-planet	masculine
-planet	feminine
-planet	masculine
-star	feminine
-human	masculine
-human	masculine
-human	masculine
-mother	feminine
-father	masculine
-grandmother	feminine
-grandfather	masculine
-grandfather	masculine
-north	masculine
-north	masculine
-south	masculine
-east	masculine
-east	masculine
-east	masculine
-west	masculine
-west	masculine
-west	masculine
-west	feminine
-flamingo	masculine
-bee	feminine
-city	feminine
-shirt	feminine
-paternal-grandmother	feminine
-maternal-grandmother	feminine
-paternal-grandfather	masculine
-maternal-grandfather	masculine
-present	masculine
-present	feminine
-king	masculine
-metal	masculine
-night	feminine
+attention	atenção	feminine
+focus	foco	masculine
+focus	enfoque	masculine
+focus	concentração	feminine
+thought	pensamento	masculine
+thought	ideia	feminine
+thought	pensamento	masculine
+thought	ideia	feminine
+thought	pensamento	masculine
+thought	ideia	feminine
+ball	bola	feminine
+ball	bola	feminine
+bird	pássaro	masculine
+bird	ave	feminine
+bridge	ponte	feminine
+sparrow	pardal	masculine
+sparrow	escrevedeira	feminine
+sparrow	passarinho	masculine
+swallow	andorinha	feminine
+finch	fringilídeo	masculine
+eagle	águia	feminine
+swan	cisne	masculine
+goose	frango	masculine
+goose	galinha	feminine
+chicken	frango	masculine
+chicken	galinha	feminine
+dove	pombo	masculine
+dove	pomba	feminine
+pigeon	pombo	masculine
+pigeon	pomba	feminine
+crow	gralha-preta	feminine
+crow	corvo	masculine
+chick	filhote	masculine
+child	filho	masculine
+child	filha	feminine
+child	criança	feminine
+child	criança	feminine
+child	menino	masculine
+child	menina	feminine
+child	miúdo	masculine
+egg	ovo	masculine
+nest	ninho	masculine
+nest	ninho	masculine
+tree	árvore	feminine
+boat	barco	masculine
+boat	bote	masculine
+book	livro	masculine
+bug	hemíptero	masculine
+bug	bicho	masculine
+bug	bichinho	masculine
+insect	inseto	masculine
+insect	bichinho	masculine
+insect	inseto	masculine
+beetle	escaravelho	masculine
+beetle	besouro	masculine
+louse	piolho	masculine
+clothing	roupa	feminine
+clothing	veste	feminine
+clothing	vestimenta	feminine
+clothing	indumento	masculine
+clothing	traje	masculine
+garment	peça	feminine
+garment	roupa	feminine
+garment	veste	feminine
+garment	indumento	masculine
+dog	cão	masculine
+dog	cachorro	masculine
+dog	cão	masculine
+dog	cachorro	masculine
+door	porta	feminine
+drum	tambor	masculine
+enemy	inimigo	masculine
+enemy	inimiga	feminine
+fish	peixe	masculine
+fire	fogo	masculine
+fire	fogo	masculine
+fire	incêndio	masculine
+food	comida	feminine
+food	alimento	masculine
+food	alimento	masculine
+food	alimento	masculine
+forest	floresta	feminine
+forest	selva	feminine
+forest	bosque	masculine
+forest	mata	feminine
+gate	portão	masculine
+gate	portão	masculine
+gift	presente	masculine
+gift	prenda	feminine
+glass	vidro	masculine
+guard	guarda	masculine
+guard	guarda	feminine by seneuterse
+hill	colina	feminine
+hill	morro	masculine
+horse	cavalo	masculine
+horse	égua	feminine
+horse	equino	masculine
+house	casa	feminine
+house	casa	feminine
+house	casa	feminine
+log	tora	feminine
+log	cepo	masculine
+love	amor	masculine
+love	amar	masculine
+money	dinheiro	masculine
+money	grana	feminine
+money	dindim	masculine
+money	dinheiro	masculine
+money	dinheiro	masculine
+money	riqueza	feminine
+coin	moeda	feminine
+coin	prata	feminine
+wealth	riqueza	feminine
+monster	monstro	masculine
+beast	fera	feminine
+beast	besta	feminine
+name	nome	masculine
+rock	rocha	feminine
+rock	pedra	feminine
+stone	pedra	feminine
+stone	rocha	feminine
+stone	pedra	feminine
+stone	rocha	feminine
+stone	calhau	masculine
+stone	seixo	masculine
+rope	corda	feminine
+rope	corda	feminine
+tool	instrumento	masculine
+tool	ferramenta	feminine
+tool	instrumento	masculine
+tool	ferramenta	feminine
+treasure	tesouro	masculine
+treasure	tesouro	masculine
+warmth	calor	masculine
+heat	calor	masculine
+heat	calor	masculine
+water	água	feminine
+way	caminho	masculine
+way	via	feminine
+wind	vento	masculine
+wolf	lobo	masculine
+wood	madeira	feminine
+wood	madeira	feminine
+work	trabalho	masculine
+work	emprego	masculine
+worker	trabalhador	masculine
+worm	minhoca	feminine
+worm	verme	masculine
+language	idioma	masculine
+language	língua	feminine
+town	vila	feminine
+river	rio	masculine
+river	flume	masculine
+river	rio	masculine
+summer	verão	masculine
+summer	estio	masculine
+spring	primavera	feminine
+autumn	outono	masculine
+winter	inverno	masculine
+year	ano	masculine
+year	ano	masculine
+year	ano	masculine
+day	dia	masculine
+day	dia	masculine
+day	dia	masculine
+day	dia	masculine
+moon	lua	feminine
+moon	satélite	masculine
+moon	lua	feminine
+sun	sol	masculine
+planet	planeta	masculine
+planet	planeta	masculine
+planet	planeta	masculine
+star	estrela	feminine
+man	homem	masculine
+man	varão	masculine
+woman	mulher	feminine
+human	homem	masculine
+human	humano	masculine
+human	homem	masculine
+animal	animal	masculine
+animal	bicho	masculine
+animal	animal	masculine
+animal	bicho	masculine
+animal	animal	masculine
+animal	bicho	masculine
+livestock	gado	masculine
+livestock	pecuária	feminine
+son	filho	masculine
+daughter	filha	feminine
+mother	mãe	feminine
+father	pai	masculine
+brother	irmão	masculine
+brother	irmão	masculine
+sister	irmã	feminine
+grandmother	avó	feminine
+grandfather	avô	masculine
+grandfather	avoengo	masculine
+sound	som	masculine
+sound	som	masculine
+size	tamanho	masculine
+north	norte	masculine
+north	setentrião	masculine
+south	sul	masculine
+east	este	masculine
+east	leste	masculine
+east	oriente	masculine
+west	oeste	masculine
+west	ocidente	masculine
+west	poente	masculine
+flamingo	flamingo	masculine
+bee	abelha	feminine
+city	cidade	feminine
+shirt	camisa	feminine
+paternal-grandmother	avó	feminine
+maternal-grandmother	avó	feminine
+paternal-grandfather	avô	masculine
+maternal-grandfather	avô	masculine
+present	presente	masculine
+idea	ideia	feminine
+idea	ideia	feminine
+king	rei	masculine
+metal	metal	masculine
+night	noite	feminine

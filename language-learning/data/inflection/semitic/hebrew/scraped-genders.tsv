@@ -1,184 +1,181 @@
-attention	feminine
-attention	masculine
-thought	feminine
-thought	feminine
-thought	feminine
-ball	masculine
-ball	masculine
-bird	feminine
-bird	masculine
-bridge	masculine
-sparrow	masculine
-swallow	feminine
-finch	masculine
-eagle	masculine
-swan	masculine
-flamingo	masculine
-goose	masculine
-goose	feminine
-chicken	masculine
-chicken	feminine
-dove	feminine
-pigeon	feminine
-crow	masculine
-chick	masculine
-chick	masculine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-egg	feminine
-nest	masculine
-tree	masculine
-tree	masculine
-boat	feminine
-book	masculine
-bug	masculine
-bug	masculine
-insect	masculine
-beetle	feminine
-louse	feminine
-clothing	masculine
-garment	masculine
-dog	masculine
-door	feminine
-drum	masculine
-enemy	masculine
-enemy	masculine
-enemy	masculine
-fish	masculine
-fire	feminine
-fire	feminine
-fire	feminine
-food	masculine
-food	masculine
-forest	masculine
-gate	masculine
-gate	masculine
-gate	masculine
-gift	feminine
-gift	masculine
-glass	feminine
-glass	feminine
-guard	masculine
-guard	masculine
-hill	feminine
-hill	masculine
-horse	masculine
-house	masculine
-love	feminine
-metal	feminine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-coin	masculine
-wealth	masculine
-monster	feminine
-beast	feminine
-beast	feminine
-name	masculine
-other	masculine
-rock	masculine
-rock	feminine
-stone	feminine
-stone	feminine
-rope	masculine
-tool	masculine
-tool	masculine
-treasure	masculine
-treasure	masculine
-heat	masculine
-heat	feminine
-heat	masculine
-water	masculine pl
-way	feminine
-wind	masculine
-wind	feminine
-wolf	masculine
-wood	masculine
-wood	masculine
-work	feminine
-work	feminine
-worker	masculine
-worker	masculine
-worker	feminine
-worm	feminine
-worm	feminine
-language	feminine
-language	feminine
-town	feminine
-town	feminine
-river	masculine
-summer	masculine
-spring	masculine
-autumn	masculine
-winter	masculine
-year	feminine
-day	masculine
-day	feminine
-day	masculine
-day	feminine
-day	masculine
-moon	masculine
-moon	feminine
-moon	masculine
-sun	feminine
-sun	masculine
-planet	masculine
-planet	masculine
-planet	masculine
-star	masculine
-man	masculine
-man	masculine
-woman	feminine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-animal	masculine
-animal	feminine
-animal	masculine
-animal	feminine
-animal	masculine
-animal	feminine
-son	masculine
-daughter	feminine
-mother	feminine
-mother	feminine
-father	masculine
-brother	masculine
-brother	masculine
-sister	feminine
-grandmother	feminine
-grandmother	feminine
-grandfather	masculine
-grandfather	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-size	masculine
-north	masculine
-south	masculine
-south	masculine
-east	masculine
-east	masculine
-west	masculine
-west	masculine
-bee	feminine
-city	feminine
-shirt	feminine
-earth	feminine
-present	feminine
-idea	masculine
-idea	masculine
-king	masculine
-log	masculine
-night	masculine
-venus	masculine
+attention	קֶשֶׁב	masculine
+thought	מַחְשָׁבָה	feminine
+thought	מַחְשָׁבָה	feminine
+thought	מַחְשָׁבָה	feminine
+ball	כַּדּוּר	masculine
+ball	כַּדּוּר	masculine
+bird	ציפור / צִפּוֹר	feminine
+bird	עוֹף	masculine
+bridge	גֶּשֶׁר	masculine
+sparrow	דְּרוֹר	masculine
+swallow	סְנוּנִית	feminine
+finch	פֵּרוּשׁ	masculine
+eagle	עַיִט	masculine
+swan	בַּרְבּוּר	masculine
+flamingo	פְלָמִינְגּוֹ	masculine
+goose	תַּרְנְגוֹל	masculine
+goose	תרנגולת / תַּרְנְגֹלֶת	feminine
+chicken	תַּרְנְגוֹל	masculine
+chicken	תרנגולת / תַּרְנְגֹלֶת	feminine
+dove	יוֹנָה	feminine
+pigeon	יוֹנָה	feminine
+crow	עוֹרֵב / עֹרֵב	masculine
+chick	אֶפְרוֹחַ	masculine
+chick	גּוֹזָל	masculine
+child	יֶלֶד	masculine
+child	יַלְדָּה	feminine
+child	בֵּן	masculine
+child	בַּת	feminine
+child	יֶלֶד	masculine
+child	יַלְדָּה	feminine
+egg	בֵּיצָה	feminine
+nest	קֵן	masculine
+tree	עֵץ	masculine
+tree	אִילָן	masculine
+boat	סִירָה	feminine
+book	סֵפֶר	masculine
+bug	חֶרֶק	masculine
+bug	ג׳וּק	masculine
+insect	חֶרֶק	masculine
+beetle	חיפושית / חִפּוּשִׁית	feminine
+louse	כינה / כִּנָּה	feminine
+clothing	לְבוּשׁ	masculine
+garment	בֶּגֶד	masculine
+dog	כֶּלֶב	masculine
+door	דֶּלֶת	feminine
+drum	תוף / תֹּף	masculine
+enemy	אוֹיֵב	masculine
+enemy	שׂוֹנֵא	masculine
+enemy	צַר	masculine
+fish	דָּג	masculine
+fire	אֵשׁ	feminine
+fire	מְדוּרָה	feminine
+fire	שריפה / שְׂרֵפָה	feminine
+food	אוכל / אֹֽכֶל	masculine
+food	מָזוֹן	masculine
+forest	יַעַר	masculine
+gate	שַׁעַר	masculine
+gate	איבול / אִבּוּל	masculine
+gate	שַׁעַר	masculine
+gift	מַתָּנָה	feminine
+gift	שַׁי	masculine
+glass	זְכוּכִית	feminine
+glass	זְגוּגִית	feminine
+guard	מִשְׁמָר	masculine
+guard	שׁוֹמֵר	masculine
+hill	גִּבְעָה	feminine
+hill	תֵּל	masculine
+horse	סוּס	masculine
+house	בַּיִת	masculine
+love	אַהֲבָה	feminine
+metal	מַתֶּכֶת	feminine
+money	כֶּסֶף	masculine
+money	כֶּסֶף	masculine
+money	כֶּסֶף	masculine
+money	כֶּסֶף	masculine
+money	כֶּסֶף	masculine
+money	מָמוֹן	masculine
+money	עושר / עֹשֶׁר	masculine
+coin	מַטְבֵּעַ	masculine
+wealth	עושר / עֹשֶׁר	masculine
+monster	מִפְלֶצֶת	feminine
+beast	חַיָּה	feminine
+beast	בְּהֵמָה	feminine
+name	שֵׁם	masculine
+other	אַחַר	masculine
+rock	סֶלַע	masculine
+rock	אֶבֶן	feminine
+stone	אֶבֶן	feminine
+stone	אֶבֶן	feminine
+rope	חֶבֶל	masculine
+tool	כְּלִי	masculine
+tool	מַכְשִׁיר	masculine
+treasure	אוֹצָר	masculine
+treasure	אוֹצָר	masculine
+heat	חוּם	masculine
+heat	טֶמְפֵּרָטוּרָה	feminine
+heat	חוּם	masculine
+water	מַיִם	masculine pl
+way	דֶּרֶךְ	feminine
+wind	רוּחַ	masculine
+wind	רוּחַ	feminine
+wolf	זְאֵב	masculine
+wood	עֵץ	masculine
+wood	קֶרֶשׁ	masculine
+work	עֲבוֹדָה	feminine
+work	מְלָאכָה	feminine
+worker	עוֹבֵד	masculine
+worker	פועל / פֹּעַל	masculine
+worker	פּוֹעֶלֶת	feminine
+worm	רָמָה	feminine
+worm	תּוֹלַעַת	feminine
+language	לָשׁוֹן	feminine
+language	שָׂפָה	feminine
+town	עִיר	feminine
+town	קִרְיָה	feminine
+river	נָהָר	masculine
+summer	קַיִץ	masculine
+spring	אָבִיב	masculine
+autumn	סתיו / סְתָו	masculine
+winter	חורף / חֹרֶף	masculine
+year	שָׁנָה	feminine
+day	יוֹם	masculine
+day	יְמָמָה	feminine
+day	יוֹם	masculine
+day	יְמָמָה	feminine
+day	יוֹם	masculine
+moon	יָרֵחַ	masculine
+moon	לְבָנָה	feminine
+moon	יָרֵחַ	masculine
+sun	שֶׁמֶשׁ	feminine
+sun	כּוֹכָב	masculine
+planet	כּוֹכַב לֶכֶת	masculine
+planet	כּוֹכַב לֶכֶת	masculine
+planet	כּוֹכַב לֶכֶת	masculine
+star	כּוֹכָב	masculine
+man	גֶּבֶר	masculine
+man	אִישׁ	masculine
+woman	אישה / אִשָּׁה	feminine
+human	בֶּן אָדָם	masculine
+human	אָדָם	masculine
+human	בֶּן אָדָם	masculine
+human	אָדָם	masculine
+animal	בַּעַל חַיִּים	masculine
+animal	חַיָּה	feminine
+animal	בַּעַל חַיִּים	masculine
+animal	חַיָּה	feminine
+animal	בַּעַל חַיִּים	masculine
+animal	חַיָּה	feminine
+son	בֵּן	masculine
+daughter	בַּת	feminine
+mother	אֵם	feminine
+mother	אִמָּא	feminine
+father	אָב	masculine
+brother	אָח	masculine
+brother	אָח	masculine
+sister	אָחוֹת	feminine
+grandmother	סָבָה	feminine
+grandmother	סָבְתָא	feminine
+grandfather	סָב	masculine
+grandfather	סַבָּא	masculine
+sound	קוֹל	masculine
+sound	צְלִיל	masculine
+sound	הֶגֶה	masculine
+sound	שֵׁמַע	masculine
+size	גודל / גֹּדֶל	masculine
+north	צָפוֹן	masculine
+south	דָּרוֹם	masculine
+south	נֶגֶב	masculine
+east	מִזְרָח	masculine
+east	קֶדֶם	masculine
+west	מַעֲרָב	masculine
+west	יָם	masculine
+bee	דְּבוֹרָה	feminine
+city	עִיר	feminine
+shirt	חולצה / חֻלְצָה	feminine
+earth	אֶרֶץ	feminine
+present	מַתָּנָה	feminine
+king	מֶלֶךְ	masculine
+log	בּוּל עֵץ	masculine
+night	לַיְלָה	masculine
+venus	נוגה / נֹגַהּ	masculine

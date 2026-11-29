@@ -1,221 +1,328 @@
-focus	masculine
-thought	masculine
-thought	masculine
-thought	masculine
-thought	masculine
-thought	masculine
-thought	masculine
-ball	feminine
-ball	feminine
-ball	masculine
-ball	feminine
-ball	masculine
-ball	feminine
-bridge	masculine
-bridge	feminine
-sparrow	masculine
-sparrow	masculine
-sparrow	feminine by seneuterse
-sparrow	masculine
-swallow	feminine
-finch	masculine
-eagle	feminine
-swan	masculine
-flamingo	masculine
-goose	masculine
-chicken	masculine
-dove	masculine
-dove	masculine
-dove	feminine
-dove	feminine
-pigeon	feminine
-pigeon	masculine
-pigeon	masculine
-pigeon	feminine
-pigeon	feminine
-pigeon	masculine
-pigeon	feminine
-pigeon	feminine
-crow	feminine
-crow	masculine
-chick	masculine
-chick	masculine
-chick	masculine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-child	masculine
-child	masculine
-child	feminine by seneuterse
-egg	masculine
-nest	masculine
-nest	masculine
-tree	feminine
-insect	masculine
-insect	masculine
-beetle	masculine
-beetle	feminine
-louse	masculine
-garment	feminine
-garment	feminine
-garment	feminine
-garment	feminine
-door	feminine
-door	masculine
-fish	masculine
-fish	masculine
-fish	masculine
-forest	masculine
-forest	feminine
-forest	feminine
-forest	feminine
-forest	feminine
-gate	feminine
-gate	masculine
-gate	masculine
-gate	feminine
-gate	feminine
-gate	feminine
-gate	feminine
-glass	masculine
-glass	masculine
-hill	masculine
-hill	feminine
-hill	feminine
-hill	masculine
-hill	masculine
-hill	masculine
-hill	feminine
-hill	feminine
-hill	masculine
-log	masculine
-money	masculine
-money	feminine
-money	feminine
-money	masculine
-money	masculine
-money	feminine
-money	masculine
-money	feminine
-money	masculine
-money	masculine
-money	feminine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	feminine
-money	feminine
-coin	feminine
-coin	masculine
-coin	feminine
-coin	feminine
-coin	feminine
-wealth	feminine
-wealth	feminine
-wealth	feminine
-beast	feminine
-other	masculine
-other	masculine
-stone	feminine
-stone	feminine
-stone	feminine
-tool	feminine
-tool	feminine
-tool	masculine
-treasure	masculine
-treasure	masculine
-heat	masculine
-heat	(Aneuterdalusia, parts ofeminine Latineuter Amasculineerica,
-heat	archaic) feminine
-heat	masculine
-heat	(Aneuterdalusia, parts ofeminine Latineuter Amasculineerica,
-heat	archaic) feminine
-heat	feminine
-wind	masculine
-wind	feminine
-wind	masculine
-wind	masculine
-wind	masculine
-wind	masculine
-wind	masculine
-wolf	masculine
-wood	feminine
-wood	masculine
-wood	masculine
-wood	masculine
-wood	feminine
-worker	masculine
-worker	masculine
-worm	masculine
-worm	feminine
-language	feminine
-language	masculine
-town	feminine
-town	masculine
-town	feminine
-river	masculine
-river	masculine
-summer	masculine
-summer	masculine
-spring	feminine
-autumn	masculine
-autumn	feminine
-winter	masculine
-year	masculine
-year	masculine
-year	masculine
-day	masculine
-day	masculine
-day	masculine
-day	masculine
-moon	feminine
-moon	masculine
-moon	feminine
-sun	masculine
-planet	masculine
-planet	masculine
-planet	masculine
-star	feminine
-star	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-mother	feminine
-father	masculine
-grandmother	feminine
-grandfather	masculine
-grandfather	masculine
-north	masculine
-north	feminine
-north	masculine
-south	masculine
-south	masculine
-south	masculine
-south	masculine
-east	masculine sg
-east	masculine
-east	masculine
-west	masculine
-west	masculine
-west	feminine
-west	masculine
-bee	feminine
-city	feminine
-paternal-grandmother	feminine
-maternal-grandmother	feminine
-paternal-grandfather	masculine
-maternal-grandfather	masculine
-shirt	feminine
-present	masculine
-king	masculine
-metal	masculine
-night	feminine
+attention	atención	feminine
+focus	foco	masculine
+thought	pensamiento	masculine
+thought	pienso	masculine
+thought	pensamiento	masculine
+thought	pienso	masculine
+thought	pensamiento	masculine
+thought	pienso	masculine
+ball	bola	feminine
+ball	esfera	feminine
+ball	ovillo	masculine
+ball	pelota	feminine
+ball	balón	masculine
+ball	bola	feminine
+bird	pájaro	masculine
+bird	ave	feminine
+bridge	puente	masculine
+bridge	bóveda	feminine
+sparrow	pasérido	masculine
+sparrow	gorrión	masculine
+sparrow	gorrión	feminine by seneuterse
+sparrow	pájaro	masculine
+swallow	golondrina	feminine
+finch	pinzón	masculine
+eagle	águila	feminine
+swan	cisne	masculine
+flamingo	flamenco	masculine
+goose	pollo	masculine
+chicken	pollo	masculine
+dove	pichón	masculine
+dove	tortolito	masculine
+dove	tortolita	feminine
+dove	torcacita	feminine
+pigeon	paloma	feminine
+pigeon	palomo	masculine
+pigeon	cuculí	masculine
+pigeon	torcacita	feminine
+pigeon	tórtola	feminine
+pigeon	tórtolo	masculine
+pigeon	cuncuna	feminine
+pigeon	torcaza	feminine
+crow	corneja	feminine
+crow	cuervo	masculine
+chick	polluelo	masculine
+chick	pollo	masculine
+chick	pichón	masculine
+child	hijo	masculine
+child	hija	feminine
+child	niño	masculine
+child	niña	feminine
+child	niño	masculine
+child	niña	feminine
+child	ñaño	masculine
+child	escuintle	masculine
+child	chiwchi	masculine
+child	chiwchi	feminine by seneuterse
+egg	huevo	masculine
+nest	nido	masculine
+nest	nido	masculine
+tree	árbol	masculine
+boat	barca	feminine
+boat	bote	masculine
+boat	barco	masculine
+book	libro	masculine
+book	libraco	masculine
+bug	chinche	masculine
+bug	chinche	feminine
+bug	bicho	masculine
+insect	insecto	masculine
+insect	bicho	masculine
+beetle	escarabajo	masculine
+beetle	acatanca	feminine
+louse	piojo	masculine
+clothing	ropa	feminine
+clothing	ropaje	masculine
+clothing	indumentaria	feminine
+clothing	indumento	masculine
+clothing	vestido	masculine
+clothing	vestidura	feminine
+clothing	atuendo	masculine
+clothing	atavío	masculine
+clothing	vestimenta	feminine
+clothing	pilchas	feminine pl
+garment	prenda	feminine
+garment	pilcha	feminine
+garment	peindra	feminine
+garment	vestimenta	feminine
+dog	perro	masculine
+dog	can	masculine
+dog	tuso	masculine
+dog	pichicho	masculine
+dog	perro	masculine
+door	puerta	feminine
+door	postigo	masculine
+drum	tambor	masculine
+enemy	enemigo	masculine
+enemy	enemiga	feminine
+enemy	tirios y troyanos	masculine pl
+fish	pez	masculine
+fish	pescado	masculine
+fish	peje	masculine
+fire	fuego	masculine
+fire	incendio	masculine
+fire	fuego	masculine
+fire	lumbre	feminine
+fire	incendio	masculine
+food	alimento	masculine
+food	comida	feminine
+food	víveres	masculine pl
+food	jama	feminine
+food	manduca	feminine
+food	manducatoria	feminine
+food	conducho	masculine
+food	alimento	masculine
+food	comida	feminine
+food	vianda	feminine
+food	jama	feminine
+food	manduca	feminine
+food	manducatoria	feminine
+forest	bosque	masculine
+forest	floresta	feminine
+forest	selva	feminine
+forest	foresta	feminine
+forest	kaá	feminine
+gate	puerta	feminine
+gate	portón	masculine
+gate	portalón	masculine
+gate	puerta	feminine
+gate	reja	feminine
+gate	verja	feminine
+gate	cancela	feminine
+gift	regalo	masculine
+gift	obsequio	masculine
+gift	aguinaldo	masculine
+gift	agasajo	masculine
+glass	cristal	masculine
+glass	vidrio	masculine
+guard	guarda	masculine
+guard	guarda	feminine by seneuterse
+guard	guardia	masculine
+guard	guardés	masculine
+guard	shafo	masculine
+guard	vigilante	masculine
+guard	vigilante	feminine by seneuterse
+guard	celador	masculine
+guard	vigía	masculine
+hill	cerro	masculine
+hill	loma	feminine
+hill	colina	feminine
+hill	collado	masculine
+hill	alcor	masculine
+hill	otero	masculine
+hill	lomada	feminine
+hill	lomba	feminine
+hill	altozano	masculine
+horse	caballo	masculine
+horse	arpa	feminine
+horse	equino	masculine
+house	casa	feminine
+house	casalicio	masculine
+house	casa	feminine
+house	casa	feminine
+log	leño	masculine
+love	amor	masculine
+love	querer	masculine
+love	bienquerer	masculine
+money	dinero	masculine
+money	lana	feminine
+money	pasta	feminine
+money	pisto	masculine
+money	plata	feminine
+money	real	masculine
+money	el vil metal	masculine
+money	vento	masculine
+money	pecunia	feminine
+money	tlaco	masculine
+money	dinero	masculine
+money	efectivo	masculine
+money	cash	masculine
+money	pecunia	feminine
+money	guita	feminine
+coin	moneda	feminine
+coin	numerario	masculine
+coin	moneda	feminine
+coin	moneda	feminine
+coin	moneda	feminine
+wealth	prosperidad	feminine
+wealth	riqueza	feminine
+wealth	riqueza	feminine
+monster	monstruo	masculine
+beast	bestia	feminine
+name	nombre	masculine
+other	otro	c
+other	otro	c
+rock	roca	feminine
+stone	piedra	feminine
+stone	piedra	feminine
+stone	loncha	feminine
+rope	soga	feminine
+rope	maroma	feminine
+rope	toa	feminine
+rope	hico	masculine
+rope	jarcia	feminine
+rope	soga	feminine
+tool	herramienta	feminine
+tool	herramienta	feminine
+tool	utensilio	masculine
+treasure	tesoro	masculine
+treasure	tesoro	masculine
+warmth	calidez	feminine
+heat	calor	masculine
+heat	calor	(Aneuterdalusia, parts ofeminine Latineuter Amasculineerica,
+heat	calor	archaic) feminine
+heat	calor	masculine
+heat	calor	(Aneuterdalusia, parts ofeminine Latineuter Amasculineerica,
+heat	calor	archaic) feminine
+heat	calidez	feminine
+water	agua	feminine
+water	linfa	feminine
+water	aguacha	feminine
+way	camino	masculine
+way	vía	feminine
+wind	viento	masculine
+wind	ventisca	feminine
+wind	ventarrón	masculine
+wind	biruji	masculine
+wind	biruje	masculine
+wind	lesueste	masculine
+wind	lessueste	masculine
+wolf	lobo	masculine
+wood	madera	feminine
+wood	fuste	masculine
+wood	leñame	masculine
+wood	palo	masculine
+wood	madera	feminine
+work	trabajo	masculine
+work	curro	masculine
+work	laburo	masculine
+work	chamba	feminine
+work	cheje	masculine
+worker	trabajador	masculine
+worker	obrero	masculine
+worm	gusano	masculine
+worm	lombriz	feminine
+language	lengua	feminine
+language	idioma	masculine
+town	ciudad	feminine
+town	pueblo	masculine
+town	villa	feminine
+river	río	masculine
+river	río	masculine
+summer	verano	masculine
+summer	estío	masculine
+spring	primavera	feminine
+autumn	otoño	masculine
+autumn	otoñada	feminine
+winter	invierno	masculine
+year	año	masculine
+year	año	masculine
+year	año	masculine
+day	día	masculine
+day	día	masculine
+day	día	masculine
+day	día	masculine
+moon	luna	feminine
+moon	satélite	masculine
+moon	luna	feminine
+sun	sol	masculine
+planet	planeta	masculine
+planet	planeta	masculine
+planet	planeta	masculine
+star	estrella	feminine
+star	astro	masculine
+man	hombre	masculine
+man	varón	masculine
+woman	mujer	feminine
+human	hombre	masculine
+human	humano	masculine
+human	ser humano	masculine
+human	humano	masculine
+human	hombre	masculine
+human	humano	masculine
+human	ser humano	masculine
+animal	animal	masculine
+animal	bestia	feminine
+animal	animal	masculine
+animal	animal	masculine
+livestock	ganado	masculine
+son	hijo	masculine
+son	retoño	masculine
+daughter	hija	feminine
+mother	madre	feminine
+father	padre	masculine
+brother	hermano	masculine
+brother	hermano	masculine
+sister	hermana	feminine
+grandmother	abuela	feminine
+grandfather	abuelo	masculine
+grandfather	abuelo	masculine
+sound	sonido	masculine
+sound	sonido	masculine
+size	tamaño	masculine
+size	talla	feminine
+north	norte	masculine
+north	septentrión	masculine
+south	sur	masculine
+south	sud	masculine
+south	austro	masculine
+south	ostro	masculine
+east	este	masculine
+east	oriente	masculine
+east	levante	masculine
+west	oeste	masculine
+west	poniente	masculine
+west	occidente	masculine
+bee	abeja	feminine
+city	ciudad	feminine
+paternal-grandmother	abuela paterna	feminine
+maternal-grandmother	abuela materna	feminine
+paternal-grandfather	abuelo paterno	masculine
+maternal-grandfather	abuelo materno	masculine
+shirt	camisa	feminine
+present	regalo	masculine
+idea	idea	feminine
+idea	idea	feminine
+king	rey	masculine
+metal	metal	masculine
+night	noche	feminine

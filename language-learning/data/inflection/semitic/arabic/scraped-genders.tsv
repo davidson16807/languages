@@ -1,236 +1,228 @@
-attention	masculine
-attention	masculine
-attention	masculine
-focus	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-thought	feminine
-thought	masculine
-ball	feminine
-ball	feminine
-ball	feminine
-bird	masculine
-bird	masculine
-bridge	masculine
-bridge	feminine
-sparrow	masculine
-sparrow	masculine
-sparrow	masculine
-swallow	masculine
-finch	masculine
-eagle	masculine
-swan	masculine
-swan	masculine
-flamingo	masculine
-flamingo	masculine
-goose	feminine
-chicken	feminine
-dove	feminine
-dove	masculine
-pigeon	feminine
-crow	masculine
-crow	masculine
-chick	masculine
-chick	masculine
-child	masculine
-child	masculine
-child	feminine
-child	masculine
-egg	masculine
-egg	feminine
-nest	masculine
-nest	masculine pl
-nest	masculine
-nest	masculine
-tree	masculine
-tree	feminine
-boat	masculine
-boat	masculine
-boat	masculine
-boat	masculine
-book	masculine
-book	masculine
-insect	feminine
-beetle	feminine
-louse	feminine
-louse	masculine
-clothing	pl
-clothing	masculine pl
-garment	masculine
-garment	pl
-garment	masculine
-dog	masculine
-door	masculine
-door	masculine pl
-drum	masculine
-enemy	masculine
-enemy	feminine
-fish	feminine
-fish	masculine
-fish	masculine
-fire	feminine
-fire	masculine
-food	masculine
-food	masculine
-food	masculine
-forest	feminine
-gate	feminine
-gift	feminine
-glass	masculine
-guard	masculine
-hill	masculine
-hill	feminine
-hill	feminine
-horse	masculine
-horse	masculine
-horse	feminine
-house	masculine
-house	masculine
-house	feminine
-love	masculine
-love	feminine
-love	masculine
-metal	masculine
-metal	masculine
-money	masculine pl
-money	masculine
-money	masculine pl
-money	pl
-money	masculine pl
-money	feminine
-money	masculine
-money	masculine pl
-money	masculine
-coin	masculine
-coin	feminine
-coin	feminine
-wealth	masculine pl
-wealth	feminine
-monster	masculine
-beast	masculine
-name	masculine
-name	feminine
-other	masculine
-other	masculine
-rock	feminine
-rock	feminine
-stone	masculine
-stone	masculine
-stone	masculine
-stone	pl
-rope	masculine
-tool	feminine
-tool	feminine
-tool	feminine
-tool	feminine
-tool	feminine
-tool	feminine
-treasure	masculine
-heat	feminine
-heat	feminine
-heat	feminine
-water	masculine
-way	masculine
-way	feminine
-way	masculine
-way	feminine
-wind	feminine
-wolf	masculine
-wood	masculine
-work	masculine
-work	masculine
-work	feminine
-work	feminine
-worker	masculine
-worm	feminine
-worm	masculine
-language	feminine
-language	masculine
-language	feminine
-town	feminine
-town	feminine
-town	feminine
-river	masculine
-river	pl
-river	masculine pl
-summer	masculine
-spring	masculine
-autumn	masculine
-winter	masculine
-year	masculine
-year	masculine pl
-year	feminine
-year	feminine pl
-day	masculine
-day	masculine
-day	masculine
-day	masculine
-moon	masculine
-moon	masculine
-sun	feminine
-sun	feminine
-planet	masculine
-planet	masculine
-planet	masculine
-planet	masculine
-star	masculine
-star	masculine
-man	masculine
-woman	feminine
-human	masculine
-human	pl
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	pl
-human	masculine
-human	masculine
-animal	masculine
-animal	masculine
-animal	masculine
-livestock	feminine pl
-livestock	?
-son	masculine
-daughter	feminine
-daughter	feminine
-mother	feminine
-mother	feminine
-mother	feminine
-father	masculine
-father	masculine
-father	masculine
-brother	masculine
-brother	masculine
-sister	feminine
-sister	feminine
-grandmother	feminine
-grandfather	masculine
-sound	masculine
-size	masculine
-size	masculine
-size	masculine
-north	feminine
-south	masculine
-east	masculine
-east	masculine
-west	masculine
-west	masculine
-all	masculine
-bee	feminine
-city	feminine
-shirt	masculine
-present	feminine
-idea	feminine
-idea	feminine
-king	masculine
-many	masculine
-night	feminine
+attention	اِهْتِمَام	masculine
+attention	اِنْتِبَاه	masculine
+attention	تَوَجُّه	masculine
+focus	بُؤْرَة	feminine
+thought	فَكْر	masculine
+thought	فِكْرَة	feminine
+thought	تَفَكُّر	masculine
+thought	فِكْرَة	feminine
+thought	فَكْر	masculine
+thought	فِكْرَة	feminine
+thought	تَفَكُّر	masculine
+thought	فِكْرَة	feminine
+thought	فَكْر	masculine
+thought	فِكْرَة	feminine
+thought	تَفَكُّر	masculine
+ball	كُرَة	feminine
+ball	كُرَة	feminine
+bird	طَائِر	masculine
+bird	عُصْفُور	masculine
+bridge	جِسْر	masculine
+bridge	قَنْطَرَة	feminine
+sparrow	عُصْفُور	masculine
+sparrow	عُصْفُور	masculine
+sparrow	عُصْفُور	masculine
+swallow	سُنُونُو	masculine
+finch	شُرْشُور	masculine
+eagle	عِقَاب	masculine
+swan	قُقْنُس	masculine
+flamingo	نُحَام	masculine
+goose	دَجَاجَة	feminine
+chicken	دَجَاجَة	feminine
+dove	يَمَام	masculine
+dove	حَمَّام	masculine
+pigeon	حَمَامَة	feminine
+crow	غُرَاب	masculine
+crow	زَاغ	masculine
+chick	فَرْخ	masculine
+chick	رَأْل	masculine
+child	وَلَد	masculine
+child	اِبْن	masculine
+child	اِبْنَة	feminine
+child	طِفْل	masculine
+egg	بَيْض	masculine
+egg	بَيْضَة	feminine
+nest	عُشّ	masculine
+nest	أَعْشَاش	masculine pl
+nest	وَكْر	masculine
+nest	عُشّ	masculine
+tree	شَجْر	masculine
+tree	شَجَرَة	feminine
+boat	قَارِب	masculine
+boat	مَرْكَب	masculine
+boat	زَوْرَق	masculine
+boat	قَارِب	masculine
+book	كِتَاب	masculine
+book	سَفَر	masculine
+insect	حَشَرَة	feminine
+beetle	خُنْفُسَاء	feminine
+louse	قَمْلَة	feminine
+louse	قَمْل	masculine
+clothing	مَلَابِس	pl
+clothing	ثِيَاب	masculine pl
+garment	لِبَاس	masculine
+garment	مَلَابِس	pl
+garment	ثَوْب	masculine
+dog	كَلْب	masculine
+door	بَاب	masculine
+door	أَبْوَاب	masculine pl
+drum	طَبْل	masculine
+enemy	عَدُوّ	masculine
+enemy	عَدُوَّة	feminine
+fish	سَمَكَة	feminine
+fish	سَمَك	masculine
+fish	حُوت	masculine
+fire	نَار	feminine
+fire	حَرِيق	masculine
+food	طَعَام	masculine
+food	أَكْل	masculine
+food	غِذَاء	masculine
+forest	غَابَة	feminine
+gate	بَوَّابَة	feminine
+gift	هَدِيَّة	feminine
+guard	حَارِس	masculine
+hill	تَلّ	masculine
+hill	أَكَمَة	feminine
+hill	هَضْبَة	feminine
+horse	حِصَان	masculine
+horse	فَرْس	masculine
+horse	خَيْل	feminine
+house	بَيْت	masculine
+house	مَنْزِل	masculine
+house	دَار	feminine
+love	حُبّ	masculine
+love	مَحَبَّة	feminine
+love	عِشْق	masculine
+metal	مَعْدِن	masculine
+money	نُقُود	masculine pl
+money	مَال	masculine
+money	أَمْوَال	masculine pl
+money	نُقُود	masculine pl
+money	عُمْلَة	feminine
+money	نَقْد	masculine
+money	نُقُود	masculine pl
+money	مَال	masculine
+coin	قَرْش	masculine
+coin	عُمْلَة	feminine
+coin	سِكَّة	feminine
+wealth	أَمْوَال	masculine pl
+wealth	ثَرْوَة	feminine
+monster	وَحْش	masculine
+beast	وَحْش	masculine
+name	اِسْم	masculine
+other	آخِر	masculine
+other	آخِر	masculine
+rock	صَخْرَة	feminine
+rock	صَخْرَة	feminine
+stone	حَجْر	masculine
+stone	حَجْر	masculine
+stone	حَصًى	masculine
+stone	حَصًى	pl
+rope	حَبْل	masculine
+tool	أَدَاة	feminine
+tool	آلَة	feminine
+tool	عُدَّة	feminine
+tool	أَدَاة	feminine
+tool	أَدَاة	feminine
+tool	آلَة	feminine
+treasure	كَنْز	masculine
+heat	حَرَارَة	feminine
+heat	حَرَارَة	feminine
+heat	سُخُونَة	feminine
+water	مَاء	masculine
+way	طَرِيق	masculine
+way	طَرِيق	feminine
+way	سَبِيل	masculine
+way	سَبِيل	feminine
+wind	رِيح	feminine
+wolf	ذِئْب	masculine
+wood	خَشَب	masculine
+work	عَمَل	masculine
+work	شُغْل	masculine
+work	خِدْمَة	feminine
+work	وَظِيفَة	feminine
+worker	عَامِل	masculine
+worm	دُودَة	feminine
+worm	دُود	masculine
+language	لُغَة	feminine
+language	لِسَان	masculine
+language	لِسَان	feminine
+town	مَدِينَة	feminine
+town	قَرْيَة	feminine
+town	بَلْدَة	feminine
+river	أَنْهَار	pl
+river	أَنْهُر	masculine pl
+summer	صَيْف	masculine
+spring	رَبِيع	masculine
+autumn	خَرِيف	masculine
+winter	شِتَاء	masculine
+year	عَام	masculine
+year	أَعْوَام	masculine pl
+year	سَنَة	feminine
+year	سَنَوَات	feminine pl
+day	يَوْم	masculine
+day	نَهَار	masculine
+day	يَوْم	masculine
+day	يَوْم	masculine
+moon	قَمَر	masculine
+moon	قَمَر	masculine
+sun	شَمْس	feminine
+sun	شَمْس	feminine
+planet	كَوْكَب سَيَّار	masculine
+planet	كَوْكَب	masculine
+planet	كَوْكَب	masculine
+planet	كَوْكَب	masculine
+star	نَجْم	masculine
+star	كَوْكَب	masculine
+man	رَجُل	masculine
+woman	اِمْرَأَة	feminine
+human	إِنْسَان	masculine
+human	نَاس	pl
+human	بَشَر	masculine
+human	أُنْس	masculine
+human	آدَمِيّ	masculine
+human	إِنْسَانِيّ	masculine
+human	إِنْسَان	masculine
+human	نَاس	pl
+human	بَشَر	masculine
+human	أُنْس	masculine
+animal	حَيَوَان	masculine
+animal	حَيَوَان	masculine
+animal	حَيَوَان	masculine
+livestock	مَوَاشٍ	feminine pl
+livestock	أَنْعَام	?
+son	اِبْن	masculine
+daughter	اِبْنَة	feminine
+daughter	بِنْت	feminine
+mother	أُمّ	feminine
+mother	وَالِدَة	feminine
+mother	مَامَا	feminine
+father	أَب	masculine
+father	وَالِد	masculine
+father	بَابَا	masculine
+brother	أَخ	masculine
+brother	شَقِيق	masculine
+sister	أُخْت	feminine
+sister	شَقِيقَة	feminine
+grandmother	جَدَّة	feminine
+grandfather	جِدّ	masculine
+sound	صَوْت	masculine
+size	مَقَاس	masculine
+size	قِيَاس	masculine
+size	حَجْم	masculine
+north	شِمَال	feminine
+south	جَنُوب	masculine
+east	شَرْق	masculine
+east	مَشْرِق	masculine
+west	غَرْب	masculine
+west	مَغْرِب	masculine
+all	كُلّ	masculine
+bee	نَحْلَة	feminine
+city	مَدِينَة	feminine
+shirt	قَمِيص	masculine
+present	هَدِيَّة	feminine
+idea	فِكْرَة	feminine
+idea	فِكْرَة	feminine
+king	مَلَك	masculine
+many	كَثِير	masculine
+night	لَيْلَة	feminine

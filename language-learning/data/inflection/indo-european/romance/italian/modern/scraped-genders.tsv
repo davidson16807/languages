@@ -1,190 +1,271 @@
-thought	feminine
-thought	feminine sg
-thought	masculine
-thought	feminine
-thought	feminine sg
-thought	masculine
-thought	feminine
-thought	feminine sg
-thought	masculine
-ball	feminine
-ball	masculine
-bridge	masculine
-sparrow	masculine
-sparrow	masculine
-swallow	feminine
-finch	masculine
-finch	masculine
-finch	masculine
-eagle	feminine
-swan	masculine
-flamingo	masculine
-goose	masculine
-goose	masculine
-goose	feminine
-chicken	masculine
-chicken	masculine
-chicken	feminine
-dove	feminine
-dove	masculine
-pigeon	masculine
-pigeon	masculine
-pigeon	feminine
-crow	feminine
-crow	masculine
-chick	masculine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-egg	neuter
-nest	masculine
-nest	masculine
-tree	masculine
-insect	masculine
-beetle	masculine
-beetle	masculine
-louse	masculine
-garment	masculine
-garment	masculine
-garment	masculine
-garment	masculine
-door	feminine
-door	feminine
-door	masculine
-door	masculine
-door	feminine pl
-door	masculine
-fish	masculine
-forest	masculine
-forest	feminine
-forest	feminine
-gate	masculine
-gate	masculine
-glass	masculine
-hill	feminine
-hill	masculine
-log	masculine
-log	masculine
-metal	masculine
-money	masculine
-money	masculine
-money	feminine
-money	feminine
-money	feminine
-money	feminine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	masculine
-money	feminine by seneuterse
-money	masculine
-money	feminine
-money	feminine
-money	masculine
-money	masculine
-coin	feminine
-wealth	feminine
-wealth	masculine
-wealth	feminine
-beast	feminine
-beast	feminine
-stone	feminine
-stone	feminine
-stone	feminine
-stone	masculine
-stone	masculine
-tool	masculine
-tool	masculine
-tool	masculine
-tool	feminine by seneuterse
-tool	masculine
-tool	masculine
-tool	masculine
-tool	masculine
-tool	feminine by seneuterse
-treasure	masculine
-treasure	masculine
-heat	masculine
-heat	masculine
-heat	masculine
-wind	masculine
-wolf	masculine
-wood	masculine
-wood	masculine
-worker	masculine
-worker	masculine
-worker	masculine
-worker	feminine by seneuterse
-worm	masculine
-language	feminine
-town	feminine
-river	masculine
-river	masculine
-river	masculine
-summer	feminine
-spring	feminine
-autumn	masculine
-winter	masculine
-year	masculine
-year	masculine
-year	masculine
-day	masculine
-day	masculine
-day	masculine
-day	masculine
-day	masculine
-moon	feminine
-moon	masculine
-moon	feminine
-sun	masculine
-sun	masculine
-planet	masculine
-planet	masculine
-planet	masculine
-star	feminine
-star	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-mother	feminine
-father	masculine
-father	masculine
-father	masculine
-grandmother	feminine
-grandfather	masculine
-north	masculine
-north	masculine
-north	feminine
-south	masculine
-south	masculine
-south	masculine
-south	masculine
-south	masculine
-east	masculine
-east	masculine
-east	masculine
-east	feminine by seneuterse
-west	masculine
-west	masculine
-west	masculine
-west	masculine
-west	feminine by seneuterse
-bee	feminine
-city	feminine
-shirt	feminine
-paternal-grandmother	feminine
-maternal-grandmother	feminine
-paternal-grandfather	masculine
-maternal-grandfather	masculine
-present	masculine
-king	masculine
-mars	masculine
-night	feminine
+attention	attenzione	feminine
+thought	idea	feminine
+thought	pensata	feminine
+thought	pensiero	masculine
+thought	idea	feminine
+thought	pensata	feminine
+thought	pensiero	masculine
+thought	idea	feminine
+thought	pensata	feminine
+thought	pensiero	masculine
+ball	palla	feminine
+ball	pallone	masculine
+bird	uccello	masculine
+bird	pennuto	masculine
+bird	volatile	masculine
+bridge	ponte	masculine
+sparrow	passero	masculine
+sparrow	passero	masculine
+swallow	rondine	feminine
+finch	fringuello	masculine
+finch	canarino	masculine
+finch	cardellino	masculine
+eagle	aquila	feminine
+swan	cigno	masculine
+flamingo	fenicottero	masculine
+goose	pollo	masculine
+goose	gallo	masculine
+goose	gallina	feminine
+chicken	pollo	masculine
+chicken	gallo	masculine
+chicken	gallina	feminine
+dove	colomba	feminine
+dove	piccione	masculine
+pigeon	piccione	masculine
+pigeon	colombo	masculine
+pigeon	colomba	feminine
+crow	cornacchia	feminine
+crow	corvo	masculine
+chick	pulcino	masculine
+child	bambino	masculine
+child	bambina	feminine
+child	figlio	masculine
+child	figlia	feminine
+child	bambino	masculine
+child	bambina	feminine
+egg	uovo	masculine
+nest	nido	masculine
+nest	nido	masculine
+tree	albero	masculine
+boat	barca	feminine
+boat	nave	feminine
+boat	battello	masculine
+boat	schifo	masculine
+boat	scialuppa	feminine
+boat	lancia	feminine
+boat	natante	masculine
+book	libro	masculine
+bug	cimice	feminine
+bug	bacarozzo	masculine
+insect	insetto	masculine
+beetle	coleottero	masculine
+beetle	scarabeo	masculine
+louse	pidocchio	masculine
+clothing	abbigliamento	masculine
+clothing	vestiti	masculine
+garment	vestito	masculine
+garment	indumento	masculine
+garment	capo	masculine
+garment	abito	masculine
+dog	cane	masculine
+dog	cane	masculine
+door	porta	feminine
+door	portiera	feminine
+door	sportello	masculine
+door	uscio	masculine
+door	anta	feminine
+door	sportello	masculine
+drum	batteria	feminine
+drum	tamburo	masculine
+enemy	nemico	masculine
+fish	pesce	masculine
+fire	fuoco	masculine
+fire	fuoco	masculine
+fire	incendio	masculine
+fire	rogo	masculine
+fire	falò	masculine
+food	cibo	masculine
+food	alimento	masculine
+food	vitto	masculine
+food	cibo	masculine
+food	alimento	masculine
+food	nutrimento	masculine
+food	cibo	masculine
+food	alimento	masculine
+forest	bosco	masculine
+forest	selva	feminine
+forest	foresta	feminine
+gate	cancello	masculine
+gate	cancello	masculine
+gift	regalo	masculine
+gift	dono	masculine
+gift	presente	masculine
+glass	vetro	masculine
+guard	guardia	feminine
+guard	piantone	masculine
+guard	custode	masculine
+guard	custode	feminine by seneuterse
+hill	collina	feminine
+hill	colle	masculine
+horse	cavallo	masculine
+house	casa	feminine
+house	casa	feminine
+house	casa	feminine
+log	tronchetto	masculine
+log	ceppo	masculine
+love	amore	masculine
+idea	concetto	masculine
+idea	principio	masculine
+idea	concetto	masculine
+idea	principio	masculine
+metal	metallo	masculine
+money	denaro	masculine
+money	soldi	masculine
+money	moneta	feminine
+money	sverza	feminine
+money	palanca	feminine
+money	valuta	feminine
+money	contante	masculine
+money	grano	masculine
+money	conquibus	masculine
+money	liquido	masculine
+money	benestante	masculine
+money	benestante	feminine by seneuterse
+money	ricco	masculine
+money	ricchezza	feminine
+money	moneta	feminine
+money	denaro	masculine
+money	soldi	masculine
+coin	moneta	feminine
+wealth	ricchezza	feminine
+wealth	patrimonio	masculine
+wealth	ricchezza	feminine
+monster	mostro	masculine
+beast	bestia	feminine
+beast	belva	feminine
+name	nome	masculine
+rock	roccia	feminine
+stone	pietra	feminine
+stone	roccia	feminine
+stone	pietra	feminine
+stone	sasso	masculine
+stone	sassolino	masculine
+rope	corda	feminine
+rope	cavo	masculine
+rope	fune	feminine
+rope	rudente	masculine
+rope	resta	feminine
+rope	corda	feminine
+tool	arnese	masculine
+tool	strumento	masculine
+tool	utensile	masculine
+tool	mezzo	masculine
+tool	attrezzo	masculine
+tool	strumento	masculine
+tool	utensile	masculine
+treasure	tesoro	masculine
+treasure	tesoro	masculine
+warmth	calore	masculine
+heat	calore	masculine
+heat	calore	masculine
+heat	caldo	masculine
+water	acqua	feminine
+way	via	feminine
+wind	vento	masculine
+wolf	lupo	masculine
+wood	legno	masculine
+wood	legname	masculine
+work	lavoro	masculine
+work	impiego	masculine
+work	occupazione	feminine
+worker	lavoratore	masculine
+worker	operaio	masculine
+worker	lavorante	masculine
+worker	lavorante	feminine by seneuterse
+worm	verme	masculine
+language	lingua	feminine
+town	città	feminine
+river	fiume	masculine
+river	rivo	masculine
+river	fiume	masculine
+summer	estate	feminine
+spring	primavera	feminine
+autumn	autunno	masculine
+winter	inverno	masculine
+year	anno	masculine
+year	anno	masculine
+year	anno	masculine
+day	dì	masculine
+day	giorno	masculine
+day	giorno	masculine
+day	giorno	masculine
+day	giorno	masculine
+moon	luna	feminine
+moon	satellite	masculine
+moon	luna	feminine
+sun	sole	masculine
+sun	sole	masculine
+planet	pianeta	masculine
+planet	pianeta	masculine
+planet	pianeta	masculine
+star	stella	feminine
+star	astro	masculine
+man	uomo	masculine
+woman	donna	feminine
+human	uomo	masculine
+human	umano	masculine
+human	essere umano	masculine
+human	umano	masculine
+human	uomo	masculine
+human	umano	masculine
+human	essere umano	masculine
+animal	animale	masculine
+animal	bestia	feminine
+animal	animale	masculine
+animal	bestia	feminine
+animal	animale	masculine
+animal	bestia	feminine
+livestock	bestiame	masculine
+son	figlio	masculine
+son	figlio	masculine
+daughter	figlia	feminine
+mother	madre	feminine
+father	padre	masculine
+father	papà	masculine
+father	babbo	masculine
+brother	fratello	masculine
+brother	fratello	masculine
+sister	sorella	feminine
+grandmother	nonna	feminine
+grandfather	nonno	masculine
+sound	suono	masculine
+sound	suono	masculine
+size	taglia	feminine
+size	dimensione	feminine
+size	grandezza	feminine
+north	nord	masculine
+north	settentrione	masculine
+north	mezzanotte	feminine
+south	sud	masculine
+south	sud	masculine
+south	mezzogiorno	masculine
+south	meridione	masculine
+south	sud	masculine
+east	est	masculine
+east	oriente	masculine
+east	levante	masculine
+west	ovest	masculine
+west	occidente	masculine
+west	ponente	masculine
+west	occidentale	masculine
+west	occidentale	feminine by seneuterse
+bee	ape	feminine
+city	città	feminine
+shirt	camicia	feminine
+paternal-grandmother	nonna paterna	feminine
+maternal-grandmother	nonna materna	feminine
+paternal-grandfather	nonno paterno	masculine
+maternal-grandfather	nonno materno	masculine
+present	regalo	masculine
+king	re	masculine
+night	notte	feminine

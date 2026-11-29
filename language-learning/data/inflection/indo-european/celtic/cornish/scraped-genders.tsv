@@ -1,71 +1,70 @@
-bird	feminine
-sparrow	masculine
-swallow	feminine
-eagle	masculine
-swan	masculine
-goose	feminine
-chicken	feminine
-dove	masculine
-crow	masculine
-child	masculine
-egg	masculine
-tree	sg
-tree	feminine sg
-boat	feminine
-book	masculine
-insect	feminine sg
-dog	masculine
-door	masculine
-fish	masculine
-fish	masculine
-fire	masculine
-hill	feminine
-horse	masculine
-house	masculine
-love	feminine
-money	masculine
-money	masculine
-name	masculine
-water	masculine
-wind	feminine
-wind	masculine
-wolf	masculine
-wood	masculine
-work	masculine
-work	feminine
-work	masculine
-work	masculine
-work	masculine
-worm	masculine
-worm	masculine
-language	feminine
-town	feminine
-summer	masculine
-spring	masculine
-autumn	masculine
-winter	masculine
-year	feminine
-day	masculine
-moon	feminine
-sun	masculine
-star	feminine sg
-woman	feminine
-son	masculine
-mother	feminine
-mother	feminine
-mother	feminine
-father	masculine
-father	masculine
-sister	feminine
-north	feminine
-south	masculine
-south	feminine
-east	masculine
-east	masculine
-west	masculine
-west	feminine
-west	masculine
-bee	feminine
-city	feminine
-king	masculine
-night	feminine
+bird	edhen	feminine
+sparrow	golvan	masculine
+swallow	gwennel	feminine
+eagle	er	masculine
+swan	alargh	masculine
+goose	yar	feminine
+chicken	yar	feminine
+dove	kolom	masculine
+crow	bran	masculine
+child	flogh	masculine
+egg	oy	masculine
+tree	gwydh	feminine
+tree	gwedhen	feminine sg
+boat	skath	feminine
+book	lyver	masculine
+insect	hweskeren	feminine sg
+dog	ki	masculine
+door	daras	masculine
+fish	pysk	masculine
+fish	pesk	masculine
+fire	tan	masculine
+hill	bre	feminine
+horse	margh	masculine
+house	chi	masculine
+love	kerensa	feminine
+money	arghans	masculine
+name	hanow	masculine
+water	dowr	masculine
+wind	awel	feminine
+wind	gwyns	masculine
+wolf	bleydh	masculine
+wood	koos	masculine
+work	gonis	masculine
+work	gweyth	feminine
+work	hwel	masculine
+work	lavur	masculine
+work	ober	masculine
+worm	pryv	masculine
+worm	prev	masculine
+language	yeth	feminine
+town	tre	feminine
+summer	hav	masculine
+spring	gwenton	masculine
+autumn	kynnyav	masculine
+winter	gwav	masculine
+year	bledhen	feminine
+day	dydh	masculine
+moon	loor	feminine
+sun	howl	masculine
+star	steren	feminine sg
+woman	benyn	feminine
+son	map	masculine
+mother	mabm	feminine
+mother	mamm	feminine
+mother	dama	feminine
+father	tas	masculine
+father	sira	masculine
+sister	hwor	feminine
+north	kledhbarth	feminine
+south	soth	masculine
+south	dyghowbarth	feminine
+east	est	masculine
+east	howldrevel	masculine
+west	howlsedhes	masculine
+west	gorlewin	feminine
+west	lethes	masculine
+bee	gwenen	feminine
+city	cita	feminine
+king	mytern	masculine
+night	nos	feminine

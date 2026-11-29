@@ -1,117 +1,152 @@
-thought	neuter
-thought	feminine
-thought	neuter
-thought	feminine
-thought	neuter
-thought	feminine
-ball	pl
-ball	pl
-bridge	feminine
-sparrow	masculine
-sparrow	feminine
-swallow	feminine
-finch	masculine
-finch	feminine
-eagle	masculine
-swan	masculine
-flamingo	masculine
-flamingo	feminine
-dove	feminine
-pigeon	feminine
-chick	masculine
-child	masculine
-child	feminine
-child	neuter
-child	neuter
-egg	neuter
-tree	neuter
-tree	feminine
-insect	neuter
-insect	neuter
-beetle	masculine
-louse	masculine
-garment	neuter
-enemy	masculine
-forest	neuter
-forest	masculine
-gate	feminine
-gate	feminine
-hill	masculine
-metal	neuter
-coin	neuter
-coin	neuter
-wealth	masculine
-wealth	neuter
-beast	masculine
-beast	feminine
-beast	neuter
-stone	masculine
-stone	feminine
-stone	feminine
-stone	masculine
-stone	feminine
-stone	masculine
-stone	feminine
-stone	masculine
-stone	feminine
-stone	masculine
-stone	feminine
-tool	neuter
-tool	neuter
-treasure	masculine
-treasure	masculine
-heat	feminine
-heat	neuter
-heat	neuter
-heat	feminine
-wolf	masculine
-worker	masculine
-worm	masculine
-worm	feminine
-language	feminine
-language	feminine
-river	masculine
-summer	neuter
-spring	neuter
-autumn	feminine
-autumn	feminine
-year	neuter
-year	masculine
-year	masculine
-year	neuter
-year	masculine
-day	feminine
-day	neuter
-day	feminine
-day	neuter
-day	neuter
-day	neuter
-day	neuter
-moon	feminine
-moon	feminine
-sun	masculine
-planet	masculine
-planet	masculine
-star	masculine
-star	neuter
-human	masculine
-human	feminine
-human	masculine
-human	feminine
-mother	feminine
-grandmother	feminine
-grandmother	feminine
-grandfather	masculine
-south	masculine
-east	feminine
-west	feminine
-west	feminine
-bee	feminine
-earth	feminine
-foundation	neuter
-present	neuter
-king	masculine
-log	neuter
-night	feminine
-goose	masculine
-goose	feminine
+animal	neuter	#	ζῷον
+Apollo	masculine	#	Ἀπόλλων
+Ares	masculine	#	Ἄρης
+arrow	neuter	#	ἔδᾰφος
+attention	feminine	#	φροντῐ́ς
+autumn	feminine	#	ὀπώρᾱ
+axe	masculine	#	πέλεκῠς
+ball	feminine	#	σφαῖρᾰ
+beast	neuter	#	θηρῐ́ον
+bee	feminine	#	μέλῐσσᾰ
+beetle	masculine	#	κάνθᾰρος
+bird	masculine	#	ὄρνῑς
+boat	feminine	#	ναῦς
+bone	neuter	#	ὀστοῦν
+book	neuter	#	βῐβλῐ́ον
+bridge	feminine	#	γέφῡρᾰ
+brother	masculine	#	ᾰ̓δελφός
+bug	neuter	#	ἔντομον
+chaff	masculine	#	ἀθήρ
+chick	masculine	#	νεοσσός
+child	neuter	#	τέκνον
+circumnavigation	masculine	#	περίπλους
+city	feminine	#	πόλῐς
+Clio	feminine	#	Κλειώ
+clothing	feminine	#	ἐσθής
+coin	neuter	#	κέρμᾰ
+cow	feminine	#	βοῦς
+crow	masculine	#	κόρᾰξ
+daughter	feminine	#	θῠγᾰ́τηρ
+day	feminine	#	ἡμέρᾱ
+Demeter	feminine	#	Δημήτηρ
+dog	masculine	#	κῠ́ων
+door	feminine	#	θῠ́ρᾱ
+dove	feminine	#	περῐστερᾱ́
+drum	neuter	#	τῠ́μπᾰνον
+eagle	ᾱ̓ετός	#	ᾱ̓ετός
+ear	neuter	#	οὖς
+earth	feminine	#	γῆ
+east	feminine	#	ἀνατολή
+echo	feminine	#	ἠχώ
+egg	neuter	#	ᾠόν
+enemy	masculine	#	ἐχθρός
+father	masculine	#	πᾰτήρ
+finch	feminine	#	σπῐ́ζᾰ
+fire	neuter	#	πῦρ
+fish	masculine	#	ἰχθῡ́ς
+flamingo	masculine	#	φοινῑκόπτερος
+food	neuter	#	βρῶμᾰ
+forest	neuter	#	δᾰ́σος
+foundation	neuter	#	ἔδᾰφος
+garment	neuter	#	ῑ̔μᾰ́τῐον
+gate	feminine	#	πῠ́λη
+giant	masculine	#	γί̆γᾱς
+gift	neuter	#	δῶρον
+glass	feminine	#	ὕᾰλος
+goose	feminine	#	χήν
+grandfather	masculine	#	πᾰ́ππος
+grandmother	feminine	#	τήθη
+Greek	masculine	#	Ἕλλην
+guard	masculine	#	τηρός
+guide	masculine	#	ἡγεμών
+hand	feminine	#	χείρ
+heat	feminine	#	θέρμη
+hero	masculine	#	ἥρως
+hill	masculine	#	βουνός
+horse	feminine	#	ῐ̔́ππος
+house	masculine	#	οἶκος
+human	feminine	#	ᾰ̓́νθρωπος
+ichor	masculine	#	ῑ̓χώρ
+idea	feminine	#	ἰδέᾱ
+insect	neuter	#	ἔντομον
+king	masculine	#	βᾰσῐλεύς
+knee	neuter	#	γόνῠ
+language	feminine	#	γλῶττᾰ
+light-ray	feminine	#	ἀκτῑ́ς
+liver	neuter	#	ἧπᾰρ
+livestock	neuter	#	κτῆνος
+log	neuter	#	στέλεχος
+louse	masculine	#	φθείρ
+love	feminine	#	φῐλῐ́ᾱ
+man	masculine	#	ᾰ̓νήρ
+master	masculine	#	βᾰσῐλεύς
+metal	neuter	#	μέτᾰλλον
+money	neuter	#	κέρμᾰ
+monster	neuter	#	τέρᾰς
+moon	feminine	#	σελήνη
+mother	feminine	#	μήτηρ
+name	neuter	#	ὄνομᾰ
+neighbor	feminine	#	γείτων
+night	feminine	#	νῠ́ξ
+oak	feminine	#	δρῦς
+Oedipus	masculine	#	Οἰδῐ́πους
+old-man	masculine	#	γέρων
+old-woman	feminine	#	γραῦς
+orator	masculine	#	ῥήτωρ
+Pericles	masculine	#	Περῐκλῆς
+person	masculine	#	ἄνθρωπος
+pigeon	feminine	#	περῐστερᾱ́
+planet	masculine	#	πλᾰνήτης
+polity	feminine	#	πολῑτείᾱ
+present	neuter	#	δῶρον
+property	neuter	#	κτῆμᾰ
+river	masculine	#	ποτᾰμός
+rock	feminine	#	λῐ́θος
+rope	feminine	#	σειρᾱ́
+rug	masculine	#	τᾰ́πης
+shame	feminine	#	αἰδώς / αἰδώ
+shepherd	masculine	#	ποιμήν
+ship	feminine	#	ναῦς
+sister	feminine	#	ἀδελφή
+size	neuter	#	μέγεθος
+Socrates	masculine	#	Σωκρᾰ́της
+soldier	masculine	#	στρᾰτῐώτης
+son	masculine	#	υἱός
+sound	masculine	#	ἦχος
+south	masculine	#	νότος
+sparrow	feminine	#	στρουθός
+spring	neuter	#	ἔᾰρ
+star	masculine	#	ᾰ̓στήρ
+stone	feminine	#	λῐ́θος
+street	feminine	#	ὁδός
+summer	neuter	#	θέρος
+sun	masculine	#	ἥλῐος
+swallow	feminine	#	χελῑδών
+swan	masculine	#	κῠ́κνος
+Thales	masculine	#	Θᾰλῆς
+thought	feminine	#	φροντῐ́ς
+Titan	masculine	#	Τῑτᾱ́ν
+tool	neuter	#	ἐργᾰλεῖον
+tooth	masculine	#	ὀδούς
+town	neuter	#	ᾰ̓́στῠ
+treasure	masculine	#	θησαυρός
+tree	neuter	#	δένδρον
+village	feminine	#	κώμη
+vulture	masculine	#	γῡ́ψ
+warmth	feminine	#	θέρμη
+water	neuter	#	ῠ̔́δωρ
+way	feminine	#	κέλευθος
+wealth	masculine	#	πλοῦτος
+west	feminine	#	δῠ́σῐς
+wind	masculine	#	ᾰ̓́νεμος
+window	feminine	#	θῠρῐ́ς
+winter	masculine	#	χειμών
+wolf	masculine	#	λῠ́κος
+woman	feminine	#	γῠνή
+wood	neuter	#	δόρῠ
+work	neuter	#	ἔργον
+worker	masculine	#	ἐργᾰ́της
+worm	masculine	#	σκώληξ
+year	neuter	#	ἔτος
+young-man	masculine	#	νεᾱνῐ́ᾱς
+Zeus	masculine	#	Ζεύς

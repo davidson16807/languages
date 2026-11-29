@@ -21,7 +21,8 @@ USAGE: python scrape_inflections.py <language-code> <output-directory>
 For every (part-of-speech, lemma) pair in translations.tsv,
 translations whose language code matches <language-code> are crawled in order until one is found that has an inflection table,
 and the tables of that translation are written to "scraped-<part-of-speech>s.tsv".
-Genders of nouns are also written to "scraped-genders.tsv".
+Lemmas that already appear in vetted tables are skipped, unless --rescrape is given.
+Genders of nouns are also written to "scraped-genders.tsv", next to the headword of the translation that has them.
 '''
 
 class Uniform:
@@ -157,14 +158,15 @@ class GenderWikiHtml:
 			level_id = int(language_section.name.replace('h',''))
 			part_of_speech_section = language_section.find_next(header(level_id+1), text=self.part_of_speech_text)
 			if part_of_speech_section:
-				gender_sections = language_section.find_all_next('span', class_='gender')
-				if gender_sections:
-					for gender in (gender_sections[0].text
+				headword = part_of_speech_section.find_next('strong', class_='headword')
+				gender_section = headword.find_next('span', class_='gender') if headword else None
+				if gender_section and gender_section.find_previous('strong', class_='headword') is headword:
+					for gender in (gender_section.text
 										.replace('n','neuter')
 										.replace('m','masculine')
 										.replace('f','feminine')
 										.split(' or ')):
-						yield [gender]
+						yield [headword.text, gender]
 
 
 ops = RowMajorTableOps()
@@ -234,6 +236,8 @@ def parse_translations(text):
 				_, part_of_speech, intent, lemma, word_url, gloss, language_code, translation_url = parameters[:8]
 				translations.append(Translation(part_of_speech, intent, lemma, gloss, language_code, *translation_url.split('#')))
 	return translations
+
+rescrape = '--rescrape' in sys.argv[1:]
 
 translations = []
 
@@ -324,7 +328,7 @@ for target_language_code, output_directory in code_directories:
 		lemma_html = [
 			(lemma, html_for_filepath(filepath))
 			for lemma in lemmas
-			if lemma not in done
+			if (rescrape or lemma not in done)
 			and (part_of_speech, lemma) in translations_for_part_of_speech_lemma
 			for translation in translations_for_part_of_speech_lemma[(part_of_speech, lemma)]
 			if os.path.exists(filepath:=filepath_for_url(translation.url))

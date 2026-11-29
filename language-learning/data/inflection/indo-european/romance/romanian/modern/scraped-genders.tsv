@@ -1,162 +1,245 @@
-focus	feminine
-thought	neuter
-thought	neuter
-thought	neuter
-thought	neuter
-thought	neuter
-thought	neuter
-thought	neuter
-thought	neuter
-ball	feminine
-ball	feminine
-ball	feminine
-ball	feminine
-ball	feminine
-ball	feminine
-bridge	neuter
-bridge	masculine
-sparrow	feminine
-sparrow	feminine
-swallow	feminine
-swallow	masculine
-swallow	feminine
-finch	feminine
-finch	neuter
-eagle	feminine
-eagle	feminine
-eagle	masculine
-eagle	feminine
-swan	feminine
-goose	masculine
-goose	feminine
-chicken	masculine
-chicken	feminine
-dove	masculine
-pigeon	masculine
-pigeon	feminine
-crow	feminine
-chick	masculine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-child	masculine
-child	feminine
-egg	neuter
-nest	neuter
-nest	neuter
-nest	neuter
-tree	feminine
-tree	masculine
-tree	masculine
-insect	feminine
-beetle	masculine
-louse	masculine
-garment	feminine
-garment	feminine
-garment	neuter
-fish	masculine
-forest	feminine
-forest	masculine
-forest	feminine
-gate	feminine
-gate	feminine
-gate	feminine
-hill	neuter
-hill	feminine
-coin	feminine
-wealth	feminine
-wealth	feminine
-wealth	feminine
-wealth	feminine
-beast	feminine
-beast	feminine
-other	feminine
-other	masculine
-other	neuter
-stone	feminine
-stone	feminine
-tool	feminine
-tool	feminine
-tool	neuter
-tool	feminine
-tool	neuter
-tool	feminine
-tool	feminine
-tool	neuter
-treasure	feminine
-treasure	neuter
-treasure	feminine
-heat	feminine
-heat	feminine
-wolf	masculine
-wood	neuter
-worker	masculine
-worker	feminine
-worker	masculine
-worker	feminine
-worker	feminine
-worm	masculine
-worm	feminine
-language	feminine
-town	neuter
-river	neuter
-river	neuter
-river	neuter
-river	neuter
-summer	feminine
-spring	feminine
-autumn	feminine
-winter	feminine
-year	masculine
-year	masculine
-day	feminine
-day	feminine
-day	feminine
-day	feminine
-moon	feminine
-moon	feminine
-sun	masculine
-sun	masculine
-planet	feminine
-planet	feminine
-planet	feminine
-star	feminine
-human	masculine
-human	masculine
-human	neuter
-human	masculine
-mother	feminine
-mother	feminine
-mother	feminine
-father	masculine
-grandmother	feminine
-grandmother	feminine
-grandmother	feminine
-grandfather	masculine
-grandfather	masculine
-grandfather	feminine
-grandfather	masculine
-grandfather	masculine
-grandfather	masculine
-north	neuter
-north	feminine
-north	neuter
-south	neuter
-south	feminine
-east	neuter
-east	neuter
-east	neuter
-west	neuter
-west	masculine
-west	neuter
-west	neuter
-flamingo	masculine
-bee	feminine
-city	neuter
-shirt	feminine
-present	neuter
-king	masculine
-log	masculine
-metal	neuter
-night	feminine
+attention	atenție	feminine
+focus	concentrare	feminine
+thought	gând	neuter
+thought	cuget	neuter
+thought	gând	neuter
+thought	gând	neuter
+thought	cuget	neuter
+thought	gând	neuter
+thought	gând	neuter
+thought	cuget	neuter
+ball	minge	feminine
+ball	bilă	feminine
+ball	bilă	feminine
+ball	minge	feminine
+ball	minge	feminine
+ball	bilă	feminine
+bird	pasăre	feminine
+bridge	pod	neuter
+bridge	punte	feminine
+sparrow	vrabie	feminine
+sparrow	vrabie	feminine
+swallow	rândunică	feminine
+swallow	lăstun	masculine
+swallow	rândunea	feminine
+finch	cinteză	feminine
+finch	fringilid	neuter
+eagle	acvilă	feminine
+eagle	aceră	feminine
+eagle	vultur	masculine
+eagle	pajură	feminine
+swan	lebădă	feminine
+goose	pui	masculine
+goose	găină	feminine
+chicken	pui	masculine
+chicken	găină	feminine
+dove	porumbel	masculine
+pigeon	porumbel	masculine
+pigeon	porumbă	feminine
+crow	cioară	feminine
+chick	pui	masculine
+child	fiu	masculine
+child	fiică	feminine
+child	copil	masculine
+child	copilă	feminine
+child	copil	masculine
+child	copilă	feminine
+egg	ou	neuter
+nest	cuib	neuter
+nest	cuib	neuter
+nest	cuibar	neuter
+tree	arbore	masculine
+tree	copac	masculine
+tree	pom	masculine
+boat	barcă	feminine
+boat	luntre	feminine
+boat	vapor	neuter
+book	carte	feminine
+bug	gândac	masculine
+bug	gânganie	feminine
+insect	insectă	feminine
+beetle	gândac	masculine
+louse	păduche	masculine
+clothing	îmbrăcăminte	feminine
+clothing	haină	feminine
+garment	rufe	feminine
+garment	haină	feminine
+garment	veșmânt	neuter
+dog	câine	masculine
+dog	cățea	feminine
+dog	câine	masculine
+door	ușă	feminine
+drum	tobă	feminine
+enemy	dușman	masculine
+enemy	inamic	masculine
+enemy	vrăjmaș	masculine
+enemy	inamică	feminine
+fish	pește	masculine
+fire	foc	neuter
+fire	incendiu	neuter
+food	aliment	neuter
+food	mâncare	feminine
+food	hrană	feminine
+food	alimentare	feminine
+food	nutriție	feminine
+food	aliment	neuter
+food	mâncare	feminine
+forest	pădure	feminine
+forest	codru	masculine
+forest	silvă	feminine
+gate	poartă	feminine
+gate	poartă	feminine
+gate	poartă	feminine
+gift	cadou	neuter
+gift	dar	neuter
+glass	sticlă	feminine
+guard	gardă	feminine
+guard	paznic	masculine
+guard	gardian	masculine
+guard	păzitor	masculine
+hill	deal	neuter
+hill	colină	feminine
+horse	cal	masculine
+horse	cabalin	neuter
+house	casă	feminine
+love	iubire	feminine
+love	dragoste	feminine
+love	amor	neuter
+love	iubi	masculine
+love	iubi	feminine
+money	ban	masculine
+money	ban	masculine
+money	bani	masculine pl
+coin	monedă	feminine
+wealth	avere	feminine
+wealth	bogăție	feminine
+wealth	avere	feminine
+wealth	bogăție	feminine
+monster	monstru	masculine
+beast	bestie	feminine
+beast	fiară	feminine
+name	nume	neuter
+other	alta	feminine
+other	alt	masculine
+rock	stâncă	feminine
+rock	rocă	feminine
+stone	piatră	feminine
+stone	piatră	feminine
+rope	frânghie	feminine
+rope	coardă	feminine
+rope	funie	feminine
+tool	sculă	feminine
+tool	unealtă	feminine
+tool	instrument	neuter
+tool	unealtă	feminine
+tool	instrument	neuter
+tool	unealtă	feminine
+tool	ustensilă	feminine
+tool	instrument	neuter
+treasure	comoară	feminine
+treasure	tezaur	neuter
+treasure	comoară	feminine
+warmth	căldură	feminine
+heat	căldură	feminine
+heat	căldură	feminine
+water	apă	feminine
+way	cale	feminine
+way	drum	neuter
+wind	vânt	neuter
+wolf	lup	masculine
+wood	lemn	neuter
+work	muncă	feminine
+work	serviciu	neuter
+work	ocupație	feminine
+work	îndeletnicire	feminine
+worker	lucrător	masculine
+worker	lucrătoare	feminine
+worker	muncitor	masculine
+worker	muncitoare	feminine
+worker	angajată	feminine
+worm	vierme	masculine
+worm	râmă	feminine
+language	limbă	feminine
+town	oraș	neuter
+river	râu	neuter
+river	fluviu	neuter
+river	râu	neuter
+river	fluviu	neuter
+summer	vară	feminine
+spring	primăvară	feminine
+autumn	toamnă	feminine
+winter	iarnă	feminine
+year	an	masculine
+year	an	masculine
+day	zi	feminine
+day	zi	feminine
+day	zi	feminine
+day	zi	feminine
+moon	lună	feminine
+moon	lună	feminine
+sun	soare	masculine
+sun	soare	masculine
+planet	planetă	feminine
+planet	planetă	feminine
+planet	planetă	feminine
+star	stea	feminine
+man	bărbat	masculine
+man	om	masculine
+woman	femeie	feminine
+woman	muiere	feminine
+woman	doamnă	feminine
+human	om	masculine
+human	uman	masculine
+human	om	masculine
+animal	animal	neuter
+animal	fiară	feminine
+animal	animal	neuter
+animal	jivină	feminine
+animal	animal	neuter
+animal	jivină	feminine
+livestock	șeptel	neuter
+son	fiu	masculine
+son	fiu	masculine
+daughter	fiică	feminine
+mother	mamă	feminine
+mother	maică	feminine
+mother	mamă	feminine
+father	tată	masculine
+brother	frate	masculine
+brother	frate	masculine
+sister	soră	feminine
+sister	surori	feminine pl
+sister	soră	feminine
+grandmother	bunică	feminine
+grandmother	mamaie	feminine
+grandmother	mamă mare	feminine
+grandfather	bunic	masculine
+grandfather	tataie	masculine
+grandfather	tată mare	feminine
+grandfather	străbunic	masculine
+grandfather	strămoș	masculine
+grandfather	străbun	masculine
+sound	sunet	neuter
+size	mărime	feminine
+north	nord	neuter
+north	miazănoapte	feminine
+north	septentrion	neuter
+south	sud	neuter
+south	miazăzi	feminine
+east	est	neuter
+east	orient	neuter
+east	răsărit	neuter
+west	vest	neuter
+west	apus	neuter
+west	occident	neuter
+flamingo	flamingo	masculine
+bee	albină	feminine
+city	oraș	neuter
+shirt	cămașă	feminine
+present	cadou	neuter
+idea	idee	feminine
+idea	idee	feminine
+king	rege	masculine
+log	buștean	masculine
+metal	metal	neuter
+night	noapte	feminine

@@ -1,221 +1,399 @@
-focus	feminine ineuteraneuter
-focus	feminine ineuteraneuter
-focus	neuter ineuteraneuter
-focus	neuter ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-thought	feminine ineuteraneuter
-ball	masculine ineuteraneuter
-ball	feminine ineuteraneuter
-ball	masculine ineuteraneuter
-ball	masculine ineuteraneuter
-ball	masculine ineuteraneuter
-ball	masculine ineuteraneuter
-bridge	masculine ineuteraneuter
-sparrow	masculine aneuterimasculine
-sparrow	masculine aneuterimasculine
-sparrow	masculine aneuterimasculine
-swallow	feminine aneuterimasculine
-finch	masculine aneuterimasculine
-eagle	masculine aneuterimasculine
-eagle	feminine aneuterimasculine
-swan	masculine aneuterimasculine
-flamingo	masculine aneuterimasculine
-goose	masculine aneuterimasculine
-goose	feminine aneuterimasculine
-goose	masculine aneuterimasculine
-chicken	masculine aneuterimasculine
-chicken	feminine aneuterimasculine
-chicken	masculine aneuterimasculine
-dove	masculine aneuterimasculine
-dove	feminine aneuterimasculine
-dove	feminine aneuterimasculine
-pigeon	masculine aneuterimasculine
-pigeon	feminine aneuterimasculine
-crow	feminine aneuterimasculine
-chick	masculine aneuterimasculine
-child	masculine aneuterimasculine
-child	neuter aneuterimasculine
-child	neuter aneuterimasculine
-child	masculine aneuterimasculine
-child	neuter aneuterimasculine
-egg	neuter ineuteraneuter
-nest	neuter ineuteraneuter
-nest	neuter ineuteraneuter
-tree	neuter ineuteraneuter
-tree	neuter ineuteraneuter
-insect	neuter aneuterimasculine
-insect	feminine aneuterimasculine
-insect	feminine aneuterimasculine
-insect	feminine ineuteraneuter
-insect	feminine aneuterimasculine
-insect	feminine aneuterimasculine
-insect	feminine ineuteraneuter
-beetle	masculine aneuterimasculine
-louse	feminine aneuterimasculine
-louse	feminine aneuterimasculine
-louse	feminine aneuterimasculine pl
-louse	feminine aneuterimasculine
-garment	masculine ineuteraneuter
-garment	feminine ineuteraneuter
-fish	feminine aneuterimasculine
-fish	feminine ineuteraneuter
-forest	masculine ineuteraneuter
-gate	neuter ineuteraneuter pl
-gate	neuter ineuteraneuter pl
-gate	feminine ineuteraneuter
-hill	masculine ineuteraneuter
-hill	feminine ineuteraneuter
-hill	feminine ineuteraneuter
-hill	masculine ineuteraneuter
-hill	neuter ineuteraneuter
-log	neuter ineuteraneuter
-log	neuter ineuteraneuter
-log	feminine ineuteraneuter
-metal	masculine ineuteraneuter
-metal	masculine ineuteraneuter
-coin	feminine ineuteraneuter
-wealth	neuter ineuteraneuter
-wealth	neuter ineuteraneuter
-beast	masculine aneuterimasculine
-beast	neuter aneuterimasculine
-beast	feminine aneuterimasculine
-beast	feminine aneuterimasculine
-stone	masculine ineuteraneuter
-stone	masculine ineuteraneuter
-stone	masculine ineuteraneuter
-tool	masculine ineuteraneuter
-tool	neuter ineuteraneuter
-tool	neuter ineuteraneuter
-tool	masculine ineuteraneuter
-tool	neuter ineuteraneuter
-treasure	neuter ineuteraneuter
-treasure	feminine ineuteraneuter
-treasure	masculine ineuteraneuter
-treasure	feminine ineuteraneuter
-heat	neuter ineuteraneuter
-heat	masculine ineuteraneuter
-heat	feminine ineuteraneuter
-heat	masculine ineuteraneuter
-heat	masculine ineuteraneuter
-heat	neuter ineuteraneuter
-heat	masculine ineuteraneuter
-heat	feminine ineuteraneuter
-wolf	masculine aneuterimasculine
-wolf	feminine aneuterimasculine
-wood	neuter ineuteraneuter
-wood	feminine ineuteraneuter
-wood	masculine ineuteraneuter
-wood	masculine ineuteraneuter
-wood	neuter ineuteraneuter
-wood	feminine ineuteraneuter
-worker	masculine aneuterimasculine
-worker	feminine aneuterimasculine
-worker	masculine aneuterimasculine
-worker	masculine aneuterimasculine
-worker	masculine aneuterimasculine
-worker	feminine aneuterimasculine
-worker	masculine aneuterimasculine
-worker	feminine aneuterimasculine
-worm	masculine aneuterimasculine
-worm	masculine ineuteraneuter
-worm	masculine aneuterimasculine
-worm	masculine aneuterimasculine
-language	masculine ineuteraneuter
-language	masculine aneuterimasculine
-language	feminine ineuteraneuter
-town	masculine ineuteraneuter
-town	masculine ineuteraneuter
-town	masculine ineuteraneuter
-town	neuter ineuteraneuter
-town	masculine ineuteraneuter
-river	feminine ineuteraneuter
-river	feminine ineuteraneuter
-river	feminine ineuteraneuter
-summer	neuter ineuteraneuter
-spring	feminine ineuteraneuter
-spring	feminine ineuteraneuter
-spring	feminine ineuteraneuter
-autumn	feminine ineuteraneuter
-winter	feminine ineuteraneuter
-year	masculine ineuteraneuter
-year	neuter ineuteraneuter pl
-year	neuter ineuteraneuter
-year	feminine ineuteraneuter
-year	masculine ineuteraneuter
-year	masculine ineuteraneuter
-day	masculine ineuteraneuter
-day	feminine ineuteraneuter pl
-day	masculine ineuteraneuter pl
-day	masculine ineuteraneuter
-day	feminine ineuteraneuter pl
-day	masculine ineuteraneuter pl
-day	masculine ineuteraneuter
-day	feminine ineuteraneuter pl
-day	masculine ineuteraneuter pl
-day	masculine ineuteraneuter
-moon	feminine ineuteraneuter
-moon	masculine ineuteraneuter
-moon	masculine aneuterimasculine
-moon	feminine ineuteraneuter
-moon	masculine ineuteraneuter
-sun	neuter ineuteraneuter
-planet	feminine ineuteraneuter
-planet	feminine ineuteraneuter
-planet	feminine ineuteraneuter
-star	feminine ineuteraneuter
-human	masculine aneuterimasculine
-human	masculine aneuterimasculine pl
-human	masculine aneuterimasculine
-human	masculine aneuterimasculine pl
-mother	feminine aneuterimasculine
-mother	feminine aneuterimasculine
-mother	feminine ineuteraneuter
-mother	feminine aneuterimasculine
-mother	feminine aneuterimasculine
-father	masculine aneuterimasculine
-father	masculine aneuterimasculine
-father	masculine ineuteraneuter
-father	masculine aneuterimasculine
-father	masculine aneuterimasculine
-father	masculine aneuterimasculine
-father	masculine aneuterimasculine
-father	masculine aneuterimasculine
-sister	feminine aneuterimasculine
-sister	feminine aneuterimasculine
-sister	feminine aneuterimasculine
-grandmother	feminine aneuterimasculine
-grandmother	feminine aneuterimasculine
-grandmother	feminine aneuterimasculine
-grandmother	feminine aneuterimasculine
-grandmother	feminine aneuterimasculine
-grandmother	feminine ineuteraneuter
-grandfather	masculine aneuterimasculine
-grandfather	masculine aneuterimasculine
-grandfather	masculine aneuterimasculine
-north	masculine ineuteraneuter
-north	masculine ineuteraneuter
-north	feminine ineuteraneuter
-south	masculine ineuteraneuter
-south	masculine ineuteraneuter
-south	masculine ineuteraneuter
-east	masculine ineuteraneuter
-east	masculine ineuteraneuter
-east	masculine ineuteraneuter
-west	masculine ineuteraneuter
-west	masculine ineuteraneuter
-west	masculine ineuteraneuter
-bee	feminine aneuterimasculine
-city	masculine ineuteraneuter
-shirt	feminine ineuteraneuter
-present	masculine ineuteraneuter
-king	masculine aneuterimasculine
-maternal-grandmother	feminine aneuterimasculine
-night	feminine ineuteraneuter
-paternal-grandmother	feminine aneuterimasculine
+attention	внима́ние	neuter ineuteraneuter
+attention	внима́тельность	feminine ineuteraneuter
+focus	концентра́ция	feminine ineuteraneuter
+focus	концентра́ция	feminine ineuteraneuter
+focus	сосредото́чение	neuter ineuteraneuter
+focus	средото́чие	neuter ineuteraneuter
+thought	мысль	feminine ineuteraneuter
+thought	ду́ма	feminine ineuteraneuter
+thought	иде́я	feminine ineuteraneuter
+thought	мысль	feminine ineuteraneuter
+thought	ду́ма	feminine ineuteraneuter
+thought	иде́я	feminine ineuteraneuter
+thought	мысль	feminine ineuteraneuter
+thought	ду́ма	feminine ineuteraneuter
+thought	иде́я	feminine ineuteraneuter
+ball	шар	masculine ineuteraneuter
+ball	сфе́ра	feminine ineuteraneuter
+ball	мяч	masculine ineuteraneuter
+ball	мя́чик	masculine ineuteraneuter
+ball	шар	masculine ineuteraneuter
+ball	ша́рик	masculine ineuteraneuter
+bird	пти́ца	feminine aneuterimasculine
+bird	пта́шка	feminine aneuterimasculine
+bird	птах	masculine aneuterimasculine
+bird	пта́ха	feminine aneuterimasculine
+bridge	мост	masculine ineuteraneuter
+sparrow	воробе́й	masculine aneuterimasculine
+sparrow	воро́бышек	masculine aneuterimasculine
+sparrow	воро́бушек	masculine aneuterimasculine
+swallow	ла́сточка	feminine aneuterimasculine
+finch	зя́блик	masculine aneuterimasculine
+eagle	орёл	masculine aneuterimasculine
+eagle	орли́ца	feminine aneuterimasculine
+swan	ле́бедь	masculine aneuterimasculine
+flamingo	флами́нго	masculine aneuterimasculine
+goose	цыплёнок	masculine aneuterimasculine
+goose	ку́рица	feminine aneuterimasculine
+goose	пету́х	masculine aneuterimasculine
+chicken	цыплёнок	masculine aneuterimasculine
+chicken	ку́рица	feminine aneuterimasculine
+chicken	пету́х	masculine aneuterimasculine
+dove	го́лубь	masculine aneuterimasculine
+dove	голу́бка	feminine aneuterimasculine
+dove	го́рлица	feminine aneuterimasculine
+pigeon	го́лубь	masculine aneuterimasculine
+pigeon	голу́бка	feminine aneuterimasculine
+crow	воро́на	feminine aneuterimasculine
+chick	птене́ц	masculine aneuterimasculine
+child	ребёнок	masculine aneuterimasculine
+child	дитя́	neuter aneuterimasculine
+child	ча́до	neuter aneuterimasculine
+child	ребёнок	masculine aneuterimasculine
+child	дитя́	neuter aneuterimasculine
+egg	яйцо́	neuter ineuteraneuter
+nest	гнездо́	neuter ineuteraneuter
+nest	гнездо́	neuter ineuteraneuter
+tree	де́рево	neuter ineuteraneuter
+tree	дре́во	neuter ineuteraneuter
+boat	ло́дка	feminine ineuteraneuter
+boat	шлю́пка	feminine ineuteraneuter
+boat	бот	masculine ineuteraneuter
+boat	чёлн	masculine ineuteraneuter
+boat	ладья́	feminine ineuteraneuter
+book	кни́га	feminine ineuteraneuter
+book	кни́жка	feminine ineuteraneuter
+bug	клоп	masculine aneuterimasculine
+bug	бука́шка	feminine aneuterimasculine
+bug	козя́вка	feminine aneuterimasculine
+bug	козя́вка	feminine ineuteraneuter
+bug	насеко́мое	neuter aneuterimasculine
+insect	насеко́мое	neuter aneuterimasculine
+insect	бука́шка	feminine aneuterimasculine
+insect	козя́вка	feminine aneuterimasculine
+insect	козя́вка	feminine ineuteraneuter
+insect	бука́шка	feminine aneuterimasculine
+insect	козя́вка	feminine aneuterimasculine
+insect	козя́вка	feminine ineuteraneuter
+beetle	жук	masculine aneuterimasculine
+louse	вошь	feminine aneuterimasculine
+louse	вши	feminine aneuterimasculine
+louse	вши	feminine aneuterimasculine pl
+louse	во́шка	feminine aneuterimasculine
+clothing	оде́жда	feminine ineuteraneuter
+garment	предме́т	masculine ineuteraneuter
+garment	оде́жда	feminine ineuteraneuter
+dog	соба́ка	feminine aneuterimasculine
+dog	пёс	masculine aneuterimasculine
+dog	пси́на	feminine ineuteraneuter
+dog	пси́на	feminine aneuterimasculine
+dog	кобе́ль	masculine aneuterimasculine
+dog	пёс	masculine aneuterimasculine
+door	дверь	feminine ineuteraneuter
+door	две́ри	feminine ineuteraneuter
+door	две́ри	feminine ineuteraneuter pl
+drum	бараба́н	masculine ineuteraneuter
+drum	бу́бен	masculine ineuteraneuter
+enemy	враг	masculine aneuterimasculine
+enemy	проти́вник	masculine aneuterimasculine
+enemy	проти́вница	feminine aneuterimasculine
+enemy	неприя́тель	masculine aneuterimasculine
+enemy	неприя́тельница	feminine aneuterimasculine
+enemy	не́друг	masculine aneuterimasculine
+enemy	во́рог	masculine aneuterimasculine
+fish	ры́ба	feminine aneuterimasculine
+fish	ры́ба	feminine ineuteraneuter
+fire	ого́нь	masculine ineuteraneuter
+fire	ого́нь	masculine ineuteraneuter
+fire	оча́г	masculine ineuteraneuter
+fire	костёр	masculine ineuteraneuter
+fire	пожа́р	masculine ineuteraneuter
+food	еда́	feminine ineuteraneuter
+food	пи́ща	feminine ineuteraneuter
+food	пита́ние	neuter ineuteraneuter
+food	корм	masculine ineuteraneuter
+food	харчи́	masculine ineuteraneuter pl
+food	кормёжка	feminine ineuteraneuter
+food	жратва́	feminine ineuteraneuter
+food	ха́вчик	masculine ineuteraneuter
+food	ха́вка	feminine ineuteraneuter
+food	ежа́	masculine aneuterimasculine
+food	ежа́	masculine ineuteraneuter
+food	пи́ща	feminine ineuteraneuter
+food	еда́	feminine ineuteraneuter
+food	корм	masculine ineuteraneuter
+food	пи́ща	feminine ineuteraneuter
+food	пита́ние	neuter ineuteraneuter
+forest	лес	masculine ineuteraneuter
+gate	воро́та	neuter ineuteraneuter pl
+gate	врата́	neuter ineuteraneuter pl
+gate	кали́тка	feminine ineuteraneuter
+gift	пода́рок	masculine ineuteraneuter
+gift	дар	masculine ineuteraneuter
+gift	презе́нт	masculine ineuteraneuter
+gift	гости́нец	masculine ineuteraneuter
+glass	стекло́	neuter ineuteraneuter
+guard	стра́жник	masculine aneuterimasculine
+guard	страж	masculine aneuterimasculine
+guard	охра́нник	masculine aneuterimasculine
+guard	сто́рож	masculine aneuterimasculine
+guard	конвои́р	masculine aneuterimasculine
+guard	часово́й	masculine aneuterimasculine
+guard	карау́льный	masculine aneuterimasculine
+hill	холм	masculine ineuteraneuter
+hill	го́рка	feminine ineuteraneuter
+hill	высота́	feminine ineuteraneuter
+hill	приго́рок	masculine ineuteraneuter
+hill	возвыше́ние	neuter ineuteraneuter
+horse	ло́шадь	feminine aneuterimasculine
+horse	конь	masculine aneuterimasculine
+horse	ло́шадь	feminine aneuterimasculine
+house	дом	masculine ineuteraneuter
+house	дом	masculine ineuteraneuter
+house	дом	masculine ineuteraneuter
+log	бревно́	neuter ineuteraneuter
+log	поле́но	neuter ineuteraneuter
+log	коло́да	feminine ineuteraneuter
+love	любо́вь	feminine ineuteraneuter
+idea	иде́я	feminine ineuteraneuter
+idea	иде́я	feminine ineuteraneuter
+metal	мета́лл	masculine ineuteraneuter
+metal	круше́ц	masculine ineuteraneuter
+money	де́ньги	feminine ineuteraneuter pl
+money	де́нежки	feminine ineuteraneuter pl
+money	деньжа́та	neuter ineuteraneuter pl
+money	ба́бки	feminine ineuteraneuter pl
+money	ба́шли	feminine ineuteraneuter pl
+money	бабло́	neuter ineuteraneuter
+money	бабо́сы	masculine ineuteraneuter pl
+money	бабло́сы	masculine ineuteraneuter pl
+money	лавэ́	neuter ineuteraneuter pl
+money	пе́нязь	masculine ineuteraneuter
+money	де́ньги	feminine ineuteraneuter pl
+money	валю́та	feminine ineuteraneuter
+money	нали́чные	feminine ineuteraneuter pl
+money	нал	masculine ineuteraneuter
+money	бога́тство	neuter ineuteraneuter
+coin	моне́та	feminine ineuteraneuter
+wealth	бога́тство	neuter ineuteraneuter
+wealth	благосостоя́ние	neuter ineuteraneuter
+monster	чудо́вище	neuter aneuterimasculine
+monster	монстр	masculine aneuterimasculine
+monster	страши́лище	neuter aneuterimasculine
+monster	чу́дище	neuter aneuterimasculine
+monster	потво́р	masculine aneuterimasculine
+monster	уро́д	masculine aneuterimasculine
+monster	чудо́вище	neuter aneuterimasculine
+monster	чу́дище	neuter aneuterimasculine
+monster	страши́лище	neuter aneuterimasculine
+monster	пу́гало	neuter ineuteraneuter
+monster	чу́чело	neuter ineuteraneuter
+beast	зверь	masculine aneuterimasculine
+beast	живо́тное	neuter aneuterimasculine
+beast	тварь	feminine aneuterimasculine
+beast	бе́стия	feminine aneuterimasculine
+name	и́мя	neuter ineuteraneuter
+name	назва́ние	neuter ineuteraneuter
+name	наименова́ние	neuter ineuteraneuter
+stone	ка́мень	masculine ineuteraneuter
+stone	ка́мень	masculine ineuteraneuter
+stone	ка́мешек	masculine ineuteraneuter
+rope	верёвка	feminine ineuteraneuter
+rope	трос	masculine ineuteraneuter
+rope	кана́т	masculine ineuteraneuter
+rope	бечёвка	feminine ineuteraneuter
+rope	верёвка	feminine ineuteraneuter
+tool	инструме́нт	masculine ineuteraneuter
+tool	ору́дие	neuter ineuteraneuter
+tool	ору́дие	neuter ineuteraneuter
+tool	инструме́нт	masculine ineuteraneuter
+tool	сре́дство	neuter ineuteraneuter
+treasure	сокро́вище	neuter ineuteraneuter
+treasure	драгоце́нность	feminine ineuteraneuter
+treasure	клад	masculine ineuteraneuter
+treasure	драгоце́нность	feminine ineuteraneuter
+warmth	тепло́	neuter ineuteraneuter
+warmth	теплота́	feminine ineuteraneuter
+heat	тепло́	neuter ineuteraneuter
+heat	жар	masculine ineuteraneuter
+heat	теплота́	feminine ineuteraneuter
+heat	нагре́в	masculine ineuteraneuter
+heat	нака́л	masculine ineuteraneuter
+heat	тепло́	neuter ineuteraneuter
+heat	жар	masculine ineuteraneuter
+heat	жара́	feminine ineuteraneuter
+water	вода́	feminine ineuteraneuter
+way	путь	masculine ineuteraneuter
+way	доро́га	feminine ineuteraneuter
+wind	ве́тер	masculine ineuteraneuter
+wind	тече́ние	neuter ineuteraneuter
+wind	тече́ние	neuter ineuteraneuter
+wolf	волк	masculine aneuterimasculine
+wolf	волчи́ца	feminine aneuterimasculine
+wood	де́рево	neuter ineuteraneuter
+wood	древеси́на	feminine ineuteraneuter
+wood	лес	masculine ineuteraneuter
+wood	лесоматериа́л	masculine ineuteraneuter
+wood	де́рево	neuter ineuteraneuter
+wood	древеси́на	feminine ineuteraneuter
+work	рабо́та	feminine ineuteraneuter
+work	труд	masculine ineuteraneuter
+worker	рабо́тник	masculine aneuterimasculine
+worker	рабо́тница	feminine aneuterimasculine
+worker	рабо́чий	masculine aneuterimasculine
+worker	рабо́чий	masculine aneuterimasculine
+worker	трудя́щийся	masculine aneuterimasculine
+worker	трудя́щаяся	feminine aneuterimasculine
+worker	тру́женик	masculine aneuterimasculine
+worker	тру́женица	feminine aneuterimasculine
+worm	червь	masculine aneuterimasculine
+worm	червь	masculine ineuteraneuter
+worm	червя́к	masculine aneuterimasculine
+worm	глист	masculine aneuterimasculine
+language	язы́к	masculine ineuteraneuter
+language	язы́к	masculine aneuterimasculine
+language	речь	feminine ineuteraneuter
+town	го́род	masculine ineuteraneuter
+town	городо́к	masculine ineuteraneuter
+town	посёлок	masculine ineuteraneuter
+town	месте́чко	neuter ineuteraneuter
+town	град	masculine ineuteraneuter
+river	река́	feminine ineuteraneuter
+river	ре́чка	feminine ineuteraneuter
+river	река́	feminine ineuteraneuter
+summer	ле́то	neuter ineuteraneuter
+spring	весна́	feminine ineuteraneuter
+spring	весна́	feminine ineuteraneuter
+spring	весна́	feminine ineuteraneuter
+autumn	о́сень	feminine ineuteraneuter
+winter	зима́	feminine ineuteraneuter
+year	год	masculine ineuteraneuter
+year	лет	neuter ineuteraneuter pl
+year	ле́то	neuter ineuteraneuter
+year	годи́на	feminine ineuteraneuter
+year	год	masculine ineuteraneuter
+year	год	masculine ineuteraneuter
+day	день	masculine ineuteraneuter
+day	су́тки	feminine ineuteraneuter pl
+day	су́тки	masculine ineuteraneuter pl
+day	день	masculine ineuteraneuter
+day	су́тки	feminine ineuteraneuter pl
+day	су́тки	masculine ineuteraneuter pl
+day	день	masculine ineuteraneuter
+day	су́тки	feminine ineuteraneuter pl
+day	су́тки	masculine ineuteraneuter pl
+day	день	masculine ineuteraneuter
+moon	луна́	feminine ineuteraneuter
+moon	ме́сяц	masculine ineuteraneuter
+moon	спу́тник	masculine aneuterimasculine
+moon	луна́	feminine ineuteraneuter
+moon	сателли́т	masculine ineuteraneuter
+sun	со́лнце	neuter ineuteraneuter
+planet	плане́та	feminine ineuteraneuter
+planet	плане́та	feminine ineuteraneuter
+planet	плане́та	feminine ineuteraneuter
+star	звезда́	feminine ineuteraneuter
+man	мужчи́на	masculine aneuterimasculine
+man	муж	masculine aneuterimasculine
+man	мужи́к	masculine aneuterimasculine
+woman	же́нщина	feminine aneuterimasculine
+woman	жена́	feminine aneuterimasculine
+woman	ба́ба	feminine aneuterimasculine
+woman	ба́ба	feminine ineuteraneuter
+human	челове́к	masculine aneuterimasculine
+human	лю́ди	masculine aneuterimasculine pl
+human	челове́к	masculine aneuterimasculine
+human	лю́ди	masculine aneuterimasculine pl
+animal	живо́тное	neuter aneuterimasculine
+animal	зверь	masculine aneuterimasculine
+animal	тварь	feminine aneuterimasculine
+animal	скоти́на	feminine aneuterimasculine
+animal	животи́на	feminine aneuterimasculine
+animal	живо́тное	neuter aneuterimasculine
+animal	зверь	masculine aneuterimasculine
+animal	тварь	feminine aneuterimasculine
+animal	скоти́на	feminine aneuterimasculine
+animal	животи́на	feminine aneuterimasculine
+animal	живо́тное	neuter aneuterimasculine
+animal	зверь	masculine aneuterimasculine
+animal	тварь	feminine aneuterimasculine
+animal	скоти́на	feminine aneuterimasculine
+animal	животи́на	feminine aneuterimasculine
+livestock	поголо́вье	neuter ineuteraneuter
+livestock	поголо́вье	neuter ineuteraneuter
+livestock	скоти́на	feminine aneuterimasculine
+livestock	скот	masculine ineuteraneuter
+son	сын	masculine aneuterimasculine
+son	сыно́к	masculine aneuterimasculine
+daughter	дочь	feminine aneuterimasculine
+daughter	до́чка	feminine aneuterimasculine
+daughter	до́чка	feminine ineuteraneuter
+daughter	дщерь	feminine aneuterimasculine
+mother	мать	feminine aneuterimasculine
+mother	ма́ма	feminine aneuterimasculine
+mother	ма́ма	feminine ineuteraneuter
+mother	ма́тушка	feminine aneuterimasculine
+mother	мама́ша	feminine aneuterimasculine
+father	оте́ц	masculine aneuterimasculine
+father	па́па	masculine aneuterimasculine
+father	па́па	masculine ineuteraneuter
+father	ба́тя	masculine aneuterimasculine
+father	ба́тюшка	masculine aneuterimasculine
+father	ба́тька	masculine aneuterimasculine
+father	папа́ша	masculine aneuterimasculine
+father	тя́тя	masculine aneuterimasculine
+brother	брат	masculine aneuterimasculine
+brother	бра́тец	masculine aneuterimasculine
+brother	брати́шка	masculine aneuterimasculine
+brother	брата́н	masculine aneuterimasculine
+brother	брат	masculine aneuterimasculine
+sister	сестра́	feminine aneuterimasculine
+sister	сестри́ца	feminine aneuterimasculine
+sister	сестри́чка	feminine aneuterimasculine
+grandmother	ба́бушка	feminine aneuterimasculine
+grandmother	бабу́ля	feminine aneuterimasculine
+grandmother	бабу́ся	feminine aneuterimasculine
+grandmother	ба́бка	feminine aneuterimasculine
+grandmother	ба́ба	feminine aneuterimasculine
+grandmother	ба́ба	feminine ineuteraneuter
+grandfather	де́душка	masculine aneuterimasculine
+grandfather	дед	masculine aneuterimasculine
+grandfather	деду́ля	masculine aneuterimasculine
+sound	звук	masculine ineuteraneuter
+sound	шум	masculine ineuteraneuter
+sound	звук	masculine ineuteraneuter
+size	разме́р	masculine ineuteraneuter
+size	величина́	feminine ineuteraneuter
+size	объём	masculine ineuteraneuter
+north	се́вер	masculine ineuteraneuter
+north	норд	masculine ineuteraneuter
+north	по́лночь	feminine ineuteraneuter
+south	юг	masculine ineuteraneuter
+south	зюйд	masculine ineuteraneuter
+south	по́лдень	masculine ineuteraneuter
+east	восто́к	masculine ineuteraneuter
+east	ост	masculine ineuteraneuter
+east	восхо́д	masculine ineuteraneuter
+west	за́пад	masculine ineuteraneuter
+west	вест	masculine ineuteraneuter
+west	захо́д	masculine ineuteraneuter
+bathhouse	ба́ня	feminine ineuteraneuter
+bone	кость	feminine ineuteraneuter
+bee	пчела́	feminine aneuterimasculine
+building	зда́ние	neuter ineuteraneuter
+city	го́род	masculine ineuteraneuter
+shirt	руба́шка	feminine ineuteraneuter
+comment	коммента́рий	masculine ineuteraneuter
+present	пода́рок	masculine ineuteraneuter
+hero	геро́й	masculine aneuterimasculine
+job	рабо́та	feminine ineuteraneuter
+king	коро́ль	masculine aneuterimasculine
+line	ли́ния	feminine ineuteraneuter
+maternal-grandmother	ба́бушка	feminine aneuterimasculine
+mouse	мышь	feminine aneuterimasculine
+movie	фильм	masculine ineuteraneuter
+night	ночь	feminine ineuteraneuter
+paternal-grandmother	ба́бушка	feminine aneuterimasculine
+place	ме́сто	neuter ineuteraneuter
+sea	мо́ре	neuter ineuteraneuter
+writer	писа́тель	masculine aneuterimasculine

@@ -1,222 +1,216 @@
-ball	masculine
-ball	masculine
-ball	neuter
-ball	neuter
-bird	masculine
-bird	masculine
-bridge	masculine
-sparrow	masculine
-eagle	masculine
-swan	masculine
-goose	masculine
-chicken	masculine
-dove	masculine
-pigeon	masculine
-crow	masculine
-child	masculine
-child	masculine
-child	masculine
-child	neuter
-child	masculine
-egg	masculine
-egg	neuter
-nest	neuter
-tree	masculine
-tree	masculine
-tree	masculine
-tree	masculine
-boat	feminine
-boat	masculine
-boat	neuter
-book	neuter
-book	masculine
-insect	masculine
-beetle	masculine
-louse	feminine
-clothing	neuter
-clothing	neuter
-garment	neuter
-garment	neuter
-dog	masculine
-dog	masculine
-dog	masculine
-door	feminine
-door	neuter
-drum	masculine
-drum	feminine
-enemy	masculine
-enemy	masculine
-enemy	masculine
-fish	masculine
-fish	masculine
-fish	masculine
-fire	masculine
-fire	masculine
-fire	masculine
-fire	masculine
-fire	neuter
-fire	masculine
-food	neuter
-food	neuter
-food	neuter
-food	neuter
-food	masculine
-food	masculine
-forest	feminine
-forest	neuter
-gift	neuter
-gift	masculine
-gift	neuter
-gift	neuter
-glass	masculine
-glass	neuter
-hill	masculine
-horse	masculine
-horse	masculine
-horse	masculine
-horse	masculine
-horse	masculine
-house	masculine
-house	neuter
-house	masculine
-house	neuter
-house	neuter
-house	neuter
-love	masculine
-love	masculine
-love	neuter
-metal	masculine
-metal	neuter
-metal	masculine
-metal	neuter
-money	neuter
-money	masculine
-money	neuter
-coin	neuter
-wealth	masculine
-name	neuter
-stone	feminine
-stone	feminine
-rope	feminine
-tool	neuter
-treasure	masculine
-treasure	neuter
-warmth	neuter
-warmth	masculine
-heat	masculine
-heat	masculine
-heat	neuter
-heat	masculine
-water	feminine
-water	masculine
-water	neuter
-way	masculine
-way	masculine
-wind	masculine
-wind	masculine
-wind	masculine
-wind	masculine
-wind	masculine
-wolf	masculine
-wood	neuter
-wood	neuter
-work	neuter
-work	neuter
-worm	masculine
-language	feminine
-town	neuter
-river	feminine
-river	neuter
-summer	masculine
-spring	masculine
-winter	masculine
-winter	masculine
-year	neuter
-year	masculine
-day	neuter
-day	masculine
-day	neuter
-day	masculine
-moon	masculine
-moon	masculine
-sun	masculine
-sun	masculine
-planet	masculine
-planet	masculine
-planet	masculine
-star	feminine
-star	feminine
-star	neuter
-star	masculine
-man	masculine
-man	masculine
-man	masculine
-woman	feminine
-woman	feminine
-woman	feminine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-human	masculine
-animal	masculine
-animal	neuter
-animal	masculine
-animal	masculine
-son	masculine
-son	masculine
-son	masculine
-daughter	feminine
-daughter	feminine
-daughter	feminine
-mother	feminine
-mother	feminine
-mother	feminine
-father	masculine
-father	masculine
-brother	masculine
-brother	masculine
-sister	feminine
-sister	feminine
-sister	feminine
-grandmother	feminine
-grandfather	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-sound	masculine
-north	neuter
-south	masculine
-west	feminine
-Agni	masculine
-army	feminine
-bee	masculine
-city	neuter
-cow	masculine
-desire	masculine
-earth	feminine
-present	neuter
-god	masculine
-goddess	feminine
-honey	neuter
-king	masculine
-maiden	feminine
-mars	neuter
-maternal-grandfather	masculine
-mind	neuter
-motion	feminine
-night	feminine
-paternal-grandmother	feminine
-venus	masculine
-wife	feminine
-yogi	masculine
-yoke	neuter
+ball	गु॒ड	masculine
+ball	पिण्ड॑	masculine
+ball	पिण्ड॑	neuter
+ball	कन्दुक	neuter
+bird	वि	masculine
+bird	प॒क्षिन्	masculine
+bridge	सेतु॑	masculine
+sparrow	चटक	masculine
+eagle	श्ये॒न	masculine
+swan	हं॒स	masculine
+goose	कु॒क्कु॒ट	masculine
+chicken	कु॒क्कु॒ट	masculine
+dove	क॒पोत॑	masculine
+pigeon	क॒पोत॑	masculine
+crow	काक	masculine
+child	शिशु॑	masculine
+child	बालक	masculine
+child	जा॒त	masculine
+child	जा॒त	neuter
+child	शिशु॑	masculine
+egg	अ॒ण्ड	masculine
+egg	अ॒ण्ड	neuter
+nest	स्वस॑र	neuter
+tree	तरु	masculine
+tree	द्रुम	masculine
+tree	वृ॒क्ष	masculine
+tree	कुज	masculine
+boat	नौ	feminine
+boat	प्ल॒व	masculine
+boat	प्ल॒व	neuter
+book	पुस्तक	neuter
+book	ग्रन्थ	masculine
+insect	ज॒न्तु	masculine
+beetle	भ्रमर	masculine
+louse	यूका	feminine
+clothing	वस्म॑न्	neuter
+clothing	वस्त्र॑	neuter
+garment	वस्म॑न्	neuter
+garment	वस्त्र॑	neuter
+dog	श्वन्	masculine
+dog	शुनक	masculine
+dog	कु॒र्कु॒र	masculine
+door	द्वार्	feminine
+door	द्वार॑	neuter
+drum	दु॒न्दु॒भि	masculine
+drum	दु॒न्दु॒भि	feminine
+enemy	अ॒रि	masculine
+enemy	शत्रु॑	masculine
+enemy	विपक्ष	masculine
+fish	मत्स्य॑	masculine
+fish	मीन	masculine
+fish	झ॒ष	masculine
+fire	अ॒ग्नि	masculine
+fire	भार॑त	masculine
+fire	हरि॑	masculine
+fire	य॒ज्ञ	masculine
+fire	ती॒र्थ	neuter
+fire	सरल	masculine
+food	खाद्य	neuter
+food	भोज॑न	neuter
+food	अन्न॑	neuter
+food	प्सुर॑स्	neuter
+food	घा॒स	masculine
+food	आहार	masculine
+forest	वन॑	neuter
+forest	अर॑ण्य	neuter
+gift	म॒घ	neuter
+gift	उपहार	masculine
+gift	दान॑	neuter
+gift	दुव॑स्	neuter
+glass	का॒च	masculine
+glass	का॒च	neuter
+hill	गि॒रि	masculine
+horse	अश्व॑	masculine
+horse	घोटक	masculine
+horse	तुरग	masculine
+horse	हय॑	masculine
+horse	वातायन	masculine
+house	गृ॒ह	masculine
+house	गृ॒ह	neuter
+house	गे॒ह	masculine
+house	गे॒ह	neuter
+house	अस्त॑	neuter
+house	अगार	neuter
+love	अनुराग	masculine
+love	प्रे॒मन्	masculine
+love	प्रे॒मन्	neuter
+metal	धातु॑	masculine
+metal	अय॑स्	neuter
+metal	लो॒ह	masculine
+metal	लो॒ह	neuter
+money	धन॑	neuter
+money	अर्थ॑	masculine
+money	अर्थ॑	neuter
+coin	नाणक	neuter
+wealth	धन्य॑	masculine
+name	नाम॑न्	neuter
+stone	शि॒ला	feminine
+stone	पाषी	feminine
+rope	रज्जु॑	feminine
+tool	उपकरण	neuter
+treasure	कोश॑	masculine
+treasure	कोश॑	neuter
+warmth	तप॑स्	neuter
+warmth	घ॒र्म	masculine
+heat	घृ॒ण	masculine
+heat	घ॒र्म	masculine
+heat	तप॑स्	neuter
+heat	घ॒र्म	masculine
+water	अप्	feminine
+water	ज॒ल	masculine
+water	पानीय	neuter
+way	मार्ग	masculine
+way	पथ	masculine
+wind	वात॑	masculine
+wind	वा॒यु	masculine
+wind	अनि॑ल	masculine
+wind	पव॑न	masculine
+wind	मारुत	masculine
+wolf	वृक॑	masculine
+wood	का॒ष्ठ	neuter
+wood	दारु॑	neuter
+work	कर्म॑न्	neuter
+work	का॒र्य॑	neuter
+worm	कृमि॑	masculine
+language	भाषा	feminine
+river	न॒दी	feminine
+river	स्रोत॑स्	neuter
+summer	ग्री॒ष्म	masculine
+spring	व॒स॒न्त	masculine
+winter	हि॒म	masculine
+winter	हे॒म॒न्त	masculine
+year	व॒र्ष	neuter
+year	व॒र्ष	masculine
+day	अह॑र्	neuter
+day	दिन॑	masculine
+day	दिन॑	neuter
+day	दिवस	masculine
+moon	च॒न्द्र	masculine
+moon	सोम॑	masculine
+sun	सूर्य॑	masculine
+sun	सूर॑	masculine
+planet	ग्रह॑	masculine
+planet	ग्रह॑	masculine
+planet	ग्रह॑	masculine
+star	तारा॑	feminine
+star	तार॑का	feminine
+star	नक्ष॑त्र	neuter
+star	नक्ष॑त्र	masculine
+man	वृष॑न्	masculine
+man	पुरु॑ष	masculine
+man	नर॑	masculine
+woman	स्त्री	feminine
+woman	म॒हि॒ला	feminine
+woman	नारी॑	feminine
+human	म॒नु॒ष्य॑	masculine
+human	मान॑व	masculine
+human	नृ	masculine
+human	नर॑	masculine
+human	जन॑	masculine
+human	म॒नु॒ष्य॑	masculine
+human	मान॑व	masculine
+human	नृ	masculine
+human	नर॑	masculine
+human	जन॑	masculine
+animal	मृ॒ग	masculine
+animal	प्राणी	masculine
+son	पु॒त्र	masculine
+son	आत्मज	masculine
+son	सू॒नु	masculine
+daughter	दु॒हि॒तृ	feminine
+daughter	पुत्री	feminine
+daughter	नन्दिनी	feminine
+mother	अ॒म्बा	feminine
+mother	अक्का	feminine
+mother	मा॒तृ	feminine
+father	पि॒तृ	masculine
+father	पि॒ता	masculine
+brother	भ्रातृ॑	masculine
+brother	भ्रातृ॑	masculine
+sister	स्वसृ॑	feminine
+sister	भगिनी	feminine
+sister	स्वसृ॑	feminine
+grandmother	पितामही	feminine
+grandfather	मातामह	masculine
+sound	शब्द॑	masculine
+sound	नाद	masculine
+sound	घोष॑	masculine
+sound	ध्व॒नि	masculine
+sound	शब्द॑	masculine
+sound	नाद	masculine
+north	उत्त॑र	neuter
+south	दक्षि॑ण	masculine
+west	अपरा	feminine
+Agni	अ॒ग्नि	masculine
+army	सेना॑	feminine
+bee	भ्रमर	masculine
+cow	सू॒नु	masculine
+desire	काम॑	masculine
+earth	भूमि॑	feminine
+present	म॒घ	neuter
+god	दे॒व	masculine
+goddess	दे॒वी	feminine
+honey	मधु॑	neuter
+king	राजा॑	masculine
+maiden	क॒न्या॑	feminine
+mars	म॒ङ्ग॒ल	neuter
+maternal-grandfather	मातामह	masculine
+mind	मन॑स्	neuter
+motion	गति॑	feminine
+night	रात्रि॑	feminine
+paternal-grandmother	पितामही	feminine
+venus	शु॒क्र	masculine
+wife	व॒धू	feminine
+yogi	योगिन्	masculine
+yoke	युग्म	neuter
