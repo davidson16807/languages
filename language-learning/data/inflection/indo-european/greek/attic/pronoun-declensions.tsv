@@ -3,8 +3,8 @@ personal	1	tonic		singular 	greek	ἐγώ 	ἐμοῦ	ἐμοί	ἐμέ	—	#
 personal	1	tonic		singular 	latin	egṓ 	emoû	emoí	emé	—	#	
 personal	1	enclitic		singular 	greek	—	μου	μοι	με	—	#	
 personal	1	enclitic		singular 	latin	—	mou	moi	me	—	#	
-personal	1			dual 	greek	νώ	νῷν	νῷν	νώ	νώ	#	
-personal	1			dual 	latin	nṓ	nôin	nôin	nṓ	nṓ 	#	
+personal	1			dual 	greek	νώ	νῷν	νῷν	νώ	—	#	
+personal	1			dual 	latin	nṓ	nôin	nôin	nṓ	—	#	
 personal	1			plural 	greek	ἡμεῖς	ἡμῶν	ἡμῖν	ἡμᾶς	—	#	
 personal	1			plural 	latin	hēmeîs	hēmôn	hēmîn	hēmâs 	—	#	
 personal	2	tonic		singular	greek	σῠ́	σοῦ 	σοί 	σέ 	τᾶν	#	
@@ -19,9 +19,9 @@ personal	3	tonic		singular	greek	∅	οὗ	οἷ	ἕ	—	#
 personal	3	tonic		singular	latin	∅	hoû 	hoî 	hé 	—	#	
 personal	3	enclitic		singular	greek	—	οὑ†	οἱ†	ἑ†	—	#	
 personal	3	enclitic		singular 	latin	—	hou†	hoi†	he†	—	#	
-personal	3			dual	greek	σφωέ	σφωῐ̈ν	σφωῐ̈ν	σφωέ	σφωέ	#	
-personal	3			dual	latin	sphōé	sphōïn	sphōïn	sphōé	sphōé 	#	
-personal	3			plural	greek	σφεῖς	σφῶν	σφῐ́σῐ / σφῐ́σῐν	σφᾶς	— 	#	
+personal	3			dual	greek	σφωέ	σφωῐ̈ν	σφωῐ̈ν	σφωέ	—	#	
+personal	3			dual	latin	sphōé	sphōïn	sphōïn	sphōé	—	#	
+personal	3			plural	greek	σφεῖς	σφῶν	σφῐ́σῐ / σφῐ́σῐν	σφᾶς	—	#	
 personal	3			plural	latin	spheîs	sphôn	sphísi(n)	sphâs	— 	#	
 #demonstrative			masculine	singular 	greek	οὗτος	τούτου	τούτῳ	τοῦτον	οὗτος	#	
 #demonstrative			masculine	dual	greek	τούτω	τούτοιν	τούτοιν	τούτω	—	#	
