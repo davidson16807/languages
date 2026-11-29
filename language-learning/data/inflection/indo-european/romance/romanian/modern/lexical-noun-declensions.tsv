@@ -1,204 +1,204 @@
 *	*	singular	singular	plural	plural						
 *	*	indefinite	definite	indefinite	definite						
-animal	nominative	(un) animal	animalul	(niște) animale	animalele						
-animal	accusative	(un) animal	animalul	(niște) animale	animalele						
-animal	genitive	(unui) animal	animalului	(unor) animale	animalelor						
-animal	dative	(unui) animal	animalului	(unor) animale	animalelor						
+animal	nominative	animal	animalul	animale	animalele						
+animal	accusative	animal	animalul	animale	animalele						
+animal	genitive	animal	animalului	animale	animalelor						
+animal	dative	animal	animalului	animale	animalelor						
 animal	vocative	animalule	animalule	animalelor	animalelor						
-attention	nominative	(o) atenție	atenția	(niște) atenții	atențiile						
-attention	accusative	(o) atenție	atenția	(niște) atenții	atențiile						
-attention	genitive	(unei) atenții	atenției	(unor) atenții	atențiilor						
-attention	dative	(unei) atenții	atenției	(unor) atenții	atențiilor						
+attention	nominative	atenție	atenția	atenții	atențiile						
+attention	accusative	atenție	atenția	atenții	atențiile						
+attention	genitive	atenții	atenției	atenții	atențiilor						
+attention	dative	atenții	atenției	atenții	atențiilor						
 attention	vocative	atenție, atențio	atenție, atențio	atențiilor	atențiilor						
-bird	nominative	(o) pasăre	pasărea	(niște) păsări	păsările						
-bird	accusative	(o) pasăre	pasărea	(niște) păsări	păsările						
-bird	genitive	(unei) păsări	păsării	(unor) păsări	păsărilor						
-bird	dative	(unei) păsări	păsării	(unor) păsări	păsărilor						
+bird	nominative	pasăre	pasărea	păsări	păsările						
+bird	accusative	pasăre	pasărea	păsări	păsările						
+bird	genitive	păsări	păsării	păsări	păsărilor						
+bird	dative	păsări	păsării	păsări	păsărilor						
 bird	vocative	pasăre, pasăreo	pasăre, pasăreo	păsărilor	păsărilor						
-boat	nominative	(o) barcă	barca	(niște) bărci	bărcile						
-boat	accusative	(o) barcă	barca	(niște) bărci	bărcile						
-boat	genitive	(unei) bărci	bărcii	(unor) bărci	bărcilor						
-boat	dative	(unei) bărci	bărcii	(unor) bărci	bărcilor						
+boat	nominative	barcă	barca	bărci	bărcile						
+boat	accusative	barcă	barca	bărci	bărcile						
+boat	genitive	bărci	bărcii	bărci	bărcilor						
+boat	dative	bărci	bărcii	bărci	bărcilor						
 boat	vocative	barcă, barco	barcă, barco	bărcilor	bărcilor						
-book	nominative	(o) carte	cartea	(niște) cărți	cărțile						
-book	accusative	(o) carte	cartea	(niște) cărți	cărțile						
-book	genitive	(unei) cărți	cărții	(unor) cărți	cărților						
-book	dative	(unei) cărți	cărții	(unor) cărți	cărților						
+book	nominative	carte	cartea	cărți	cărțile						
+book	accusative	carte	cartea	cărți	cărțile						
+book	genitive	cărți	cărții	cărți	cărților						
+book	dative	cărți	cărții	cărți	cărților						
 book	vocative	carte, carteo	carte, carteo	cărților	cărților						
-brother	nominative	(un) frate	fratele	(niște) frați	frații						
-brother	accusative	(un) frate	fratele	(niște) frați	frații						
-brother	genitive	(unui) frate	fratelui	(unor) frați	fraților						
-brother	dative	(unui) frate	fratelui	(unor) frați	fraților						
+brother	nominative	frate	fratele	frați	frații						
+brother	accusative	frate	fratele	frați	frații						
+brother	genitive	frate	fratelui	frați	fraților						
+brother	dative	frate	fratelui	frați	fraților						
 brother	vocative	frate	frate	fraților	fraților						
-bug	nominative	(o) insectă	insecta	(niște) insecte	insectele						
-bug	accusative	(o) insectă	insecta	(niște) insecte	insectele						
-bug	genitive	(unei) insecte	insectei	(unor) insecte	insectelor						
-bug	dative	(unei) insecte	insectei	(unor) insecte	insectelor						
+bug	nominative	insectă	insecta	insecte	insectele						
+bug	accusative	insectă	insecta	insecte	insectele						
+bug	genitive	insecte	insectei	insecte	insectelor						
+bug	dative	insecte	insectei	insecte	insectelor						
 bug	vocative	insectă, insecto	insectă, insecto	insectelor	insectelor						
-clothing	nominative	(o) îmbrăcăminte	îmbrăcămintea	(niște) îmbrăcăminți	îmbrăcămințile						
-clothing	accusative	(o) îmbrăcăminte	îmbrăcămintea	(niște) îmbrăcăminți	îmbrăcămințile						
-clothing	genitive	(unei) îmbrăcăminți	îmbrăcăminții	(unor) îmbrăcăminți	îmbrăcăminților						
-clothing	dative	(unei) îmbrăcăminți	îmbrăcăminții	(unor) îmbrăcăminți	îmbrăcăminților						
+clothing	nominative	îmbrăcăminte	îmbrăcămintea	îmbrăcăminți	îmbrăcămințile						
+clothing	accusative	îmbrăcăminte	îmbrăcămintea	îmbrăcăminți	îmbrăcămințile						
+clothing	genitive	îmbrăcăminți	îmbrăcăminții	îmbrăcăminți	îmbrăcăminților						
+clothing	dative	îmbrăcăminți	îmbrăcăminții	îmbrăcăminți	îmbrăcăminților						
 clothing	vocative	—	—	—	—						
-daughter	nominative	(o) fiică	fiica	(niște) fiice	fiicele						
-daughter	accusative	(o) fiică	fiica	(niște) fiice	fiicele						
-daughter	genitive	(unei) fiice	fiicei	(unor) fiice	fiicelor						
-daughter	dative	(unei) fiice	fiicei	(unor) fiice	fiicelor						
+daughter	nominative	fiică	fiica	fiice	fiicele						
+daughter	accusative	fiică	fiica	fiice	fiicele						
+daughter	genitive	fiice	fiicei	fiice	fiicelor						
+daughter	dative	fiice	fiicei	fiice	fiicelor						
 daughter	vocative	fiică, fiico	fiică, fiico	fiicelor	fiicelor						
-dog	nominative	(un) câine	câinele	(niște) câini	câinii						
-dog	accusative	(un) câine	câinele	(niște) câini	câinii						
-dog	genitive	(unui) câine	câinelui	(unor) câini	câinilor						
-dog	dative	(unui) câine	câinelui	(unor) câini	câinilor						
+dog	nominative	câine	câinele	câini	câinii						
+dog	accusative	câine	câinele	câini	câinii						
+dog	genitive	câine	câinelui	câini	câinilor						
+dog	dative	câine	câinelui	câini	câinilor						
 dog	vocative	câine	câine	câinilor	câinilor						
-door	nominative	(o) ușă	ușa	(niște) uși	ușile						
-door	accusative	(o) ușă	ușa	(niște) uși	ușile						
-door	genitive	(unei) uși	ușii	(unor) uși	ușilor						
-door	dative	(unei) uși	ușii	(unor) uși	ușilor						
+door	nominative	ușă	ușa	uși	ușile						
+door	accusative	ușă	ușa	uși	ușile						
+door	genitive	uși	ușii	uși	ușilor						
+door	dative	uși	ușii	uși	ușilor						
 door	vocative	ușă, ușo	ușă, ușo	ușilor	ușilor						
-drum	nominative	(o) tobă	toba	(niște) tobe	tobele						
-drum	accusative	(o) tobă	toba	(niște) tobe	tobele						
-drum	genitive	(unei) tobe	tobei	(unor) tobe	tobelor						
-drum	dative	(unei) tobe	tobei	(unor) tobe	tobelor						
+drum	nominative	tobă	toba	tobe	tobele						
+drum	accusative	tobă	toba	tobe	tobele						
+drum	genitive	tobe	tobei	tobe	tobelor						
+drum	dative	tobe	tobei	tobe	tobelor						
 drum	vocative	—	—	—	—						
-enemy	nominative	(un) dușman	dușmanul	(niște) dușmani	dușmanii						
-enemy	accusative	(un) dușman	dușmanul	(niște) dușmani	dușmanii						
-enemy	genitive	(unui) dușman	dușmanului	(unor) dușmani	dușmanilor						
-enemy	dative	(unui) dușman	dușmanului	(unor) dușmani	dușmanilor						
+enemy	nominative	dușman	dușmanul	dușmani	dușmanii						
+enemy	accusative	dușman	dușmanul	dușmani	dușmanii						
+enemy	genitive	dușman	dușmanului	dușmani	dușmanilor						
+enemy	dative	dușman	dușmanului	dușmani	dușmanilor						
 enemy	vocative	dușmanule	dușmanule	dușmanilor	dușmanilor						
-fire	nominative	(un) foc	focul	(niște) focuri	focurile						
-fire	accusative	(un) foc	focul	(niște) focuri	focurile						
-fire	genitive	(unui) foc	focului	(unor) focuri	focurilor						
-fire	dative	(unui) foc	focului	(unor) focuri	focurilor						
+fire	nominative	foc	focul	focuri	focurile						
+fire	accusative	foc	focul	focuri	focurile						
+fire	genitive	foc	focului	focuri	focurilor						
+fire	dative	foc	focului	focuri	focurilor						
 fire	vocative	focule	focule	focurilor	focurilor						
-food	nominative	(un) aliment	alimentul	(niște) alimente	alimentele						
-food	accusative	(un) aliment	alimentul	(niște) alimente	alimentele						
-food	genitive	(unui) aliment	alimentului	(unor) alimente	alimentelor						
-food	dative	(unui) aliment	alimentului	(unor) alimente	alimentelor						
+food	nominative	aliment	alimentul	alimente	alimentele						
+food	accusative	aliment	alimentul	alimente	alimentele						
+food	genitive	aliment	alimentului	alimente	alimentelor						
+food	dative	aliment	alimentului	alimente	alimentelor						
 food	vocative	alimentule	alimentule	alimentelor	alimentelor						
-gift	nominative	(un) cadou	cadoul	(niște) cadouri	cadourile						
-gift	accusative	(un) cadou	cadoul	(niște) cadouri	cadourile						
-gift	genitive	(unui) cadou	cadoului	(unor) cadouri	cadourilor						
-gift	dative	(unui) cadou	cadoului	(unor) cadouri	cadourilor						
+gift	nominative	cadou	cadoul	cadouri	cadourile						
+gift	accusative	cadou	cadoul	cadouri	cadourile						
+gift	genitive	cadou	cadoului	cadouri	cadourilor						
+gift	dative	cadou	cadoului	cadouri	cadourilor						
 gift	vocative	cadoule	cadoule	cadourilor	cadourilor						
-glass	nominative	(o) sticlă	sticla	(niște) sticle	sticlele						
-glass	accusative	(o) sticlă	sticla	(niște) sticle	sticlele						
-glass	genitive	(unei) sticle	sticlei	(unor) sticle	sticlelor						
-glass	dative	(unei) sticle	sticlei	(unor) sticle	sticlelor						
+glass	nominative	sticlă	sticla	sticle	sticlele						
+glass	accusative	sticlă	sticla	sticle	sticlele						
+glass	genitive	sticle	sticlei	sticle	sticlelor						
+glass	dative	sticle	sticlei	sticle	sticlelor						
 glass	vocative	sticlă, sticlo	sticlă, sticlo	sticlelor	sticlelor						
-guard	nominative	(o) gardă	garda	(niște) gărzi	gărzile						
-guard	accusative	(o) gardă	garda	(niște) gărzi	gărzile						
-guard	genitive	(unei) gărzi	gărzii	(unor) gărzi	gărzilor						
-guard	dative	(unei) gărzi	gărzii	(unor) gărzi	gărzilor						
+guard	nominative	gardă	garda	gărzi	gărzile						
+guard	accusative	gardă	garda	gărzi	gărzile						
+guard	genitive	gărzi	gărzii	gărzi	gărzilor						
+guard	dative	gărzi	gărzii	gărzi	gărzilor						
 guard	vocative	gardă, gardo	gardă, gardo	gărzilor	gărzilor						
-horse	nominative	(un) cal	calul	(niște) cai	caii						
-horse	accusative	(un) cal	calul	(niște) cai	caii						
-horse	genitive	(unui) cal	calului	(unor) cai	cailor						
-horse	dative	(unui) cal	calului	(unor) cai	cailor						
+horse	nominative	cal	calul	cai	caii						
+horse	accusative	cal	calul	cai	caii						
+horse	genitive	cal	calului	cai	cailor						
+horse	dative	cal	calului	cai	cailor						
 horse	vocative	calule	calule	cailor	cailor						
-house	nominative	(o) casă	casa	(niște) case	casele						
-house	accusative	(o) casă	casa	(niște) case	casele						
-house	genitive	(unei) case	casei	(unor) case	caselor						
-house	dative	(unei) case	casei	(unor) case	caselor						
+house	nominative	casă	casa	case	casele						
+house	accusative	casă	casa	case	casele						
+house	genitive	case	casei	case	caselor						
+house	dative	case	casei	case	caselor						
 house	vocative	casă, caso	casă, caso	caselor	caselor						
-livestock	nominative	(un) șeptel	șeptelul	(niște) șepteluri	șeptelurile						
-livestock	accusative	(un) șeptel	șeptelul	(niște) șepteluri	șeptelurile						
-livestock	genitive	(unui) șeptel	șeptelului	(unor) șepteluri	șeptelurilor						
-livestock	dative	(unui) șeptel	șeptelului	(unor) șepteluri	șeptelurilor						
+livestock	nominative	șeptel	șeptelul	șepteluri	șeptelurile						
+livestock	accusative	șeptel	șeptelul	șepteluri	șeptelurile						
+livestock	genitive	șeptel	șeptelului	șepteluri	șeptelurilor						
+livestock	dative	șeptel	șeptelului	șepteluri	șeptelurilor						
 livestock	vocative	șeptelule	șeptelule	șeptelurilor	șeptelurilor						
-love	nominative	(o) iubire	iubirea	(niște) iubiri	iubirile						
-love	accusative	(o) iubire	iubirea	(niște) iubiri	iubirile						
-love	genitive	(unei) iubiri	iubirii	(unor) iubiri	iubirilor						
-love	dative	(unei) iubiri	iubirii	(unor) iubiri	iubirilor						
+love	nominative	iubire	iubirea	iubiri	iubirile						
+love	accusative	iubire	iubirea	iubiri	iubirile						
+love	genitive	iubiri	iubirii	iubiri	iubirilor						
+love	dative	iubiri	iubirii	iubiri	iubirilor						
 love	vocative	iubire, iubireo	iubire, iubireo	iubirilor	iubirilor						
-idea	nominative	(o) idee	ideea	(niște) idei	ideile						
-idea	accusative	(o) idee	ideea	(niște) idei	ideile						
-idea	genitive	(unei) idei	ideii	(unor) idei	ideilor						
-idea	dative	(unei) idei	ideii	(unor) idei	ideilor						
+idea	nominative	idee	ideea	idei	ideile						
+idea	accusative	idee	ideea	idei	ideile						
+idea	genitive	idei	ideii	idei	ideilor						
+idea	dative	idei	ideii	idei	ideilor						
 idea	vocative	idee, ideeo	idee, ideeo	ideilor	ideilor						
-man	nominative	(un) bărbat	bărbatul	(niște) bărbați	bărbații						
-man	accusative	(un) bărbat	bărbatul	(niște) bărbați	bărbații						
-man	genitive	(unui) bărbat	bărbatului	(unor) bărbați	bărbaților						
-man	dative	(unui) bărbat	bărbatului	(unor) bărbați	bărbaților						
+man	nominative	bărbat	bărbatul	bărbați	bărbații						
+man	accusative	bărbat	bărbatul	bărbați	bărbații						
+man	genitive	bărbat	bărbatului	bărbați	bărbaților						
+man	dative	bărbat	bărbatului	bărbați	bărbaților						
 man	vocative	bărbatule, bărbate	bărbatule, bărbate	bărbaților	bărbaților						
-money	nominative	(un) ban	banul	(niște) bani	banii						
-money	accusative	(un) ban	banul	(niște) bani	banii						
-money	genitive	(unui) ban	banului	(unor) bani	banilor						
-money	dative	(unui) ban	banului	(unor) bani	banilor						
+money	nominative	ban	banul	bani	banii						
+money	accusative	ban	banul	bani	banii						
+money	genitive	ban	banului	bani	banilor						
+money	dative	ban	banului	bani	banilor						
 money	vocative	banule	banule	banilor	banilor						
-monster	nominative	(un) monstru	monstrul	(niște) monștri	monștrii						
-monster	accusative	(un) monstru	monstrul	(niște) monștri	monștrii						
-monster	genitive	(unui) monstru	monstrului	(unor) monștri	monștrilor						
-monster	dative	(unui) monstru	monstrului	(unor) monștri	monștrilor						
+monster	nominative	monstru	monstrul	monștri	monștrii						
+monster	accusative	monstru	monstrul	monștri	monștrii						
+monster	genitive	monstru	monstrului	monștri	monștrilor						
+monster	dative	monstru	monstrului	monștri	monștrilor						
 monster	vocative	monstrule	monstrule	monștrilor	monștrilor						
-name	nominative	(un) nume	numele	(niște) nume	numele						
-name	accusative	(un) nume	numele	(niște) nume	numele						
-name	genitive	(unui) nume	numelui	(unor) nume	numelor						
-name	dative	(unui) nume	numelui	(unor) nume	numelor						
+name	nominative	nume	numele	nume	numele						
+name	accusative	nume	numele	nume	numele						
+name	genitive	nume	numelui	nume	numelor						
+name	dative	nume	numelui	nume	numelor						
 name	vocative	nume	nume	numelor	numelor						
-rock	nominative	(o) stană	stana	(niște) stane	stanele						
-rock	accusative	(o) stană	stana	(niște) stane	stanele						
-rock	genitive	(unei) stane	stanei	(unor) stane	stanelor						
-rock	dative	(unei) stane	stanei	(unor) stane	stanelor						
+rock	nominative	stană	stana	stane	stanele						
+rock	accusative	stană	stana	stane	stanele						
+rock	genitive	stane	stanei	stane	stanelor						
+rock	dative	stane	stanei	stane	stanelor						
 rock	vocative	stană, stano	stană, stano	stanelor	stanelor						
-rope	nominative	(o) frânghie	frânghia	(niște) frânghii	frânghiile						
-rope	accusative	(o) frânghie	frânghia	(niște) frânghii	frânghiile						
-rope	genitive	(unei) frânghii	frânghiei	(unor) frânghii	frânghiilor						
-rope	dative	(unei) frânghii	frânghiei	(unor) frânghii	frânghiilor						
+rope	nominative	frânghie	frânghia	frânghii	frânghiile						
+rope	accusative	frânghie	frânghia	frânghii	frânghiile						
+rope	genitive	frânghii	frânghiei	frânghii	frânghiilor						
+rope	dative	frânghii	frânghiei	frânghii	frânghiilor						
 rope	vocative	frânghie, frânghio	frânghie, frânghio	frânghiilor	frânghiilor						
-size	nominative	(o) mărime	mărimea	(niște) mărimi	mărimile						
-size	accusative	(o) mărime	mărimea	(niște) mărimi	mărimile						
-size	genitive	(unei) mărimi	mărimii	(unor) mărimi	mărimilor						
-size	dative	(unei) mărimi	mărimii	(unor) mărimi	mărimilor						
+size	nominative	mărime	mărimea	mărimi	mărimile						
+size	accusative	mărime	mărimea	mărimi	mărimile						
+size	genitive	mărimi	mărimii	mărimi	mărimilor						
+size	dative	mărimi	mărimii	mărimi	mărimilor						
 size	vocative	mărime, mărimeo	mărime, mărimeo	mărimilor	mărimilor						
-sister	nominative	(o) soră	sora	(niște) surori	surorile						
-sister	accusative	(o) soră	sora	(niște) surori	surorile						
-sister	genitive	(unei) surori	surorii	(unor) surori	surorilor						
-sister	dative	(unei) surori	surorii	(unor) surori	surorilor						
+sister	nominative	soră	sora	surori	surorile						
+sister	accusative	soră	sora	surori	surorile						
+sister	genitive	surori	surorii	surori	surorilor						
+sister	dative	surori	surorii	surori	surorilor						
 sister	vocative	—	—	—	—						
-son	nominative	(un) fiu	fiul	(niște) fii	fiii						
-son	accusative	(un) fiu	fiul	(niște) fii	fiii						
-son	genitive	(unui) fiu	fiului	(unor) fii	fiilor						
-son	dative	(unui) fiu	fiului	(unor) fii	fiilor						
+son	nominative	fiu	fiul	fii	fiii						
+son	accusative	fiu	fiul	fii	fiii						
+son	genitive	fiu	fiului	fii	fiilor						
+son	dative	fiu	fiului	fii	fiilor						
 son	vocative	fiule	fiule	fiilor	fiilor						
-sound	nominative	(un) sunet	sunetul	(niște) sunete	sunetele						
-sound	accusative	(un) sunet	sunetul	(niște) sunete	sunetele						
-sound	genitive	(unui) sunet	sunetului	(unor) sunete	sunetelor						
-sound	dative	(unui) sunet	sunetului	(unor) sunete	sunetelor						
+sound	nominative	sunet	sunetul	sunete	sunetele						
+sound	accusative	sunet	sunetul	sunete	sunetele						
+sound	genitive	sunet	sunetului	sunete	sunetelor						
+sound	dative	sunet	sunetului	sunete	sunetelor						
 sound	vocative	sunetule	sunetule	sunetelor	sunetelor						
-warmth	nominative	(o) căldură	căldura	(niște) călduri	căldurile						
-warmth	accusative	(o) căldură	căldura	(niște) călduri	căldurile						
-warmth	genitive	(unei) călduri	căldurii	(unor) călduri	căldurilor						
-warmth	dative	(unei) călduri	căldurii	(unor) călduri	căldurilor						
+warmth	nominative	căldură	căldura	călduri	căldurile						
+warmth	accusative	căldură	căldura	călduri	căldurile						
+warmth	genitive	călduri	căldurii	călduri	căldurilor						
+warmth	dative	călduri	căldurii	călduri	căldurilor						
 warmth	vocative	căldură, călduro	căldură, călduro	căldurilor	căldurilor						
-water	nominative	(o) apă	apa	(niște) ape	apele						
-water	accusative	(o) apă	apa	(niște) ape	apele						
-water	genitive	(unei) ape	apei	(unor) ape	apelor						
-water	dative	(unei) ape	apei	(unor) ape	apelor						
+water	nominative	apă	apa	ape	apele						
+water	accusative	apă	apa	ape	apele						
+water	genitive	ape	apei	ape	apelor						
+water	dative	ape	apei	ape	apelor						
 water	vocative	apă, apo	apă, apo	apelor	apelor						
-way	nominative	(o) cale	calea	(niște) căi	căile						
-way	accusative	(o) cale	calea	(niște) căi	căile						
-way	genitive	(unei) căi	căii	(unor) căi	căilor						
-way	dative	(unei) căi	căii	(unor) căi	căilor						
+way	nominative	cale	calea	căi	căile						
+way	accusative	cale	calea	căi	căile						
+way	genitive	căi	căii	căi	căilor						
+way	dative	căi	căii	căi	căilor						
 way	vocative	cale, caleo	cale, caleo	căilor	căilor						
-wind	nominative	(un) vânt	vântul	(niște) vânturi	vânturile						
-wind	accusative	(un) vânt	vântul	(niște) vânturi	vânturile						
-wind	genitive	(unui) vânt	vântului	(unor) vânturi	vânturilor						
-wind	dative	(unui) vânt	vântului	(unor) vânturi	vânturilor						
+wind	nominative	vânt	vântul	vânturi	vânturile						
+wind	accusative	vânt	vântul	vânturi	vânturile						
+wind	genitive	vânt	vântului	vânturi	vânturilor						
+wind	dative	vânt	vântului	vânturi	vânturilor						
 wind	vocative	vântule	vântule	vânturilor	vânturilor						
-window	nominative	(o) fereastră	fereastra	(niște) ferestre	ferestrele						
-window	accusative	(o) fereastră	fereastra	(niște) ferestre	ferestrele						
-window	genitive	(unei) ferestre	ferestrei	(unor) ferestre	ferestrelor						
-window	dative	(unei) ferestre	ferestrei	(unor) ferestre	ferestrelor						
+window	nominative	fereastră	fereastra	ferestre	ferestrele						
+window	accusative	fereastră	fereastra	ferestre	ferestrele						
+window	genitive	ferestre	ferestrei	ferestre	ferestrelor						
+window	dative	ferestre	ferestrei	ferestre	ferestrelor						
 window	vocative	fereastră, fereastro	fereastră, fereastro	ferestrelor	ferestrelor						
-woman	nominative	(o) femeie	femeia	(niște) femei	femeile						
-woman	accusative	(o) femeie	femeia	(niște) femei	femeile						
-woman	genitive	(unei) femei	femeii	(unor) femei	femeilor						
-woman	dative	(unei) femei	femeii	(unor) femei	femeilor						
+woman	nominative	femeie	femeia	femei	femeile						
+woman	accusative	femeie	femeia	femei	femeile						
+woman	genitive	femei	femeii	femei	femeilor						
+woman	dative	femei	femeii	femei	femeilor						
 woman	vocative	femeie, femeio	femeie, femeio	femeilor	femeilor						
-work	nominative	(o) muncă	munca	(niște) munci	muncile						
-work	accusative	(o) muncă	munca	(niște) munci	muncile						
-work	genitive	(unei) munci	muncii	(unor) munci	muncilor						
-work	dative	(unei) munci	muncii	(unor) munci	muncilor						
+work	nominative	muncă	munca	munci	muncile						
+work	accusative	muncă	munca	munci	muncile						
+work	genitive	munci	muncii	munci	muncilor						
+work	dative	munci	muncii	munci	muncilor						
 work	vocative	muncă, munco	muncă, munco	muncilor	muncilor						
 hello		salut	salut	salut	salut						
 focus	nominative	concentrare	concentrarea	concentrări	concentrările						

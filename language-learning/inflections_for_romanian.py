@@ -47,6 +47,19 @@ rule_tools = RuleTools()
 
 # LANGUAGES #
 
+def definiteness(machine, tree, memory):
+    '''creates articles when necessary to express definiteness'''
+    definiteness = memory['definiteness'] if 'definiteness' in memory else 'indefinite'
+    subjectivity = memory['subjectivity']
+    number = memory['number']
+    nounform = memory['noun-form']
+    if (definiteness, number) == ('indefinite', 'singular') and subjectivity != 'addressee' and nounform != 'personal': 
+        return [['det','a'], tree]
+    if definiteness == 'adefinite': 
+        return ['indefinite', tree]
+    else:
+        return tree
+
 foreign_language = Language(
     ListSemantics(
         case_usage_population.index(
@@ -130,6 +143,7 @@ foreign_language = Language(
     rule_tools,
     RuleFormatting(),
     substitutions = [
+        {'n': definiteness}, # needs annotations to simplify the definition of articles
     ]
 )
 
