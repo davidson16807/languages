@@ -134,6 +134,7 @@ foreign_termaxis_to_terms = {
         gender :  masculine feminine
         number :  singular plural
         formality: tuteo voseo formal
+        possessor-formality: tuteo-possessor voseo-possessor formal-possessor
         motion :  approached acquired associated departed leveraged surpassed
         progress: atelic unfinished finished
         polarity: affirmative negative
