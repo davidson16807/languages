@@ -1,488 +1,488 @@
-*	*	singular	plural									
-animal	nominative	nīeten	nīetenu									
-animal	accusative	nīeten	nīetenu									
-animal	genitive	nīetenes	nīetena									
-animal	dative	nīetene	nīetenum									
-attention	nominative	ġeþōht	ġeþōhtas									
-attention	accusative	ġeþōht	ġeþōhtas									
-attention	genitive	ġeþōhtes	ġeþōhta									
-attention	dative	ġeþōhte	ġeþōhtum									
-bird	nominative	fugol	fuglas									
-bird	accusative	fugol	fuglas									
-bird	genitive	fugles	fugla									
-bird	dative	fugle	fuglum									
-boat	nominative	bāt	bātas									
-boat	accusative	bāt	bātas									
-boat	genitive	bātes	bāta									
-boat	dative	bāte	bātum									
-book	nominative	bōc	bēċ									
-book	accusative	bōc	bēċ									
-book	genitive	bēċ, bōce	bōca									
-book	dative	bēċ	bōcum									
-bug	nominative	budda	buddan									
-bug	accusative	buddan	buddan									
-bug	genitive	buddan	buddena									
-bug	dative	buddan	buddum									
-clothing	nominative	sċrūd	sċrud									
-clothing	accusative	sċrud	sċrud									
-clothing	genitive	sċrudes	sċruda									
-clothing	dative	sċryd	sċrudum									
-daughter	nominative	dohtor	dohtor, dohtra, dohtru									
-daughter	accusative	dohtor	dohtor, dohtra, dohtru									
-daughter	genitive	dohtor	dohtra									
-daughter	dative	dehter	dohtrum									
-dog	nominative	hund	hundas									
-dog	accusative	hund	hundas									
-dog	genitive	hundes	hunda									
-dog	dative	hunde	hundum									
-enemy	nominative	fēond	fīend									
-enemy	accusative	fēond	fīend									
-enemy	genitive	fēondes	fēonda									
-enemy	dative	fīend	fēondum									
-fire	nominative	fȳr	fȳr									
-fire	accusative	fȳr	fȳr									
-fire	genitive	fȳres	fȳra									
-fire	dative	fȳre	fȳrum									
-food	nominative	fōda	fōdan									
-food	accusative	fōdan	fōdan									
-food	genitive	fōdan	fōdena									
-food	dative	fōdan	fōdum									
-gift	nominative	ġiefu	ġiefa, ġiefe									
-gift	accusative	ġiefe	ġiefa, ġiefe									
-gift	genitive	ġiefe	ġiefa									
-gift	dative	ġiefe	ġiefum									
-guard	nominative	weard	weardas									
-guard	accusative	weard	weardas									
-guard	genitive	weardes	wearda									
-guard	dative	wearde	weardum									
-horse	nominative	hors	hors									
-horse	accusative	hors	hors									
-horse	genitive	horses	horsa									
-horse	dative	horse	horsum									
-house	nominative	hūs	hūs									
-house	accusative	hūs	hūs									
-house	genitive	hūses	hūsa									
-house	dative	hūse	hūsum									
-livestock	nominative	feoh	—									
-livestock	accusative	feoh	—									
-livestock	genitive	fēos	—									
-livestock	dative	fēo	—									
-love	nominative	lufu	lufa, lufe									
-love	accusative	lufe	lufa, lufe									
-love	genitive	lufe	lufa									
-love	dative	lufe	lufum									
-idea	nominative	ġeþōht	ġeþōhtas									
-idea	accusative	ġeþōht	ġeþōhtas									
-idea	genitive	ġeþōhtes	ġeþōhta									
-idea	dative	ġeþōhte	ġeþōhtum									
-man	nominative	mann	menn									
-man	accusative	mann	menn									
-man	genitive	mannes	manna									
-man	dative	menn	mannum									
-money	nominative	feoh	—									
-money	accusative	feoh	—									
-money	genitive	fēos	—									
-money	dative	fēo	—									
-monster	nominative	þyrs	þyrsas									
-monster	accusative	þyrs	þyrsas									
-monster	genitive	þyrses	þyrsa									
-monster	dative	þyrse	þyrsum									
-name	nominative	nama	naman									
-name	accusative	naman	naman									
-name	genitive	naman	namena									
-name	dative	naman	namum									
-rock	nominative	*rocc	*roccas									
-rock	accusative	*rocc	*roccas									
-rock	genitive	*rocces	*rocca									
-rock	dative	*rocce	*roccum									
-rope	nominative	rāp	rāpas									
-rope	accusative	rāp	rāpas									
-rope	genitive	rāpes	rāpa									
-rope	dative	rāpe	rāpum									
-size	nominative	miċelnes	miċelnessa, miċelnesse									
-size	accusative	miċelnesse	miċelnessa, miċelnesse									
-size	genitive	miċelnesse	miċelnessa									
-size	dative	miċelnesse	miċelnessum									
-son	nominative	sunu	suna									
-son	accusative	sunu	suna									
-son	genitive	suna	suna									
-son	dative	suna	sunum									
-sound	nominative	swēġ	swēġas									
-sound	accusative	swēġ	swēġas									
-sound	genitive	swēġes	swēġa									
-sound	dative	swēġe	swēġum									
-warmth	nominative	hǣtu	—									
-warmth	accusative	hǣte	—									
-warmth	genitive	hǣte	—									
-warmth	dative	hǣte	—									
-water	nominative	wæter	wætru									
-water	accusative	wæter	wætru									
-water	genitive	wætres	wætra									
-water	dative	wætre	wætrum									
-way	nominative	weġ	wegas									
-way	accusative	weġ	wegas									
-way	genitive	weġes	wega									
-way	dative	weġe	wegum									
-wind	nominative	wind	windas									
-wind	accusative	wind	windas									
-wind	genitive	windes	winda									
-wind	dative	winde	windum									
-window	nominative	ēagduru	ēagdura									
-window	accusative	ēagduru	ēagdura									
-window	genitive	ēagdura	ēagdura									
-window	dative	ēagdura	ēagdurum									
-woman	nominative	cwene	cwenan									
-woman	accusative	cwenan	cwenan									
-woman	genitive	cwenan	cwenena									
-woman	dative	cwenan	cwenum									
-work	nominative	weorc	weorc									
-work	accusative	weorc	weorc									
-work	genitive	weorces	weorca									
-work	dative	weorce	weorcum									
-light	nominative	sċip	sċipu									
-light	accusative	sċip	sċipu									
-light	genitive	sċipes	sċipa									
-light	dative	sċipe	sċipum									
-raid	nominative	rād	rāda, rāde									
-raid	accusative	rāde	rāda, rāde									
-raid	genitive	rāde	rāda									
-raid	dative	rāde	rādum									
-moon	nominative	mōna	mōnan									
-moon	accusative	mōnan	mōnan									
-moon	genitive	mōnan	mōnena									
-moon	dative	mōnan	mōnum									
-sun	nominative	sunne	sunnan									
-sun	accusative	sunnan	sunnan									
-sun	genitive	sunnan	sunnena									
-sun	dative	sunnan	sunnum									
-eye	nominative	ēage	ēagan									
-eye	accusative	ēage	ēagan									
-eye	genitive	ēagan	ēagena									
-eye	dative	ēagan	ēagum									
-time	nominative	tīd	tīde, tīda									
-time	accusative	tīd, tīde	tīde, tīda									
-time	genitive	tīde	tīda									
-time	dative	tīde	tīdum									
-English	nominative	—	Engle									
-English	accusative	—	Engle									
-English	genitive	—	Engla									
-English	dative	—	Englum									
-hand	nominative	hand	handa									
-hand	accusative	hand	handa									
-hand	genitive	handa	handa									
-hand	dative	handa	handum									
-person	nominative	mann	menn									
-person	accusative	mann	menn									
-person	genitive	mannes	manna									
-person	dative	menn	mannum									
-nut	nominative	hnutu	hnyte									
-nut	accusative	hnutu	hnyte									
-nut	genitive	hnyte, hnute	hnuta									
-nut	dative	hnyte	hnutum									
-goose	nominative	gōs	gēs									
-goose	accusative	gōs	gēs									
-goose	genitive	gēs, gōse	gōsa									
-goose	dative	gēs	gōsum									
-friend	nominative	frēond	frīend									
-friend	accusative	frēond	frīend									
-friend	genitive	frēondes	frēonda									
-friend	dative	frīend	frēondum									
-bystander	nominative	ymbstandend	ymbstandend, ymbstandende, ymbstandendas									
-bystander	accusative	ymbstandend	ymbstandend, ymbstandende, ymbstandendas									
-bystander	genitive	ymbstandendes	ymbstandendra									
-bystander	dative	ymbstandende	ymbstandendum									
-father	nominative	fæder	fæderas									
-father	accusative	fæder	fæderas									
-father	genitive	fæder	fædera									
-father	dative	fæder	fæderum									
-mother	nominative	mōdor	mōdra, mōdru									
-mother	accusative	mōdor	mōdra, mōdru									
-mother	genitive	mōdor, mēder	mōdra									
-mother	dative	mēder	mōdrum									
-brother	nominative	brōþor	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru									
-brother	accusative	brōþor	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru									
-brother	genitive	brōþor	brōþra, ġebrōþra									
-brother	dative	brēþer	brōþrum, ġebrōþrum									
-sister	nominative	sweostor	ġesweostor, ġesweostra, ġesweostru									
-sister	accusative	sweostor	ġesweostor, ġesweostra, ġesweostru									
-sister	genitive	sweostor	ġesweostra									
-sister	dative	sweostor	ġesweostrum									
-lamb	nominative	lamb	lambru									
-lamb	accusative	lamb	lambru									
-lamb	genitive	lambes	lambra									
-lamb	dative	lambe	lambrum									
-shoe	nominative	sċōh	sċōs									
-shoe	accusative	sċōh	sċōs									
-shoe	genitive	sċōs	sċōna									
-shoe	dative	sċō	sċōm, sċōum									
-piglet	nominative	fearh	fēaras									
-piglet	accusative	fearh	fēaras									
-piglet	genitive	fēares	fēara									
-piglet	dative	fēare	fēarum									
-shadow	nominative	sċeadu	sċeadwa, sċeadwe									
-shadow	accusative	sċeadwe	sċeadwa, sċeadwe									
-shadow	genitive	sċeadwe	sċeadwa									
-shadow	dative	sċeadwe	sċeadwum									
-meadow	nominative	mǣd	mǣdwa, mǣdwe									
-meadow	accusative	mǣdwe	mǣdwa, mǣdwe									
-meadow	genitive	mǣdwe	mǣdwa									
-meadow	dative	mǣdwe	mǣdwum									
-hello	masculine	Wes hāl	Wesaþ hāle									
-hello	feminine	Wes hāl	Wesaþ hāla									
-hello	neuter	Wes hāl	Wesaþ hāl									
-thought	nominative	ġeþōht	ġeþōhtas									
-thought	accusative	ġeþōht	ġeþōhtas									
-thought	genitive	ġeþōhtes	ġeþōhta									
-thought	dative	ġeþōhte	ġeþōhtum									
-thought	nominative	ġeþōht	ġeþōhtas									
-thought	accusative	ġeþōht	ġeþōhtas									
-thought	genitive	ġeþōhtes	ġeþōhta									
-thought	dative	ġeþōhte	ġeþōhtum									
-thought	nominative	ġeþōht	ġeþōhtas									
-thought	accusative	ġeþōht	ġeþōhtas									
-thought	genitive	ġeþōhtes	ġeþōhta									
-thought	dative	ġeþōhte	ġeþōhtum									
-ball	nominative	þōþor	þōþoras									
-ball	accusative	þōþor	þōþoras									
-ball	genitive	þōþores	þōþora									
-ball	dative	þōþore	þōþorum									
-bridge	nominative	bryċġ	bryċġa, bryċġe									
-bridge	accusative	bryċġe	bryċġa, bryċġe									
-bridge	genitive	bryċġe	bryċġa									
-bridge	dative	bryċġe	bryċġum									
-sparrow	nominative	spearwa	spearwan									
-sparrow	accusative	spearwan	spearwan									
-sparrow	genitive	spearwan	spearwena									
-sparrow	dative	spearwan	spearwum									
-swallow	nominative	swealwe	swealwan									
-swallow	accusative	swealwan	swealwan									
-swallow	genitive	swealwan	swealwena									
-swallow	dative	swealwan	swealwum									
-finch	nominative	finċ	finċas									
-finch	accusative	finċ	finċas									
-finch	genitive	finċes	finċa									
-finch	dative	finċe	finċum									
-eagle	nominative	earn	earnas									
-eagle	accusative	earn	earnas									
-eagle	genitive	earnes	earna									
-eagle	dative	earne	earnum									
-swan	nominative	ielfete	ielfetan									
-swan	accusative	ielfetan	ielfetan									
-swan	genitive	ielfetan	ielfetena									
-swan	dative	ielfetan	ielfetum									
-chicken	nominative	ċicen	ċicenu									
-chicken	accusative	ċicen	ċicenu									
-chicken	genitive	ċicenes	ċicena									
-chicken	dative	ċicene	ċicenum									
-pigeon	nominative	culfre	culfran									
-pigeon	accusative	culfran	culfran									
-pigeon	genitive	culfran	culfrena									
-pigeon	dative	culfran	culfrum									
-crow	nominative	crāwe	crāwan									
-crow	accusative	crāwan	crāwan									
-crow	genitive	crāwan	crāwena									
-crow	dative	crāwan	crāwum									
-chick	nominative	bridd	briddas									
-chick	accusative	bridd	briddas									
-chick	genitive	briddes	bridda									
-chick	dative	bridde	briddum									
-child	nominative	ċild	ċildru									
-child	accusative	ċild	ċildru									
-child	genitive	ċildes	ċildra									
-child	dative	ċilde	ċildrum									
-egg	nominative	ǣġ	ǣġru									
-egg	accusative	ǣġ	ǣġru									
-egg	genitive	ǣġes	ǣġra									
-egg	dative	ǣġe	ǣġrum									
-tree	nominative	trēow	trēowu									
-tree	accusative	trēow	trēowu									
-tree	genitive	trēowes	trēowa									
-tree	dative	trēowe	trēowum									
-insect	nominative	pēo	pēon									
-insect	accusative	pēon	pēon									
-insect	genitive	pēon	pēona									
-insect	dative	pēon	pēom, pēoum									
-beetle	nominative	ċeafor	ċeaforas									
-beetle	accusative	ċeafor	ċeaforas									
-beetle	genitive	ċeafores	ċeafora									
-beetle	dative	ċeafore	ċeaforum									
-louse	nominative	lūs	lȳs									
-louse	accusative	lūs	lȳs									
-louse	genitive	lȳs, lūse	lūsa									
-louse	dative	lȳs	lūsum									
-garment	nominative	hræġl	hræġl									
-garment	accusative	hræġl	hræġl									
-garment	genitive	hræġles	hræġla									
-garment	dative	hræġle	hræġlum									
-door	nominative	duru	dura									
-door	accusative	duru	dura									
-door	genitive	dura	dura									
-door	dative	dura	durum									
-door	nominative	duru	dura									
-door	accusative	duru	dura									
-door	genitive	dura	dura									
-door	dative	dura	durum									
-fish	nominative	fisċ	fiscas									
-fish	accusative	fisċ	fiscas									
-fish	genitive	fisċes	fisca									
-fish	dative	fisċe	fiscum									
-forest	nominative	wudu	wuda									
-forest	accusative	wudu	wuda									
-forest	genitive	wuda	wuda									
-forest	dative	wuda	wudum									
-glass	nominative	glæs	glasu									
-glass	accusative	glæs	glasu									
-glass	genitive	glæses	glasa									
-glass	dative	glæse	glasum									
-glass	nominative	glæs	glasu									
-glass	accusative	glæs	glasu									
-glass	genitive	glæses	glasa									
-glass	dative	glæse	glasum									
-hill	nominative	hyll	hylla, hylle									
-hill	accusative	hylle	hylla, hylle									
-hill	genitive	hylle	hylla									
-hill	dative	hylle	hyllum									
-log	nominative	stocc	stoccas									
-log	accusative	stocc	stoccas									
-log	genitive	stocces	stocca									
-log	dative	stocce	stoccum									
-metal	nominative	andweorc	andweorc									
-metal	accusative	andweorc	andweorc									
-metal	genitive	andweorces	andweorca									
-metal	dative	andweorce	andweorcum									
-coin	nominative	mynet	mynet									
-coin	accusative	mynet	mynet									
-coin	genitive	mynetes	myneta									
-coin	dative	mynete	mynetum									
-wealth	nominative	wela	welan									
-wealth	accusative	welan	welan									
-wealth	genitive	welan	welena									
-wealth	dative	welan	welum									
-beast	nominative	dēor	dēor									
-beast	accusative	dēor	dēor									
-beast	genitive	dēores	dēora									
-beast	dative	dēore	dēorum									
-stone	nominative	stān	stānas									
-stone	accusative	stān	stānas									
-stone	genitive	stānes	stāna									
-stone	dative	stāne	stānum									
-stone	nominative	stān	stānas									
-stone	accusative	stān	stānas									
-stone	genitive	stānes	stāna									
-stone	dative	stāne	stānum									
-treasure	nominative	māþm	māþmas									
-treasure	accusative	māþm	māþmas									
-treasure	genitive	māþmes	māþma									
-treasure	dative	māþme	māþmum									
-heat	nominative	hǣtu	—									
-heat	accusative	hǣtu, hǣte	—									
-heat	genitive	hǣtu, hǣte	—									
-heat	dative	hǣtu, hǣte	—									
-heat	nominative	hǣtu	—									
-heat	accusative	hǣtu, hǣte	—									
-heat	genitive	hǣtu, hǣte	—									
-heat	dative	hǣtu, hǣte	—									
-wolf	nominative	wulf	wulfas									
-wolf	accusative	wulf	wulfas									
-wolf	genitive	wulfes	wulfa									
-wolf	dative	wulfe	wulfum									
-wood	nominative	holt	holtas									
-wood	accusative	holt	holtas									
-wood	genitive	holtes	holta									
-wood	dative	holte	holtum									
-worker	nominative	wyrhta	wyrhtan									
-worker	accusative	wyrhtan	wyrhtan									
-worker	genitive	wyrhtan	wyrhtena									
-worker	dative	wyrhtan	wyrhtum									
-worm	nominative	wyrm	wyrmas									
-worm	accusative	wyrm	wyrmas									
-worm	genitive	wyrmes	wyrma									
-worm	dative	wyrme	wyrmum									
-language	nominative	sprǣċ	sprǣċa, sprǣċe									
-language	accusative	sprǣċe	sprǣċa, sprǣċe									
-language	genitive	sprǣċe	sprǣċa									
-language	dative	sprǣċe	sprǣċum									
-town	nominative	burg	byrġ									
-town	accusative	burg	byrġ									
-town	genitive	byrġ	burga									
-town	dative	byrġ	burgum									
-river	nominative	ēa	ēa, ēan									
-river	accusative	ēa	ēa, ēan									
-river	genitive	ēa, īe	ēa									
-river	dative	ēa, īe	ēam, ēaum, ēauum, ēum									
-summer	nominative	sumor	sumoras									
-summer	accusative	sumor	sumoras									
-summer	genitive	sumores	sumora									
-summer	dative	sumore, sumora	sumorum									
-spring	nominative	lencten	lenctenas									
-spring	accusative	lencten	lenctenas									
-spring	genitive	lenctenes	lenctena									
-spring	dative	lenctene	lenctenum									
-autumn	nominative	hærfest	hærfestas									
-autumn	accusative	hærfest	hærfestas									
-autumn	genitive	hærfestes	hærfesta									
-autumn	dative	hærfeste	hærfestum									
-year	nominative	ġēar	ġēar									
-year	accusative	ġēar	ġēar									
-year	genitive	ġēares	ġēara									
-year	dative	ġēare	ġēarum									
-day	nominative	dæġ	dagas									
-day	accusative	dæġ	dagas									
-day	genitive	dæġes	daga									
-day	dative	dæġe	dagum									
-planet	nominative	tungol	tunglu									
-planet	accusative	tungol	tunglu									
-planet	genitive	tungles	tungla									
-planet	dative	tungle	tunglum									
-star	nominative	steorra	steorran									
-star	accusative	steorran	steorran									
-star	genitive	steorran	steorrena									
-star	dative	steorran	steorrum									
-human	nominative	mann	menn									
-human	accusative	mann	menn									
-human	genitive	mannes	manna									
-human	dative	menn	mannum									
-bee	nominative	bēo	bēon									
-bee	accusative	bēon	bēon									
-bee	genitive	bēon	bēona									
-bee	dative	bēon	bēom, bēoum									
-city	nominative	burg	byrġ									
-city	accusative	burg	byrġ									
-city	genitive	byrġ	burga									
-city	dative	byrġ	burgum									
-shirt	nominative	hemeþe	hemeþu									
-shirt	accusative	hemeþe	hemeþu									
-shirt	genitive	hemeþes	hemeþa									
-shirt	dative	hemeþe	hemeþum									
-earth	nominative	eorþe	eorþan									
-earth	accusative	eorþan	eorþan									
-earth	genitive	eorþan	eorþena									
-earth	dative	eorþan	eorþum									
-east	nominative	ēast	ēastas									
-east	accusative	ēast	ēastas									
-east	genitive	ēastes	ēasta									
-east	dative	ēaste	ēastum									
-gate	nominative	ġeat	gatu									
-gate	accusative	ġeat	gatu									
-gate	genitive	ġeates	gata									
-gate	dative	ġeate	gatum									
-king	nominative	cyning	cyningas									
-king	accusative	cyning	cyningas									
-king	genitive	cyninges	cyninga									
-king	dative	cyninge	cyningum									
-nest	nominative	nest	nest									
-nest	accusative	nest	nest									
-nest	genitive	nestes	nesta									
-nest	dative	neste	nestum									
-night	nominative	niht	niht									
-night	accusative	niht	niht									
-night	genitive	niht, nihtes	nihta									
-night	dative	niht, nihte	nihtum									
-tool	nominative	tōl	tōl									
-tool	accusative	tōl	tōl									
-tool	genitive	tōles	tōla									
-tool	dative	tōle	tōlum									
-winter	nominative	winter	wintras									
-winter	accusative	winter	wintras									
-winter	genitive	wintres	wintra									
-winter	dative	wintre, wintra	wintrum									
+*	*	singular	dual	plural								
+animal	nominative	nīeten	nīetenu	nīetenu								
+animal	accusative	nīeten	nīetenu	nīetenu								
+animal	genitive	nīetenes	nīetena	nīetena								
+animal	dative	nīetene	nīetenum	nīetenum								
+attention	nominative	ġeþōht	ġeþōhtas	ġeþōhtas								
+attention	accusative	ġeþōht	ġeþōhtas	ġeþōhtas								
+attention	genitive	ġeþōhtes	ġeþōhta	ġeþōhta								
+attention	dative	ġeþōhte	ġeþōhtum	ġeþōhtum								
+bird	nominative	fugol	fuglas	fuglas								
+bird	accusative	fugol	fuglas	fuglas								
+bird	genitive	fugles	fugla	fugla								
+bird	dative	fugle	fuglum	fuglum								
+boat	nominative	bāt	bātas	bātas								
+boat	accusative	bāt	bātas	bātas								
+boat	genitive	bātes	bāta	bāta								
+boat	dative	bāte	bātum	bātum								
+book	nominative	bōc	bēċ	bēċ								
+book	accusative	bōc	bēċ	bēċ								
+book	genitive	bēċ, bōce	bōca	bōca								
+book	dative	bēċ	bōcum	bōcum								
+bug	nominative	budda	buddan	buddan								
+bug	accusative	buddan	buddan	buddan								
+bug	genitive	buddan	buddena	buddena								
+bug	dative	buddan	buddum	buddum								
+clothing	nominative	sċrūd	sċrud	sċrud								
+clothing	accusative	sċrud	sċrud	sċrud								
+clothing	genitive	sċrudes	sċruda	sċruda								
+clothing	dative	sċryd	sċrudum	sċrudum								
+daughter	nominative	dohtor	dohtor, dohtra, dohtru	dohtor, dohtra, dohtru								
+daughter	accusative	dohtor	dohtor, dohtra, dohtru	dohtor, dohtra, dohtru								
+daughter	genitive	dohtor	dohtra	dohtra								
+daughter	dative	dehter	dohtrum	dohtrum								
+dog	nominative	hund	hundas	hundas								
+dog	accusative	hund	hundas	hundas								
+dog	genitive	hundes	hunda	hunda								
+dog	dative	hunde	hundum	hundum								
+enemy	nominative	fēond	fīend	fīend								
+enemy	accusative	fēond	fīend	fīend								
+enemy	genitive	fēondes	fēonda	fēonda								
+enemy	dative	fīend	fēondum	fēondum								
+fire	nominative	fȳr	fȳr	fȳr								
+fire	accusative	fȳr	fȳr	fȳr								
+fire	genitive	fȳres	fȳra	fȳra								
+fire	dative	fȳre	fȳrum	fȳrum								
+food	nominative	fōda	fōdan	fōdan								
+food	accusative	fōdan	fōdan	fōdan								
+food	genitive	fōdan	fōdena	fōdena								
+food	dative	fōdan	fōdum	fōdum								
+gift	nominative	ġiefu	ġiefa, ġiefe	ġiefa, ġiefe								
+gift	accusative	ġiefe	ġiefa, ġiefe	ġiefa, ġiefe								
+gift	genitive	ġiefe	ġiefa	ġiefa								
+gift	dative	ġiefe	ġiefum	ġiefum								
+guard	nominative	weard	weardas	weardas								
+guard	accusative	weard	weardas	weardas								
+guard	genitive	weardes	wearda	wearda								
+guard	dative	wearde	weardum	weardum								
+horse	nominative	hors	hors	hors								
+horse	accusative	hors	hors	hors								
+horse	genitive	horses	horsa	horsa								
+horse	dative	horse	horsum	horsum								
+house	nominative	hūs	hūs	hūs								
+house	accusative	hūs	hūs	hūs								
+house	genitive	hūses	hūsa	hūsa								
+house	dative	hūse	hūsum	hūsum								
+livestock	nominative	feoh	—	—								
+livestock	accusative	feoh	—	—								
+livestock	genitive	fēos	—	—								
+livestock	dative	fēo	—	—								
+love	nominative	lufu	lufa, lufe	lufa, lufe								
+love	accusative	lufe	lufa, lufe	lufa, lufe								
+love	genitive	lufe	lufa	lufa								
+love	dative	lufe	lufum	lufum								
+idea	nominative	ġeþōht	ġeþōhtas	ġeþōhtas								
+idea	accusative	ġeþōht	ġeþōhtas	ġeþōhtas								
+idea	genitive	ġeþōhtes	ġeþōhta	ġeþōhta								
+idea	dative	ġeþōhte	ġeþōhtum	ġeþōhtum								
+man	nominative	mann	menn	menn								
+man	accusative	mann	menn	menn								
+man	genitive	mannes	manna	manna								
+man	dative	menn	mannum	mannum								
+money	nominative	feoh	—	—								
+money	accusative	feoh	—	—								
+money	genitive	fēos	—	—								
+money	dative	fēo	—	—								
+monster	nominative	þyrs	þyrsas	þyrsas								
+monster	accusative	þyrs	þyrsas	þyrsas								
+monster	genitive	þyrses	þyrsa	þyrsa								
+monster	dative	þyrse	þyrsum	þyrsum								
+name	nominative	nama	naman	naman								
+name	accusative	naman	naman	naman								
+name	genitive	naman	namena	namena								
+name	dative	naman	namum	namum								
+rock	nominative	*rocc	*roccas	*roccas								
+rock	accusative	*rocc	*roccas	*roccas								
+rock	genitive	*rocces	*rocca	*rocca								
+rock	dative	*rocce	*roccum	*roccum								
+rope	nominative	rāp	rāpas	rāpas								
+rope	accusative	rāp	rāpas	rāpas								
+rope	genitive	rāpes	rāpa	rāpa								
+rope	dative	rāpe	rāpum	rāpum								
+size	nominative	miċelnes	miċelnessa, miċelnesse	miċelnessa, miċelnesse								
+size	accusative	miċelnesse	miċelnessa, miċelnesse	miċelnessa, miċelnesse								
+size	genitive	miċelnesse	miċelnessa	miċelnessa								
+size	dative	miċelnesse	miċelnessum	miċelnessum								
+son	nominative	sunu	suna	suna								
+son	accusative	sunu	suna	suna								
+son	genitive	suna	suna	suna								
+son	dative	suna	sunum	sunum								
+sound	nominative	swēġ	swēġas	swēġas								
+sound	accusative	swēġ	swēġas	swēġas								
+sound	genitive	swēġes	swēġa	swēġa								
+sound	dative	swēġe	swēġum	swēġum								
+warmth	nominative	hǣtu	—	—								
+warmth	accusative	hǣte	—	—								
+warmth	genitive	hǣte	—	—								
+warmth	dative	hǣte	—	—								
+water	nominative	wæter	wætru	wætru								
+water	accusative	wæter	wætru	wætru								
+water	genitive	wætres	wætra	wætra								
+water	dative	wætre	wætrum	wætrum								
+way	nominative	weġ	wegas	wegas								
+way	accusative	weġ	wegas	wegas								
+way	genitive	weġes	wega	wega								
+way	dative	weġe	wegum	wegum								
+wind	nominative	wind	windas	windas								
+wind	accusative	wind	windas	windas								
+wind	genitive	windes	winda	winda								
+wind	dative	winde	windum	windum								
+window	nominative	ēagduru	ēagdura	ēagdura								
+window	accusative	ēagduru	ēagdura	ēagdura								
+window	genitive	ēagdura	ēagdura	ēagdura								
+window	dative	ēagdura	ēagdurum	ēagdurum								
+woman	nominative	cwene	cwenan	cwenan								
+woman	accusative	cwenan	cwenan	cwenan								
+woman	genitive	cwenan	cwenena	cwenena								
+woman	dative	cwenan	cwenum	cwenum								
+work	nominative	weorc	weorc	weorc								
+work	accusative	weorc	weorc	weorc								
+work	genitive	weorces	weorca	weorca								
+work	dative	weorce	weorcum	weorcum								
+light	nominative	sċip	sċipu	sċipu								
+light	accusative	sċip	sċipu	sċipu								
+light	genitive	sċipes	sċipa	sċipa								
+light	dative	sċipe	sċipum	sċipum								
+raid	nominative	rād	rāda, rāde	rāda, rāde								
+raid	accusative	rāde	rāda, rāde	rāda, rāde								
+raid	genitive	rāde	rāda	rāda								
+raid	dative	rāde	rādum	rādum								
+moon	nominative	mōna	mōnan	mōnan								
+moon	accusative	mōnan	mōnan	mōnan								
+moon	genitive	mōnan	mōnena	mōnena								
+moon	dative	mōnan	mōnum	mōnum								
+sun	nominative	sunne	sunnan	sunnan								
+sun	accusative	sunnan	sunnan	sunnan								
+sun	genitive	sunnan	sunnena	sunnena								
+sun	dative	sunnan	sunnum	sunnum								
+eye	nominative	ēage	ēagan	ēagan								
+eye	accusative	ēage	ēagan	ēagan								
+eye	genitive	ēagan	ēagena	ēagena								
+eye	dative	ēagan	ēagum	ēagum								
+time	nominative	tīd	tīde, tīda	tīde, tīda								
+time	accusative	tīd, tīde	tīde, tīda	tīde, tīda								
+time	genitive	tīde	tīda	tīda								
+time	dative	tīde	tīdum	tīdum								
+English	nominative	—	Engle	Engle								
+English	accusative	—	Engle	Engle								
+English	genitive	—	Engla	Engla								
+English	dative	—	Englum	Englum								
+hand	nominative	hand	handa	handa								
+hand	accusative	hand	handa	handa								
+hand	genitive	handa	handa	handa								
+hand	dative	handa	handum	handum								
+person	nominative	mann	menn	menn								
+person	accusative	mann	menn	menn								
+person	genitive	mannes	manna	manna								
+person	dative	menn	mannum	mannum								
+nut	nominative	hnutu	hnyte	hnyte								
+nut	accusative	hnutu	hnyte	hnyte								
+nut	genitive	hnyte, hnute	hnuta	hnuta								
+nut	dative	hnyte	hnutum	hnutum								
+goose	nominative	gōs	gēs	gēs								
+goose	accusative	gōs	gēs	gēs								
+goose	genitive	gēs, gōse	gōsa	gōsa								
+goose	dative	gēs	gōsum	gōsum								
+friend	nominative	frēond	frīend	frīend								
+friend	accusative	frēond	frīend	frīend								
+friend	genitive	frēondes	frēonda	frēonda								
+friend	dative	frīend	frēondum	frēondum								
+bystander	nominative	ymbstandend	ymbstandend, ymbstandende, ymbstandendas	ymbstandend, ymbstandende, ymbstandendas								
+bystander	accusative	ymbstandend	ymbstandend, ymbstandende, ymbstandendas	ymbstandend, ymbstandende, ymbstandendas								
+bystander	genitive	ymbstandendes	ymbstandendra	ymbstandendra								
+bystander	dative	ymbstandende	ymbstandendum	ymbstandendum								
+father	nominative	fæder	fæderas	fæderas								
+father	accusative	fæder	fæderas	fæderas								
+father	genitive	fæder	fædera	fædera								
+father	dative	fæder	fæderum	fæderum								
+mother	nominative	mōdor	mōdra, mōdru	mōdra, mōdru								
+mother	accusative	mōdor	mōdra, mōdru	mōdra, mōdru								
+mother	genitive	mōdor, mēder	mōdra	mōdra								
+mother	dative	mēder	mōdrum	mōdrum								
+brother	nominative	brōþor	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru								
+brother	accusative	brōþor	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru	brōþor, ġebrōþor, brōþra, ġebrōþra, brōþru, ġebrōþru								
+brother	genitive	brōþor	brōþra, ġebrōþra	brōþra, ġebrōþra								
+brother	dative	brēþer	brōþrum, ġebrōþrum	brōþrum, ġebrōþrum								
+sister	nominative	sweostor	ġesweostor, ġesweostra, ġesweostru	ġesweostor, ġesweostra, ġesweostru								
+sister	accusative	sweostor	ġesweostor, ġesweostra, ġesweostru	ġesweostor, ġesweostra, ġesweostru								
+sister	genitive	sweostor	ġesweostra	ġesweostra								
+sister	dative	sweostor	ġesweostrum	ġesweostrum								
+lamb	nominative	lamb	lambru	lambru								
+lamb	accusative	lamb	lambru	lambru								
+lamb	genitive	lambes	lambra	lambra								
+lamb	dative	lambe	lambrum	lambrum								
+shoe	nominative	sċōh	sċōs	sċōs								
+shoe	accusative	sċōh	sċōs	sċōs								
+shoe	genitive	sċōs	sċōna	sċōna								
+shoe	dative	sċō	sċōm, sċōum	sċōm, sċōum								
+piglet	nominative	fearh	fēaras	fēaras								
+piglet	accusative	fearh	fēaras	fēaras								
+piglet	genitive	fēares	fēara	fēara								
+piglet	dative	fēare	fēarum	fēarum								
+shadow	nominative	sċeadu	sċeadwa, sċeadwe	sċeadwa, sċeadwe								
+shadow	accusative	sċeadwe	sċeadwa, sċeadwe	sċeadwa, sċeadwe								
+shadow	genitive	sċeadwe	sċeadwa	sċeadwa								
+shadow	dative	sċeadwe	sċeadwum	sċeadwum								
+meadow	nominative	mǣd	mǣdwa, mǣdwe	mǣdwa, mǣdwe								
+meadow	accusative	mǣdwe	mǣdwa, mǣdwe	mǣdwa, mǣdwe								
+meadow	genitive	mǣdwe	mǣdwa	mǣdwa								
+meadow	dative	mǣdwe	mǣdwum	mǣdwum								
+hello	masculine	Wes hāl	Wesaþ hāle	Wesaþ hāle								
+hello	feminine	Wes hāl	Wesaþ hāla	Wesaþ hāla								
+hello	neuter	Wes hāl	Wesaþ hāl	Wesaþ hāl								
+thought	nominative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	accusative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	genitive	ġeþōhtes	ġeþōhta	ġeþōhta								
+thought	dative	ġeþōhte	ġeþōhtum	ġeþōhtum								
+thought	nominative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	accusative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	genitive	ġeþōhtes	ġeþōhta	ġeþōhta								
+thought	dative	ġeþōhte	ġeþōhtum	ġeþōhtum								
+thought	nominative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	accusative	ġeþōht	ġeþōhtas	ġeþōhtas								
+thought	genitive	ġeþōhtes	ġeþōhta	ġeþōhta								
+thought	dative	ġeþōhte	ġeþōhtum	ġeþōhtum								
+ball	nominative	þōþor	þōþoras	þōþoras								
+ball	accusative	þōþor	þōþoras	þōþoras								
+ball	genitive	þōþores	þōþora	þōþora								
+ball	dative	þōþore	þōþorum	þōþorum								
+bridge	nominative	bryċġ	bryċġa, bryċġe	bryċġa, bryċġe								
+bridge	accusative	bryċġe	bryċġa, bryċġe	bryċġa, bryċġe								
+bridge	genitive	bryċġe	bryċġa	bryċġa								
+bridge	dative	bryċġe	bryċġum	bryċġum								
+sparrow	nominative	spearwa	spearwan	spearwan								
+sparrow	accusative	spearwan	spearwan	spearwan								
+sparrow	genitive	spearwan	spearwena	spearwena								
+sparrow	dative	spearwan	spearwum	spearwum								
+swallow	nominative	swealwe	swealwan	swealwan								
+swallow	accusative	swealwan	swealwan	swealwan								
+swallow	genitive	swealwan	swealwena	swealwena								
+swallow	dative	swealwan	swealwum	swealwum								
+finch	nominative	finċ	finċas	finċas								
+finch	accusative	finċ	finċas	finċas								
+finch	genitive	finċes	finċa	finċa								
+finch	dative	finċe	finċum	finċum								
+eagle	nominative	earn	earnas	earnas								
+eagle	accusative	earn	earnas	earnas								
+eagle	genitive	earnes	earna	earna								
+eagle	dative	earne	earnum	earnum								
+swan	nominative	ielfete	ielfetan	ielfetan								
+swan	accusative	ielfetan	ielfetan	ielfetan								
+swan	genitive	ielfetan	ielfetena	ielfetena								
+swan	dative	ielfetan	ielfetum	ielfetum								
+chicken	nominative	ċicen	ċicenu	ċicenu								
+chicken	accusative	ċicen	ċicenu	ċicenu								
+chicken	genitive	ċicenes	ċicena	ċicena								
+chicken	dative	ċicene	ċicenum	ċicenum								
+pigeon	nominative	culfre	culfran	culfran								
+pigeon	accusative	culfran	culfran	culfran								
+pigeon	genitive	culfran	culfrena	culfrena								
+pigeon	dative	culfran	culfrum	culfrum								
+crow	nominative	crāwe	crāwan	crāwan								
+crow	accusative	crāwan	crāwan	crāwan								
+crow	genitive	crāwan	crāwena	crāwena								
+crow	dative	crāwan	crāwum	crāwum								
+chick	nominative	bridd	briddas	briddas								
+chick	accusative	bridd	briddas	briddas								
+chick	genitive	briddes	bridda	bridda								
+chick	dative	bridde	briddum	briddum								
+child	nominative	ċild	ċildru	ċildru								
+child	accusative	ċild	ċildru	ċildru								
+child	genitive	ċildes	ċildra	ċildra								
+child	dative	ċilde	ċildrum	ċildrum								
+egg	nominative	ǣġ	ǣġru	ǣġru								
+egg	accusative	ǣġ	ǣġru	ǣġru								
+egg	genitive	ǣġes	ǣġra	ǣġra								
+egg	dative	ǣġe	ǣġrum	ǣġrum								
+tree	nominative	trēow	trēowu	trēowu								
+tree	accusative	trēow	trēowu	trēowu								
+tree	genitive	trēowes	trēowa	trēowa								
+tree	dative	trēowe	trēowum	trēowum								
+insect	nominative	pēo	pēon	pēon								
+insect	accusative	pēon	pēon	pēon								
+insect	genitive	pēon	pēona	pēona								
+insect	dative	pēon	pēom, pēoum	pēom, pēoum								
+beetle	nominative	ċeafor	ċeaforas	ċeaforas								
+beetle	accusative	ċeafor	ċeaforas	ċeaforas								
+beetle	genitive	ċeafores	ċeafora	ċeafora								
+beetle	dative	ċeafore	ċeaforum	ċeaforum								
+louse	nominative	lūs	lȳs	lȳs								
+louse	accusative	lūs	lȳs	lȳs								
+louse	genitive	lȳs, lūse	lūsa	lūsa								
+louse	dative	lȳs	lūsum	lūsum								
+garment	nominative	hræġl	hræġl	hræġl								
+garment	accusative	hræġl	hræġl	hræġl								
+garment	genitive	hræġles	hræġla	hræġla								
+garment	dative	hræġle	hræġlum	hræġlum								
+door	nominative	duru	dura	dura								
+door	accusative	duru	dura	dura								
+door	genitive	dura	dura	dura								
+door	dative	dura	durum	durum								
+door	nominative	duru	dura	dura								
+door	accusative	duru	dura	dura								
+door	genitive	dura	dura	dura								
+door	dative	dura	durum	durum								
+fish	nominative	fisċ	fiscas	fiscas								
+fish	accusative	fisċ	fiscas	fiscas								
+fish	genitive	fisċes	fisca	fisca								
+fish	dative	fisċe	fiscum	fiscum								
+forest	nominative	wudu	wuda	wuda								
+forest	accusative	wudu	wuda	wuda								
+forest	genitive	wuda	wuda	wuda								
+forest	dative	wuda	wudum	wudum								
+glass	nominative	glæs	glasu	glasu								
+glass	accusative	glæs	glasu	glasu								
+glass	genitive	glæses	glasa	glasa								
+glass	dative	glæse	glasum	glasum								
+glass	nominative	glæs	glasu	glasu								
+glass	accusative	glæs	glasu	glasu								
+glass	genitive	glæses	glasa	glasa								
+glass	dative	glæse	glasum	glasum								
+hill	nominative	hyll	hylla, hylle	hylla, hylle								
+hill	accusative	hylle	hylla, hylle	hylla, hylle								
+hill	genitive	hylle	hylla	hylla								
+hill	dative	hylle	hyllum	hyllum								
+log	nominative	stocc	stoccas	stoccas								
+log	accusative	stocc	stoccas	stoccas								
+log	genitive	stocces	stocca	stocca								
+log	dative	stocce	stoccum	stoccum								
+metal	nominative	andweorc	andweorc	andweorc								
+metal	accusative	andweorc	andweorc	andweorc								
+metal	genitive	andweorces	andweorca	andweorca								
+metal	dative	andweorce	andweorcum	andweorcum								
+coin	nominative	mynet	mynet	mynet								
+coin	accusative	mynet	mynet	mynet								
+coin	genitive	mynetes	myneta	myneta								
+coin	dative	mynete	mynetum	mynetum								
+wealth	nominative	wela	welan	welan								
+wealth	accusative	welan	welan	welan								
+wealth	genitive	welan	welena	welena								
+wealth	dative	welan	welum	welum								
+beast	nominative	dēor	dēor	dēor								
+beast	accusative	dēor	dēor	dēor								
+beast	genitive	dēores	dēora	dēora								
+beast	dative	dēore	dēorum	dēorum								
+stone	nominative	stān	stānas	stānas								
+stone	accusative	stān	stānas	stānas								
+stone	genitive	stānes	stāna	stāna								
+stone	dative	stāne	stānum	stānum								
+stone	nominative	stān	stānas	stānas								
+stone	accusative	stān	stānas	stānas								
+stone	genitive	stānes	stāna	stāna								
+stone	dative	stāne	stānum	stānum								
+treasure	nominative	māþm	māþmas	māþmas								
+treasure	accusative	māþm	māþmas	māþmas								
+treasure	genitive	māþmes	māþma	māþma								
+treasure	dative	māþme	māþmum	māþmum								
+heat	nominative	hǣtu	—	—								
+heat	accusative	hǣtu, hǣte	—	—								
+heat	genitive	hǣtu, hǣte	—	—								
+heat	dative	hǣtu, hǣte	—	—								
+heat	nominative	hǣtu	—	—								
+heat	accusative	hǣtu, hǣte	—	—								
+heat	genitive	hǣtu, hǣte	—	—								
+heat	dative	hǣtu, hǣte	—	—								
+wolf	nominative	wulf	wulfas	wulfas								
+wolf	accusative	wulf	wulfas	wulfas								
+wolf	genitive	wulfes	wulfa	wulfa								
+wolf	dative	wulfe	wulfum	wulfum								
+wood	nominative	holt	holtas	holtas								
+wood	accusative	holt	holtas	holtas								
+wood	genitive	holtes	holta	holta								
+wood	dative	holte	holtum	holtum								
+worker	nominative	wyrhta	wyrhtan	wyrhtan								
+worker	accusative	wyrhtan	wyrhtan	wyrhtan								
+worker	genitive	wyrhtan	wyrhtena	wyrhtena								
+worker	dative	wyrhtan	wyrhtum	wyrhtum								
+worm	nominative	wyrm	wyrmas	wyrmas								
+worm	accusative	wyrm	wyrmas	wyrmas								
+worm	genitive	wyrmes	wyrma	wyrma								
+worm	dative	wyrme	wyrmum	wyrmum								
+language	nominative	sprǣċ	sprǣċa, sprǣċe	sprǣċa, sprǣċe								
+language	accusative	sprǣċe	sprǣċa, sprǣċe	sprǣċa, sprǣċe								
+language	genitive	sprǣċe	sprǣċa	sprǣċa								
+language	dative	sprǣċe	sprǣċum	sprǣċum								
+town	nominative	burg	byrġ	byrġ								
+town	accusative	burg	byrġ	byrġ								
+town	genitive	byrġ	burga	burga								
+town	dative	byrġ	burgum	burgum								
+river	nominative	ēa	ēa, ēan	ēa, ēan								
+river	accusative	ēa	ēa, ēan	ēa, ēan								
+river	genitive	ēa, īe	ēa	ēa								
+river	dative	ēa, īe	ēam, ēaum, ēauum, ēum	ēam, ēaum, ēauum, ēum								
+summer	nominative	sumor	sumoras	sumoras								
+summer	accusative	sumor	sumoras	sumoras								
+summer	genitive	sumores	sumora	sumora								
+summer	dative	sumore, sumora	sumorum	sumorum								
+spring	nominative	lencten	lenctenas	lenctenas								
+spring	accusative	lencten	lenctenas	lenctenas								
+spring	genitive	lenctenes	lenctena	lenctena								
+spring	dative	lenctene	lenctenum	lenctenum								
+autumn	nominative	hærfest	hærfestas	hærfestas								
+autumn	accusative	hærfest	hærfestas	hærfestas								
+autumn	genitive	hærfestes	hærfesta	hærfesta								
+autumn	dative	hærfeste	hærfestum	hærfestum								
+year	nominative	ġēar	ġēar	ġēar								
+year	accusative	ġēar	ġēar	ġēar								
+year	genitive	ġēares	ġēara	ġēara								
+year	dative	ġēare	ġēarum	ġēarum								
+day	nominative	dæġ	dagas	dagas								
+day	accusative	dæġ	dagas	dagas								
+day	genitive	dæġes	daga	daga								
+day	dative	dæġe	dagum	dagum								
+planet	nominative	tungol	tunglu	tunglu								
+planet	accusative	tungol	tunglu	tunglu								
+planet	genitive	tungles	tungla	tungla								
+planet	dative	tungle	tunglum	tunglum								
+star	nominative	steorra	steorran	steorran								
+star	accusative	steorran	steorran	steorran								
+star	genitive	steorran	steorrena	steorrena								
+star	dative	steorran	steorrum	steorrum								
+human	nominative	mann	menn	menn								
+human	accusative	mann	menn	menn								
+human	genitive	mannes	manna	manna								
+human	dative	menn	mannum	mannum								
+bee	nominative	bēo	bēon	bēon								
+bee	accusative	bēon	bēon	bēon								
+bee	genitive	bēon	bēona	bēona								
+bee	dative	bēon	bēom, bēoum	bēom, bēoum								
+city	nominative	burg	byrġ	byrġ								
+city	accusative	burg	byrġ	byrġ								
+city	genitive	byrġ	burga	burga								
+city	dative	byrġ	burgum	burgum								
+shirt	nominative	hemeþe	hemeþu	hemeþu								
+shirt	accusative	hemeþe	hemeþu	hemeþu								
+shirt	genitive	hemeþes	hemeþa	hemeþa								
+shirt	dative	hemeþe	hemeþum	hemeþum								
+earth	nominative	eorþe	eorþan	eorþan								
+earth	accusative	eorþan	eorþan	eorþan								
+earth	genitive	eorþan	eorþena	eorþena								
+earth	dative	eorþan	eorþum	eorþum								
+east	nominative	ēast	ēastas	ēastas								
+east	accusative	ēast	ēastas	ēastas								
+east	genitive	ēastes	ēasta	ēasta								
+east	dative	ēaste	ēastum	ēastum								
+gate	nominative	ġeat	gatu	gatu								
+gate	accusative	ġeat	gatu	gatu								
+gate	genitive	ġeates	gata	gata								
+gate	dative	ġeate	gatum	gatum								
+king	nominative	cyning	cyningas	cyningas								
+king	accusative	cyning	cyningas	cyningas								
+king	genitive	cyninges	cyninga	cyninga								
+king	dative	cyninge	cyningum	cyningum								
+nest	nominative	nest	nest	nest								
+nest	accusative	nest	nest	nest								
+nest	genitive	nestes	nesta	nesta								
+nest	dative	neste	nestum	nestum								
+night	nominative	niht	niht	niht								
+night	accusative	niht	niht	niht								
+night	genitive	niht, nihtes	nihta	nihta								
+night	dative	niht, nihte	nihtum	nihtum								
+tool	nominative	tōl	tōl	tōl								
+tool	accusative	tōl	tōl	tōl								
+tool	genitive	tōles	tōla	tōla								
+tool	dative	tōle	tōlum	tōlum								
+winter	nominative	winter	wintras	wintras								
+winter	accusative	winter	wintras	wintras								
+winter	genitive	wintres	wintra	wintra								
+winter	dative	wintre, wintra	wintrum	wintrum								
