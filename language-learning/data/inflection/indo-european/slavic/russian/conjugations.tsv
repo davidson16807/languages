@@ -1530,21 +1530,39 @@ wait	finite	indicative	neuter	singular					жда́ло	ždálo
 wait	finite	indicative	masculine	plural					жда́ли	ždáli
 wait	finite	indicative	feminine	plural					жда́ли	ždáli
 wait	finite	indicative	neuter	plural					жда́ли	ždáli
-convey	infinitive				везти́	veztí 				
-convey	participle		active		везу́щий	vezúščij			вёзший	vjózšij
-convey	participle		passive		везо́мыйᴰ△	vezómyjᴰ△			везённый	vezjónnyj
-convey	participle		adverbial		везя́	vezjá			вёзши	vjózši 
-convey	finite	indicative	1	singular	везу́	vezú	бу́ду везти́	búdu veztí		
-convey	finite	indicative	2	singular	везёшь	vezjóšʹ	бу́дешь везти́	búdešʹ veztí		
-convey	finite	indicative	3	singular	везёт	vezjót	бу́дет везти́	búdet veztí		
-convey	finite	indicative	1	plural	везём	vezjóm	бу́дем везти́	búdem veztí		
-convey	finite	indicative	2	plural	везёте	vezjóte	бу́дете везти́	búdete veztí		
-convey	finite	indicative	3	plural	везу́т	vezút	бу́дут везти́	búdut veztí 		
-convey	finite	imperative	2	singular	вези́	vezí				
-convey	finite	imperative	2	plural	вези́те	vezíte 				
-convey	finite	indicative	masculine	singular					вёз	vjóz
-convey	finite	indicative	feminine	singular					везла́	vezlá
-convey	finite	indicative	neuter	singular					везло́	vezló 
-convey	finite	indicative	masculine	plural					везли́	vezlí 
-convey	finite	indicative	feminine	plural					везли́	vezlí 
-convey	finite	indicative	neuter	plural					везли́	vezlí 
+convey	infinitive				вози́ть	vozítʹ 				
+convey	participle		active		возя́щий	vozjáščij			вози́вший	vozívšij
+convey	participle		passive		вози́мый	vozímyj			во́женный	vóžennyj
+convey	participle		adverbial		возя́	vozjá			вози́в, вози́вши	vozív, vozívši
+convey	finite	indicative	1	singular	вожу́	vožú	вожу́	vožú		
+convey	finite	indicative	2	singular	во́зишь	vózišʹ	во́зишь	vózišʹ		
+convey	finite	indicative	3	singular	во́зит	vózit	во́зит	vózit		
+convey	finite	indicative	1	plural	во́зим	vózim	во́зим	vózim		
+convey	finite	indicative	2	plural	во́зите	vózite	во́зите	vózite		
+convey	finite	indicative	3	plural	во́зят	vózjat	во́зят	vózjat		
+convey	finite	imperative	2	singular	вози́	vozí				
+convey	finite	imperative	2	plural	вози́те	vozíte 				
+convey	finite	indicative	masculine	singular	вози́л	vozíl				
+convey	finite	indicative	feminine	singular	вози́ла	vozíla				
+convey	finite	indicative	neuter	singular	вози́ло	vozílo 				
+convey	finite	indicative	masculine	plural	вози́ли	vozíli 				
+convey	finite	indicative	feminine	plural	вози́ли	vozíli 				
+convey	finite	indicative	neuter	plural	вози́ли	vozíli 				
+forgive	infinitive				прости́ть	prostítʹ 				
+forgive	participle		active		—	—			прости́вший	prostívšij
+forgive	participle		passive		—	—			прощённый	proščónnyj
+forgive	participle		adverbial		—	—			прости́в, прости́вши	prostív, prostívši
+forgive	finite	indicative	1	singular	—	—			прощу́	proščú
+forgive	finite	indicative	2	singular	—	—			прости́шь	prostíšʹ
+forgive	finite	indicative	3	singular	—	—			прости́т	prostít
+forgive	finite	indicative	1	plural	—	—			прости́м	prostím
+forgive	finite	indicative	2	plural	—	—			прости́те	prostíte
+forgive	finite	indicative	3	plural	—	—			простя́т	prostját 
+forgive	finite	imperative	2	singular	прости́	prostí				
+forgive	finite	imperative	2	plural	прости́те	prostíte 				
+forgive	finite	indicative	masculine	singular	прости́л	prostíl				
+forgive	finite	indicative	feminine	singular	прости́ла	prostíla				
+forgive	finite	indicative	neuter	singular	прости́ло	prostílo 				
+forgive	finite	indicative	masculine	plural	прости́ли	prostíli 				
+forgive	finite	indicative	feminine	plural	прости́ли	prostíli 				
+forgive	finite	indicative	neuter	plural	прости́ли	prostíli 				
