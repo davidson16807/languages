@@ -381,6 +381,13 @@ possessor_pronoun_traversal = label_editing.termpath(
         '''), 
     'possessor')
 
+verb_voice_blacklist = parse.termmask(
+    'verb_voice_blacklist', 
+    'verb  voice',
+    '''
+    know     middle
+    ''')
+
 #useful for debugging
 def head(store, n=3000):
     print(str(store)[:n])
@@ -432,9 +439,10 @@ write('flashcards/proto-indo-european/finite-conjugation.html',
             tree_lookup = UniformDictLookup(
                 'clause [test [np n] [vp cloze v verb]] [dummy np [adposition] n]',)
         ) for demonstration in demonstrations],
-        defaults.override(
+        defaults.override((
               conjugation_subject_traversal 
-            * conjugation_traversal
+            * conjugation_traversal) 
+            - verb_voice_blacklist
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
