@@ -47,14 +47,29 @@ rule_tools = RuleTools()
 
 # LANGUAGES #
 
-def definiteness(machine, tree, memory):
+def contains(tree, opcode):
+    '''returns whether a node with the given opcode occurs within tree, without looking into nested noun phrases'''
+    return (isinstance(tree, list) and len(tree) > 0 and
+        (contains(tree[0], opcode) or contains(tree[1:], opcode) if isinstance(tree[0], list)
+         else tree[0] == opcode or (tree[0] != 'np' and contains(tree[1:], opcode))))
+
+def noun_phrase_definiteness(machine, tree, memory):
+    '''renders definite article for noun phrases that feature adjectives and possessives'''
+    definiteness = memory['definiteness'] if 'definiteness' in memory else 'indefinite'
+    content = machine.map(tree[1:], memory)
+    if definiteness == 'definite' and contains(content, 'det'): 
+        return [tree[0], *[['indefinite', node] if contains(node, 'n') and not contains(node, 'adj') else node 
+                           for node in content]]
+    if definiteness == 'definite' and contains(content, 'adj'): 
+        return [tree[0], ['det','the'], *content]
+    return [tree[0], *content]
+
+def noun_definiteness(machine, tree, memory):
     '''creates articles when necessary to express definiteness'''
     definiteness = memory['definiteness'] if 'definiteness' in memory else 'indefinite'
     subjectivity = memory['subjectivity']
     number = memory['number']
     nounform = memory['noun-form']
-    if definiteness == 'definite' and subjectivity != 'addressee' and nounform != 'personal' and 'adjective' in memory: 
-        return [['det','the'], tree]
     if (definiteness, number) == ('indefinite', 'singular') and subjectivity != 'addressee' and nounform != 'personal': 
         return [['det','a'], tree]
     if definiteness == 'adefinite': 
@@ -153,7 +168,7 @@ foreign_language = Language(
     rule_tools,
     RuleFormatting(),
     substitutions = [
-        {'n': definiteness}, # needs annotations to simplify the definition of articles
+        {'n': noun_definiteness, 'np': noun_phrase_definiteness}, # needs annotations to simplify the definition of articles
     ]
 )
 
