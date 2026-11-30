@@ -54,7 +54,8 @@ class RegularInflectionFallbackLookup:
                     representative_tags = {**tags, self.part_of_speech: representative}
                     if representative_tags in self.inflection_for_tags:
                         representative_inflection = self.inflection_for_tags[representative_tags]
-                        return self.inferred + re.sub(replaced, match.group(1), representative_inflection)
+                        inflection = re.sub(replaced, match.group(1), representative_inflection)
+                        return self.inferred + inflection if inflection != lemma else inflection
             return self.unmatched + lemma
         return self.missing
     def __contains__(self, tags):

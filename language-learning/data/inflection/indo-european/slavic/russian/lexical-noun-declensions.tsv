@@ -1,805 +1,806 @@
-*	*	*	singular	singular	plural	plural	#						
-*	*	*	cyrillic	latin	cyrillic	latin	#						
-hello			приве́т	privét	приве́т	privét	#						
-animal		nominative	живо́тное	živótnoje	живо́тные	živótnyje	#					xxxx	
-animal		vocative	живо́тное	živótnoje	живо́тные	živótnyje	#						
-animal		genitive	живо́тного	živótnovo	живо́тных	živótnyx	#						
-animal		dative	живо́тному	živótnomu	живо́тным	živótnym	#						
-animal		accusative	живо́тное	živótnoje	живо́тных	živótnyx	#						
-animal		instrumental	живо́тным	živótnym	живо́тными	živótnymi	#						
-animal		prepositional	живо́тном	živótnom	живо́тных	živótnyx	#						
-attention		nominative	внима́ние	vnimánije	внима́ния	vnimánija	#					xxxx	
-attention		vocative	внима́ние	vnimánije	внима́ния	vnimánija	#						
-attention		genitive	внима́ния	vnimánija	внима́ний	vnimánij	#						
-attention		dative	внима́нию	vnimániju	внима́ниям	vnimánijam	#						
-attention		accusative	внима́ние	vnimánije	внима́ния	vnimánija	#						
-attention		instrumental	внима́нием	vnimánijem	внима́ниями	vnimánijami	#						
-attention		prepositional	внима́нии	vnimánii	внима́ниях	vnimánijax	#						
-bird		nominative	пти́ца	ptíca	пти́цы	ptícy	#					xxxx	
-bird		vocative	пти́ца	ptíca	пти́цы	ptícy	#						
-bird		genitive	пти́цы	ptícy	пти́ц	ptíc	#						
-bird		dative	пти́це	ptíce	пти́цам	ptícam	#						
-bird		accusative	пти́цу	ptícu	пти́ц	ptíc	#						
-bird		instrumental	пти́цей, пти́цею, u	ptícej, ptíceju	пти́цами	ptícami	#						
-bird		prepositional	пти́це	ptíce	пти́цах	ptícax	#						
-boat		nominative	ло́дка	lódka	ло́дки	lódki	#					xxxx	
-boat		vocative	ло́дка	lódka	ло́дки	lódki	#						
-boat		genitive	ло́дки	lódki	ло́док	lódok	#						
-boat		dative	ло́дке	lódke	ло́дкам	lódkam	#						
-boat		accusative	ло́дку	lódku	ло́дки	lódki	#						
-boat		instrumental	ло́дкой, ло́дкою, u	lódkoj, lódkoju	ло́дками	lódkami	#						
-boat		prepositional	ло́дке	lódke	ло́дках	lódkax	#						
-book		nominative 	кни́га	kníga 	кни́ги	knígi	#						
-book		genitive 	кни́ги	knígi 	кни́г	kníg	#						
-book		dative 	кни́ге	kníge 	кни́гам	knígam	#						
-book		accusative 	кни́гу	knígu 	кни́ги	knígi	#						
-book		instrumental 	кни́гой, кни́гою	knígoj, knígoju 	кни́гами	knígami	#						
-book		prepositional 	кни́ге	kníge 	кни́гах	knígax 	#						
-brother		nominative	бра́т	brát	бра́тья*	brátʹja*	#					xxxx	
-brother		vocative	бра́те	bráte	бра́тья*	brátʹja*	#						
-brother		genitive	бра́та	bráta	бра́тьев*	brátʹjev*	#						
-brother		dative	бра́ту	brátu	бра́тьям*	brátʹjam*	#						
-brother		accusative	бра́та	bráta	бра́тьев*	brátʹjev*	#						
-brother		instrumental	бра́том	brátom	бра́тьями*	brátʹjami*	#						
-brother		prepositional	бра́те	bráte	бра́тьях*	brátʹjax*	#						
-bug		nominative	бука́шка	bukáška	бука́шки	bukáški	#					xxxx	
-bug		vocative	бука́шка	bukáška	бука́шки	bukáški	#						
-bug		genitive	бука́шки	bukáški	бука́шек	bukášek	#						
-bug		dative	бука́шке	bukáške	бука́шкам	bukáškam	#						
-bug		accusative	бука́шку	bukášku	бука́шек	bukášek	#						
-bug		instrumental	бука́шкой, бука́шкою, u	bukáškoj, bukáškoju	бука́шками	bukáškami	#						
-bug		prepositional	бука́шке	bukáške	бука́шках	bukáškax	#						
-clothing		nominative	оде́жда	odéžda	оде́жды	odéždy	#					xxxx	
-clothing		vocative	оде́жда	odéžda	оде́жды	odéždy	#						
-clothing		genitive	оде́жды	odéždy	оде́жд	odéžd	#						
-clothing		dative	оде́жде	odéžde	оде́ждам	odéždam	#						
-clothing		accusative	оде́жду	odéždu	оде́жды	odéždy	#						
-clothing		instrumental	оде́ждой, оде́ждою, u	odéždoj, odéždoju	оде́ждами	odéždami	#						
-clothing		prepositional	оде́жде	odéžde	оде́ждах	odéždax	#						
-daughter		nominative	до́чь	dóčʹ	до́чери	dóčeri	#					xxxx	
-daughter		vocative	до́ча*	dóča*	до́чери	dóčeri	#						
-daughter		genitive	до́чери	dóčeri	дочере́й	dočeréj	#						
-daughter		dative	до́чери	dóčeri	дочеря́м	dočerjám	#						
-daughter		accusative	до́чь	dóčʹ	дочере́й	dočeréj	#						
-daughter		instrumental	до́черью	dóčerʹju	дочерьми́, дочеря́ми, 	dočerʹmí, dočerjámi	#						
-daughter		prepositional	до́чери	dóčeri	дочеря́х	dočerjáx	#						
-dog		nominative	соба́ка	sobáka	соба́ки	sobáki	#					xxxx	
-dog		vocative	соба́ка	sobáka	соба́ки	sobáki	#						
-dog		genitive	соба́ки	sobáki	соба́к	sobák	#						
-dog		dative	соба́ке	sobáke	соба́кам	sobákam	#						
-dog		accusative	соба́ку	sobáku	соба́к	sobák	#						
-dog		instrumental	соба́кой, соба́кою, u	sobákoj, sobákoju	соба́ками	sobákami	#						
-dog		prepositional	соба́ке	sobáke	соба́ках	sobákax	#						
-door		nominative	две́рь	dvérʹ	две́ри	dvéri	#					xxxx	
-door		vocative	две́рь	dvérʹ	две́ри	dvéri	#						
-door		genitive	две́ри	dvéri	двере́й	dveréj	#						
-door		dative	две́ри	dvéri	дверя́м	dverjám	#						
-door		accusative	две́рь	dvérʹ	две́ри	dvéri	#						
-door		instrumental	две́рью	dvérʹju	дверя́ми, дверьми́, 	dverjámi, dverʹmí	#						
-door		prepositional	две́ри	dvéri	дверя́х	dverjáx	#						
-door		locative	двери́	dverí			#						
-drum		nominative	бараба́н	barabán	бараба́ны	barabány	#					xxxx	
-drum		vocative	бараба́н	barabán	бараба́ны	barabány	#						
-drum		genitive	бараба́на	barabána	бараба́нов	barabánov	#						
-drum		dative	бараба́ну	barabánu	бараба́нам	barabánam	#						
-drum		accusative	бараба́н	barabán	бараба́ны	barabány	#						
-drum		instrumental	бараба́ном	barabánom	бараба́нами	barabánami	#						
-drum		prepositional	бараба́не	barabáne	бараба́нах	barabánax	#						
-enemy		nominative	вра́г	vrág	враги́	vragí	#					xxxx	
-enemy		vocative	вра́г	vrág	враги́	vragí	#						
-enemy		genitive	врага́	vragá	враго́в	vragóv	#						
-enemy		dative	врагу́	vragú	врага́м	vragám	#						
-enemy		accusative	врага́	vragá	враго́в	vragóv	#						
-enemy		instrumental	враго́м	vragóm	врага́ми	vragámi	#						
-enemy		prepositional	враге́	vragé	врага́х	vragáx	#						
-fire		nominative	ого́нь	ogónʹ	огни́	ogní	#					xxxx	
-fire		vocative	ого́нь	ogónʹ	огни́	ogní	#						
-fire		genitive	огня́	ognjá	огне́й	ognéj	#						
-fire		dative	огню́	ognjú	огня́м	ognjám	#						
-fire		accusative	ого́нь	ogónʹ	огни́	ogní	#						
-fire		instrumental	огнём	ognjóm	огня́ми	ognjámi	#						
-fire		prepositional	огне́	ogné	огня́х	ognjáx	#						
-food		nominative	еда́	jedá	—	—	#					xxxx	
-food		vocative	еда́	jedá	—	—	#						
-food		genitive	еды́	jedý	—	—	#						
-food		dative	еде́	jedé	—	—	#						
-food		accusative	еду́	jedú	—	—	#						
-food		instrumental	едо́й, едо́ю, u	jedój, jedóju	—	—	#						
-food		prepositional	еде́	jedé	—	—	#						
-gift		nominative	пода́рок	podárok	пода́рки	podárki	#					xxxx	
-gift		vocative	пода́рок	podárok	пода́рки	podárki	#						
-gift		genitive	пода́рка	podárka	пода́рков	podárkov	#						
-gift		dative	пода́рку	podárku	пода́ркам	podárkam	#						
-gift		accusative	пода́рок	podárok	пода́рки	podárki	#						
-gift		instrumental	пода́рком	podárkom	пода́рками	podárkami	#						
-gift		prepositional	пода́рке	podárke	пода́рках	podárkax	#						
-glass		nominative	стекло́	stekló	стёкла	stjókla	#					xxxx	
-glass		vocative	стекло́	stekló	стёкла	stjókla	#						
-glass		genitive	стекла́	steklá	стёкол	stjókol	#						
-glass		dative	стеклу́	steklú	стёклам	stjóklam	#						
-glass		accusative	стекло́	stekló	стёкла	stjókla	#						
-glass		instrumental	стекло́м	steklóm	стёклами	stjóklami	#						
-glass		prepositional	стекле́	steklé	стёклах	stjóklax	#						
-guard		nominative	стра́жник	strážnik	стра́жники	strážniki	#					xxxx	
-guard		vocative	стра́жник	strážnik	стра́жники	strážniki	#						
-guard		genitive	стра́жника	strážnika	стра́жников	strážnikov	#						
-guard		dative	стра́жнику	strážniku	стра́жникам	strážnikam	#						
-guard		accusative	стра́жника	strážnika	стра́жников	strážnikov	#						
-guard		instrumental	стра́жником	strážnikom	стра́жниками	strážnikami	#						
-guard		prepositional	стра́жнике	strážnike	стра́жниках	strážnikax	#						
-horse		nominative	ло́шадь	lóšadʹ	ло́шади	lóšadi	#					xxxx	
-horse		vocative	ло́шадь	lóšadʹ	ло́шади	lóšadi	#						
-horse		genitive	ло́шади	lóšadi	лошаде́й	lošadéj	#						
-horse		dative	ло́шади	lóšadi	лошадя́м	lošadjám	#						
-horse		accusative	ло́шадь	lóšadʹ	лошаде́й	lošadéj	#						
-horse		instrumental	ло́шадью	lóšadʹju	лошадьми́, лошадя́ми, 	lošadʹmí, lošadjámi	#						
-horse		prepositional	ло́шади	lóšadi	лошадя́х	lošadjáx	#						
-house		nominative	до́м	dóm	дома́	domá	#					xxxx	
-house		vocative	до́м	dóm	дома́	domá	#						
-house		genitive	до́ма	dóma	домо́в	domóv	#						
-house		dative	до́му	dómu	дома́м	domám	#						
-house		accusative	до́м	dóm	дома́	domá	#						
-house		instrumental	до́мом	dómom	дома́ми	domámi	#						
-house		prepositional	до́ме	dóme	дома́х	domáx	#						
-house	#	partitive	до́му	dómu			#						
-house		locative	дому́	domú			#						
-livestock		nominative	ско́т	skót	скоты́	skotý	#					xxxx	
-livestock		vocative	ско́т	skót	скоты́	skotý	#						
-livestock		genitive	скота́	skotá	ското́в	skotóv	#						
-livestock		dative	скоту́	skotú	скота́м	skotám	#						
-livestock		accusative	скота́	skotá	ското́в	skotóv	#						
-livestock		instrumental	ското́м	skotóm	скота́ми	skotámi	#						
-livestock		prepositional	скоте́	skoté	скота́х	skotáx	#						
-love		nominative	любо́вь	ljubóvʹ	любви́	ljubví	#					xxxx	
-love		vocative	любо́вь	ljubóvʹ	любви́	ljubví	#						
-love		genitive	любви́	ljubví	любве́й	ljubvéj	#						
-love		dative	любви́	ljubví	любвя́м	ljubvjám	#						
-love		accusative	любо́вь	ljubóvʹ	любви́	ljubví	#						
-love		instrumental	любо́вью	ljubóvʹju	любвя́ми	ljubvjámi	#						
-love		prepositional	любви́	ljubví	любвя́х	ljubvjáx	#						
-idea		nominative	иде́я	idéja	иде́и	idéi	#					xxxx	
-idea		vocative	иде́я	idéja	иде́и	idéi	#						
-idea		genitive	иде́и	idéi	иде́й	idéj	#						
-idea		dative	иде́е	idéje	иде́ям	idéjam	#						
-idea		accusative	иде́ю	idéju	иде́и	idéi	#						
-idea		instrumental	иде́ей, иде́ею, u	idéjej, idéjeju	иде́ями	idéjami	#						
-idea		prepositional	иде́е	idéje	иде́ях	idéjax	#						
-man		nominative	мужчи́на	mužčína	мужчи́ны	mužčíny	#					xxxx	
-man		vocative	мужчи́на	mužčína	мужчи́ны	mužčíny	#						
-man		genitive	мужчи́ны	mužčíny	мужчи́н	mužčín	#						
-man		dative	мужчи́не	mužčíne	мужчи́нам	mužčínam	#						
-man		accusative	мужчи́ну	mužčínu	мужчи́н	mužčín	#						
-man		instrumental	мужчи́ной, мужчи́ною, u	mužčínoj, mužčínoju	мужчи́нами	mužčínami	#						
-man		prepositional	мужчи́не	mužčíne	мужчи́нах	mužčínax	#						
-money		nominative	де́ньги	dénʹgi	де́ньги	dénʹgi	#					xxxx	
-money		vocative	де́ньги	dénʹgi	де́ньги	dénʹgi	#						
-money		genitive	де́нег	déneg	де́нег	déneg	#						
-money		dative	деньга́м	denʹgám	деньга́м	denʹgám	#						
-money		accusative	де́ньги	dénʹgi	де́ньги	dénʹgi	#						
-money		instrumental	деньга́ми	denʹgámi	деньга́ми	denʹgámi	#						
-money		prepositional	деньга́х	denʹgáx	деньга́х	denʹgáx	#						
-monster		nominative	чудо́вище	čudóvišče	чудо́вища	čudóvišča	#					xxxx	
-monster		vocative	чудо́вище	čudóvišče	чудо́вища	čudóvišča	#						
-monster		genitive	чудо́вища	čudóvišča	чудо́вищ	čudóvišč	#						
-monster		dative	чудо́вищу	čudóvišču	чудо́вищам	čudóviščam	#						
-monster		accusative	чудо́вище	čudóvišče	чудо́вищ	čudóvišč	#						
-monster		instrumental	чудо́вищем	čudóviščem	чудо́вищами	čudóviščami	#						
-monster		prepositional	чудо́вище	čudóvišče	чудо́вищах	čudóviščax	#						
-name		nominative	и́мя	ímja	имена́	imená	#					xxxx	
-name		vocative	и́мя	ímja	имена́	imená	#						
-name		genitive	и́мени	ímeni	имён	imjón	#						
-name		dative	и́мени	ímeni	имена́м	imenám	#						
-name		accusative	и́мя	ímja	имена́	imená	#						
-name		instrumental	и́менем	ímenem	имена́ми	imenámi	#						
-name		prepositional	и́мени	ímeni	имена́х	imenáx	#						
-rock		nominative	ка́мень	kámenʹ	ка́мни	kámni	#					xxxx	
-rock		vocative	ка́мень	kámenʹ	ка́мни	kámni	#						
-rock		genitive	ка́мня	kámnja	камне́й	kamnéj	#						
-rock		dative	ка́мню	kámnju	камня́м	kamnjám	#						
-rock		accusative	ка́мень	kámenʹ	ка́мни	kámni	#						
-rock		instrumental	ка́мнем	kámnem	камня́ми	kamnjámi	#						
-rock		prepositional	ка́мне	kámne	камня́х	kamnjáx	#						
-rope		nominative	кана́т	kanát	кана́ты	kanáty	#					xxxx	
-rope		vocative	кана́т	kanát	кана́ты	kanáty	#						
-rope		genitive	кана́та	kanáta	кана́тов	kanátov	#						
-rope		dative	кана́ту	kanátu	кана́там	kanátam	#						
-rope		accusative	кана́т	kanát	кана́ты	kanáty	#						
-rope		instrumental	кана́том	kanátom	кана́тами	kanátami	#						
-rope		prepositional	кана́те	kanáte	кана́тах	kanátax	#						
-size		nominative	величина́	veličiná	величи́ны	veličíny	#					xxxx	
-size		vocative	величина́	veličiná	величи́ны	veličíny	#						
-size		genitive	величины́	veličiný	величи́н	veličín	#						
-size		dative	величине́	veličiné	величи́нам	veličínam	#						
-size		accusative	величину́	veličinú	величи́ны	veličíny	#						
-size		instrumental	величино́й, величино́ю	veličinój, veličinóju	величи́нами	veličínami	#						
-size		prepositional	величине́	veličiné	величи́нах	veličínax	#						
-son		nominative	сы́н	sýn	сыновья́	synovʹjá	#					xxxx	
-son		vocative	сы́не	sýne	сыновья́	synovʹjá	#						
-son		genitive	сы́на	sýna	сынове́й	synovéj	#						
-son		dative	сы́ну	sýnu	сыновья́м	synovʹjám	#						
-son		accusative	сы́на	sýna	сынове́й	synovéj	#						
-son		instrumental	сы́ном	sýnom	сыновья́ми	synovʹjámi	#						
-son		prepositional	сы́не	sýne	сыновья́х	synovʹjáx	#						
-sound		nominative	зву́к	zvúk	зву́ки	zvúki	#					xxxx	
-sound		vocative	зву́к	zvúk	зву́ки	zvúki	#						
-sound		genitive	зву́ка	zvúka	зву́ков	zvúkov	#						
-sound		dative	зву́ку	zvúku	зву́кам	zvúkam	#						
-sound		accusative	зву́к	zvúk	зву́ки	zvúki	#						
-sound		instrumental	зву́ком	zvúkom	зву́ками	zvúkami	#						
-sound		prepositional	зву́ке	zvúke	зву́ках	zvúkax	#						
-warmth		nominative	тепло́	tepló	—	—	#					xxxx	
-warmth		vocative	тепло́	tepló	—	—	#						
-warmth		genitive	тепла́	teplá	—	—	#						
-warmth		dative	теплу́	teplú	—	—	#						
-warmth		accusative	тепло́	tepló	—	—	#						
-warmth		instrumental	тепло́м	teplóm	—	—	#						
-warmth		prepositional	тепле́	teplé	—	—	#						
-water		nominative	вода́	vodá	во́ды	vódy	#					xxxx	
-water		vocative	вода́	vodá	во́ды	vódy	#						
-water		genitive	воды́	vodý	во́д	vód	#						
-water		dative	воде́	vodé	во́дам	vódam	#						
-water		accusative	во́ду	vódu	во́ды	vódy	#						
-water		instrumental	водо́й, водо́ю, u	vodój, vodóju	во́дами	vódami	#						
-water		prepositional	воде́	vodé	во́дах	vódax	#						
-way		nominative	пу́ть	pútʹ	пути́	putí	#					xxxx	
-way		vocative	пу́ть	pútʹ	пути́	putí	#						
-way		genitive	пути́	putí	путе́й	putéj	#						
-way		dative	пути́	putí	путя́м	putjám	#						
-way		accusative	пу́ть	pútʹ	пути́	putí	#						
-way		instrumental	путём	putjóm	путя́ми	putjámi	#						
-way		prepositional	пути́	putí	путя́х	putjáx	#						
-wind		nominative	ве́тер	véter	ве́тры	vétry	#					xxxx	
-wind		vocative	ве́тер	véter	ве́тры	vétry	#						
-wind		genitive	ве́тра	vétra	ветро́в, ве́тров, 	vetróv, vétrov	#						
-wind		dative	ве́тру	vétru	ветра́м, ве́трам, 	vetrám, vétram	#						
-wind		accusative	ве́тер	véter	ве́тры	vétry	#						
-wind		instrumental	ве́тром	vétrom	ветра́ми, ве́трами, 	vetrámi, vétrami	#						
-wind		prepositional	ве́тре	vétre	ветра́х, ве́трах, 	vetráx, vétrax	#						
-wind	#	partitive	ве́тру	vétru	—	—	#						
-wind		locative	на ветру́	na vetrú	—	—	#						
-window		nominative	окно́	oknó	о́кна	ókna	#					xxxx	
-window		vocative	окно́	oknó	о́кна	ókna	#						
-window		genitive	окна́	okná	о́кон	ókon	#						
-window		dative	окну́	oknú	о́кнам	óknam	#						
-window		accusative	окно́	oknó	о́кна	ókna	#						
-window		instrumental	окно́м	oknóm	о́кнами	óknami	#						
-window		prepositional	окне́	okné	о́кнах	óknax	#						
-woman		nominative	же́нщина	žénščina	же́нщины	žénščiny	#					xxxx	
-woman		vocative	же́нщина	žénščina	же́нщины	žénščiny	#						
-woman		genitive	же́нщины	žénščiny	же́нщин	žénščin	#						
-woman		dative	же́нщине	žénščine	же́нщинам	žénščinam	#						
-woman		accusative	же́нщину	žénščinu	же́нщин	žénščin	#						
-woman		instrumental	же́нщиной, же́нщиною, u	žénščinoj, žénščinoju	же́нщинами	žénščinami	#						
-woman		prepositional	же́нщине	žénščine	же́нщинах	žénščinax	#						
-work		nominative	рабо́та	rabóta	рабо́ты	rabóty	#					xxxx	
-work		vocative	рабо́та	rabóta	рабо́ты	rabóty	#						
-work		genitive	рабо́ты	rabóty	рабо́т	rabót	#						
-work		dative	рабо́те	rabóte	рабо́там	rabótam	#						
-work		accusative	рабо́ту	rabótu	рабо́ты	rabóty	#						
-work		instrumental	рабо́той, рабо́тою, u	rabótoj, rabótoju	рабо́тами	rabótami	#						
-work		prepositional	рабо́те	rabóte	рабо́тах	rabótax	#						
-job		nominative	рабо́та	rabóta	рабо́ты	rabóty	#					xxxx	
-job		vocative	рабо́та	rabóta	рабо́ты	rabóty	#						
-job		genitive	рабо́ты	rabóty	рабо́т	rabót	#						
-job		dative	рабо́те	rabóte	рабо́там	rabótam	#						
-job		accusative	рабо́ту	rabótu	рабо́ты	rabóty	#						
-job		instrumental	рабо́той, рабо́тою, u	rabótoj, rabótoju	рабо́тами	rabótami	#						
-job		prepositional	рабо́те	rabóte	рабо́тах	rabótax	#						
-bathhouse		nominative	ба́ня	bánja	ба́ни	báni	#					xxxx	
-bathhouse		vocative	ба́ня	bánja	ба́ни	báni	#						
-bathhouse		genitive	ба́ни	báni	ба́нь	bánʹ	#						
-bathhouse		dative	ба́не	báne	ба́ням	bánjam	#						
-bathhouse		accusative	ба́ню	bánju	ба́ни	báni	#						
-bathhouse		instrumental	ба́ней, ба́нею, u	bánej, báneju	ба́нями	bánjami	#						
-bathhouse		prepositional	ба́не	báne	ба́нях	bánjax	#						
-line		nominative	ли́ния	línija	ли́нии	línii	#					xxxx	
-line		vocative	ли́ния	línija	ли́нии	línii	#						
-line		genitive	ли́нии	línii	ли́ний	línij	#						
-line		dative	ли́нии	línii	ли́ниям	línijam	#						
-line		accusative	ли́нию	líniju	ли́нии	línii	#						
-line		instrumental	ли́нией, ли́ниею, u	línijej, línijeju	ли́ниями	línijami	#						
-line		prepositional	ли́нии	línii	ли́ниях	línijax	#						
-movie		nominative	фи́льм	fílʹm	фи́льмы	fílʹmy	#					xxxx	
-movie		vocative	фи́льм	fílʹm	фи́льмы	fílʹmy	#						
-movie		genitive	фи́льма	fílʹma	фи́льмов	fílʹmov	#						
-movie		dative	фи́льму	fílʹmu	фи́льмам	fílʹmam	#						
-movie		accusative	фи́льм	fílʹm	фи́льмы	fílʹmy	#						
-movie		instrumental	фи́льмом	fílʹmom	фи́льмами	fílʹmami	#						
-movie		prepositional	фи́льме	fílʹme	фи́льмах	fílʹmax	#						
-writer		nominative	писа́тель	pisátelʹ	писа́тели	pisáteli	#					xxxx	
-writer		vocative	писа́тель	pisátelʹ	писа́тели	pisáteli	#						
-writer		genitive	писа́теля	pisátelja	писа́телей	pisátelej	#						
-writer		dative	писа́телю	pisátelju	писа́телям	pisáteljam	#						
-writer		accusative	писа́теля	pisátelja	писа́телей	pisátelej	#						
-writer		instrumental	писа́телем	pisátelem	писа́телями	pisáteljami	#						
-writer		prepositional	писа́теле	pisátele	писа́телях	pisáteljax	#						
-hero		nominative	геро́й	gerój	геро́и	gerói	#					xxxx	
-hero		vocative	геро́й	gerój	геро́и	gerói	#						
-hero		genitive	геро́я	gerója	геро́ев	gerójev	#						
-hero		dative	геро́ю	geróju	геро́ям	gerójam	#						
-hero		accusative	геро́я	gerója	геро́ев	gerójev	#						
-hero		instrumental	геро́ем	gerójem	геро́ями	gerójami	#						
-hero		prepositional	геро́е	geróje	геро́ях	gerójax	#						
-comment		nominative	коммента́рий	kommentárij	коммента́рии	kommentárii	#					xxxx	
-comment		vocative	коммента́рий	kommentárij	коммента́рии	kommentárii	#						
-comment		genitive	коммента́рия	kommentárija	коммента́риев	kommentárijev	#						
-comment		dative	коммента́рию	kommentáriju	коммента́риям	kommentárijam	#						
-comment		accusative	коммента́рий	kommentárij	коммента́рии	kommentárii	#						
-comment		instrumental	коммента́рием	kommentárijem	коммента́риями	kommentárijami	#						
-comment		prepositional	коммента́рии	kommentárii	коммента́риях	kommentárijax	#						
-building		nominative	зда́ние	zdánije	зда́ния	zdánija	#					xxxx	
-building		vocative	зда́ние	zdánije	зда́ния	zdánija	#						
-building		genitive	зда́ния	zdánija	зда́ний	zdánij	#						
-building		dative	зда́нию	zdániju	зда́ниям	zdánijam	#						
-building		accusative	зда́ние	zdánije	зда́ния	zdánija	#						
-building		instrumental	зда́нием	zdánijem	зда́ниями	zdánijami	#						
-building		prepositional	зда́нии	zdánii	зда́ниях	zdánijax	#						
-bone		nominative	ко́сть	kóstʹ	ко́сти	kósti	#					xxxx	
-bone		vocative	ко́сть	kóstʹ	ко́сти	kósti	#						
-bone		genitive	ко́сти	kósti	косте́й	kostéj	#						
-bone		dative	ко́сти	kósti	костя́м	kostjám	#						
-bone		accusative	ко́сть	kóstʹ	ко́сти	kósti	#						
-bone		instrumental	ко́стью	kóstʹju	костя́ми	kostjámi	#						
-bone		prepositional	ко́сти	kósti	костя́х	kostjáx	#						
-bone		locative	кости́	kostí	—	—	#						
-mouse		nominative	мы́шь	mýšʹ	мы́ши	mýši	#					xxxx	
-mouse		vocative	мы́шь	mýšʹ	мы́ши	mýši	#						
-mouse		genitive	мы́ши	mýši	мыше́й	myšéj	#						
-mouse		dative	мы́ши	mýši	мыша́м	myšám	#						
-mouse		accusative	мы́шь	mýšʹ	мыше́й	myšéj	#						
-mouse		instrumental	мы́шью	mýšʹju	мыша́ми	myšámi	#						
-mouse		prepositional	мы́ши	mýši	мыша́х	myšáx	#						
-place		nominative 	ме́сто	mésto 	места́	mestá	#						
-place		vocative	ме́сто	mésto 	места́	mestá	#						
-place		genitive 	ме́ста	mésta 	ме́ст	mést	#						
-place		dative 	ме́сту	méstu 	места́м	mestám	#						
-place		accusative 	ме́сто	mésto 	места́	mestá	#						
-place		instrumental 	ме́стом	méstom 	места́ми	mestámi	#						
-place		prepositional 	ме́сте	méste 	места́х	mestáx 	#						
-sea		nominative 	мо́ре	móre 	моря́	morjá	#						
-sea		vocative	мо́ре	móre 	моря́	morjá	#						
-sea		genitive 	мо́ря	mórja 	море́й	moréj	#						
-sea		dative 	мо́рю	mórju 	моря́м	morjám	#						
-sea		accusative 	мо́ре	móre 	моря́	morjá	#						
-sea		instrumental 	мо́рем	mórem 	моря́ми	morjámi	#						
-sea		prepositional 	мо́ре	móre 	моря́х	morjáx 	#						
-focus		nominative	концентра́ция	koncentrácija	концентра́ции	koncentrácii							
-focus		genitive	концентра́ции	koncentrácii	концентра́ций	koncentrácij							
-focus		dative	концентра́ции	koncentrácii	концентра́циям	koncentrácijam							
-focus		accusative	концентра́цию	koncentráciju	концентра́ции	koncentrácii							
-focus		instrumental	концентра́цией, концентра́циею, u	koncentrácijej, koncentrácijeju	концентра́циями	koncentrácijami							
-focus		prepositional	концентра́ции	koncentrácii	концентра́циях	koncentrácijax							
-thought		nominative	мы́сль	mýslʹ	мы́сли	mýsli							
-thought		genitive	мы́сли	mýsli	мы́слей	mýslej							
-thought		dative	мы́сли	mýsli	мы́слям	mýsljam							
-thought		accusative	мы́сль	mýslʹ	мы́сли	mýsli							
-thought		instrumental	мы́слью	mýslʹju	мы́слями	mýsljami							
-thought		prepositional	мы́сли	mýsli	мы́слях	mýsljax							
-ball		nominative	мя́ч	mjáč	мячи́	mjačí							
-ball		genitive	мяча́	mjačá	мяче́й	mjačéj							
-ball		dative	мячу́	mjačú	мяча́м	mjačám							
-ball		accusative	мя́ч	mjáč	мячи́	mjačí							
-ball		instrumental	мячо́м	mjačóm	мяча́ми	mjačámi							
-ball		prepositional	мяче́	mjačé	мяча́х	mjačáx							
-bridge		nominative	мо́ст	móst	мосты́	mostý							
-bridge		genitive	моста́, мо́ста*, 	mostá, mósta*	мосто́в	mostóv							
-bridge		dative	мосту́, мо́сту*, 	mostú, móstu*	моста́м	mostám							
-bridge		accusative	мо́ст	móst	мосты́	mostý							
-bridge		instrumental	мосто́м, мо́стом*, 	mostóm, móstom*	моста́ми	mostámi							
-bridge		prepositional	мосте́, мо́сте*, 	mosté, móste*	моста́х	mostáx							
-bridge		locative	на мосту́	na mostú									
-sparrow		nominative	воробе́й	vorobéj	воробьи́	vorobʹí							
-sparrow		genitive	воробья́	vorobʹjá	воробьёв	vorobʹjóv							
-sparrow		dative	воробью́	vorobʹjú	воробья́м	vorobʹjám							
-sparrow		accusative	воробья́	vorobʹjá	воробьёв	vorobʹjóv							
-sparrow		instrumental	воробьём	vorobʹjóm	воробья́ми	vorobʹjámi							
-sparrow		prepositional	воробье́	vorobʹjé	воробья́х	vorobʹjáx							
-swallow		nominative	ла́сточка	lástočka	ла́сточки	lástočki							
-swallow		genitive	ла́сточки	lástočki	ла́сточек	lástoček							
-swallow		dative	ла́сточке	lástočke	ла́сточкам	lástočkam							
-swallow		accusative	ла́сточку	lástočku	ла́сточек	lástoček							
-swallow		instrumental	ла́сточкой, ла́сточкою, u	lástočkoj, lástočkoju	ла́сточками	lástočkami							
-swallow		prepositional	ла́сточке	lástočke	ла́сточках	lástočkax							
-finch		nominative	зя́блик	zjáblik	зя́блики	zjábliki							
-finch		genitive	зя́блика	zjáblika	зя́бликов	zjáblikov							
-finch		dative	зя́блику	zjábliku	зя́бликам	zjáblikam							
-finch		accusative	зя́блика	zjáblika	зя́бликов	zjáblikov							
-finch		instrumental	зя́бликом	zjáblikom	зя́бликами	zjáblikami							
-finch		prepositional	зя́блике	zjáblike	зя́бликах	zjáblikax							
-eagle		nominative	орёл	orjól	орлы́	orlý							
-eagle		genitive	орла́	orlá	орло́в	orlóv							
-eagle		dative	орлу́	orlú	орла́м	orlám							
-eagle		accusative	орла́	orlá	орло́в	orlóv							
-eagle		instrumental	орло́м	orlóm	орла́ми	orlámi							
-eagle		prepositional	орле́	orlé	орла́х	orláx							
-swan		nominative	ле́бедь	lébedʹ	ле́беди	lébedi							
-swan		genitive	ле́бедя	lébedja	лебеде́й	lebedéj							
-swan		dative	ле́бедю	lébedju	лебедя́м	lebedjám							
-swan		accusative	ле́бедя	lébedja	лебеде́й	lebedéj							
-swan		instrumental	ле́бедем	lébedem	лебедя́ми	lebedjámi							
-swan		prepositional	ле́беде	lébede	лебедя́х	lebedjáx							
-chick		nominative	цыплёнок	cypljónok	цыпля́та	cypljáta							
-chick		genitive	цыплёнка	cypljónka	цыпля́т	cyplját							
-chick		dative	цыплёнку	cypljónku	цыпля́там	cypljátam							
-chick		accusative	цыплёнка	cypljónka	цыпля́т	cyplját							
-chick		instrumental	цыплёнком	cypljónkom	цыпля́тами	cypljátami							
-chick		prepositional	цыплёнке	cypljónke	цыпля́тах	cypljátax							
-chicken		nominative	ку́рица	kúrica	ку́ры△, ку́рицы, 	kúry△, kúricy							
-chicken		genitive	ку́рицы	kúricy	ку́р△, куре́й△*, ку́риц, , 	kúr△, kuréj△*, kúric							
-chicken		dative	ку́рице	kúrice	ку́рам△, куря́м△*, ку́рицам, , 	kúram△, kurjám△*, kúricam							
-chicken		accusative	ку́рицу	kúricu	ку́р△, куре́й△*, ку́риц, , 	kúr△, kuréj△*, kúric							
-chicken		instrumental	ку́рицей, ку́рицею, u	kúricej, kúriceju	ку́рами△, куря́ми△*, ку́рицами, , 	kúrami△, kurjámi△*, kúricami							
-chicken		prepositional	ку́рице	kúrice	ку́рах△, куря́х△*, ку́рицах, , 	kúrax△, kurjáx△*, kúricax							
-dove		nominative	го́лубь	gólubʹ	го́луби	gólubi							
-dove		genitive	го́лубя	gólubja	голубе́й	golubéj							
-dove		dative	го́лубю	gólubju	голубя́м	golubjám							
-dove		accusative	го́лубя	gólubja	голубе́й	golubéj							
-dove		instrumental	го́лубем	gólubem	голубя́ми	golubjámi							
-dove		prepositional	го́лубе	gólube	голубя́х	golubjáx							
-pigeon		nominative	го́лубь	gólubʹ	го́луби	gólubi							
-pigeon		genitive	го́лубя	gólubja	голубе́й	golubéj							
-pigeon		dative	го́лубю	gólubju	голубя́м	golubjám							
-pigeon		accusative	го́лубя	gólubja	голубе́й	golubéj							
-pigeon		instrumental	го́лубем	gólubem	голубя́ми	golubjámi							
-pigeon		prepositional	го́лубе	gólube	голубя́х	golubjáx							
-crow		nominative	воро́на	voróna	воро́ны	voróny							
-crow		genitive	воро́ны	voróny	воро́н	vorón							
-crow		dative	воро́не	voróne	воро́нам	vorónam							
-crow		accusative	воро́ну	vorónu	воро́н	vorón							
-crow		instrumental	воро́ной, воро́ною, u	vorónoj, vorónoju	воро́нами	vorónami							
-crow		prepositional	воро́не	voróne	воро́нах	vorónax							
-child		nominative	ча́до	čádo	ча́да	čáda							
-child		genitive	ча́да	čáda	ча́д	čád							
-child		dative	ча́ду	čádu	ча́дам	čádam							
-child		accusative	ча́до	čádo	ча́д	čád							
-child		instrumental	ча́дом	čádom	ча́дами	čádami							
-child		prepositional	ча́де	čáde	ча́дах	čádax							
-egg		nominative	яйцо́	jajcó	я́йца	jájca							
-egg		genitive	яйца́	jajcá	яи́ц△, я́иц△*, 	jaíc△, jáic△*							
-egg		dative	яйцу́	jajcú	я́йцам	jájcam							
-egg		accusative	яйцо́	jajcó	я́йца	jájca							
-egg		instrumental	яйцо́м	jajcóm	я́йцами	jájcami							
-egg		prepositional	яйце́	jajcé	я́йцах	jájcax							
-nest		nominative	гнездо́	gnezdó	гнёзда	gnjózda							
-nest		genitive	гнезда́	gnezdá	гнёзд	gnjózd							
-nest		dative	гнезду́	gnezdú	гнёздам	gnjózdam							
-nest		accusative	гнездо́	gnezdó	гнёзда	gnjózda							
-nest		instrumental	гнездо́м	gnezdóm	гнёздами	gnjózdami							
-nest		prepositional	гнезде́	gnezdé	гнёздах	gnjózdax							
-tree		nominative	дре́во	drévo	древеса́△	drevesá△							
-tree		genitive	дре́ва	dréva	древе́с△	drevés△							
-tree		dative	дре́ву	drévu	древеса́м△	drevesám△							
-tree		accusative	дре́во	drévo	древеса́△	drevesá△							
-tree		instrumental	дре́вом	drévom	древеса́ми△	drevesámi△							
-tree		prepositional	дре́ве	dréve	древеса́х△	drevesáx△							
-insect		nominative	бука́шка	bukáška	бука́шки	bukáški							
-insect		genitive	бука́шки	bukáški	бука́шек	bukášek							
-insect		dative	бука́шке	bukáške	бука́шкам	bukáškam							
-insect		accusative	бука́шку	bukášku	бука́шек	bukášek							
-insect		instrumental	бука́шкой, бука́шкою, u	bukáškoj, bukáškoju	бука́шками	bukáškami							
-insect		prepositional	бука́шке	bukáške	бука́шках	bukáškax							
-beetle		nominative	жу́к	žúk	жуки́	žukí							
-beetle		genitive	жука́	žuká	жуко́в	žukóv							
-beetle		dative	жуку́	žukú	жука́м	žukám							
-beetle		accusative	жука́	žuká	жуко́в	žukóv							
-beetle		instrumental	жуко́м	žukóm	жука́ми	žukámi							
-beetle		prepositional	жуке́	žuké	жука́х	žukáx							
-louse		nominative	во́шь	vóšʹ	вши́	vší							
-louse		genitive	вши́	vší	вше́й	všéj							
-louse		dative	вши́	vší	вша́м	všám							
-louse		accusative	во́шь	vóšʹ	вше́й	všéj							
-louse		instrumental	во́шью	vóšʹju	вша́ми	všámi							
-louse		prepositional	вши́	vší	вша́х	všáx							
-garment		nominative	оде́жда	odéžda	оде́жды	odéždy							
-garment		genitive	оде́жды	odéždy	оде́жд	odéžd							
-garment		dative	оде́жде	odéžde	оде́ждам	odéždam							
-garment		accusative	оде́жду	odéždu	оде́жды	odéždy							
-garment		instrumental	оде́ждой, оде́ждою, u	odéždoj, odéždoju	оде́ждами	odéždami							
-garment		prepositional	оде́жде	odéžde	оде́ждах	odéždax							
-fish		nominative	ры́ба	rýba	ры́бы	rýby							
-fish		genitive	ры́бы	rýby	ры́б	rýb							
-fish		dative	ры́бе	rýbe	ры́бам	rýbam							
-fish	animate	accusative	ры́бу	rýbu	ры́б	rýb							
-fish	inanimate 	accusative	ры́бу	rýbu	ры́бы	rýby							
-fish		instrumental	ры́бой	ры́бою	ры́бами	rýbami							
-fish		prepositional	ры́бе	rýbe	ры́бах	rýbax							
-forest		nominative	ле́с	lés	леса́△	lesá△							
-forest		genitive	ле́са	lésa	лесо́в	lesóv							
-forest		dative	ле́су	lésu	леса́м	lesám							
-forest		accusative	ле́с	lés	леса́△	lesá△							
-forest		instrumental	ле́сом	lésom	леса́ми	lesámi							
-forest		prepositional	ле́се	lése	леса́х	lesáx							
-forest	#	partitive	ле́су	lésu									
-forest		locative	лесу́	lesú									
-gate		nominative	кали́тка	kalítka	кали́тки	kalítki							
-gate		genitive	кали́тки	kalítki	кали́ток	kalítok							
-gate		dative	кали́тке	kalítke	кали́ткам	kalítkam							
-gate		accusative	кали́тку	kalítku	кали́тки	kalítki							
-gate		instrumental	кали́ткой, кали́ткою, u	kalítkoj, kalítkoju	кали́тками	kalítkami							
-gate		prepositional	кали́тке	kalítke	кали́тках	kalítkax							
-hill		nominative	го́рка	górka	го́рки	górki							
-hill		genitive	го́рки	górki	го́рок	górok							
-hill		dative	го́рке	górke	го́ркам	górkam							
-hill		accusative	го́рку	górku	го́рки	górki							
-hill		instrumental	го́ркой, го́ркою, u	górkoj, górkoju	го́рками	górkami							
-hill		prepositional	го́рке	górke	го́рках	górkax							
-log		nominative	поле́но	poléno	поле́нья△	polénʹja△							
-log		genitive	поле́на	poléna	поле́ньев△	polénʹjev△							
-log		dative	поле́ну	polénu	поле́ньям△	polénʹjam△							
-log		accusative	поле́но	poléno	поле́нья△	polénʹja△							
-log		instrumental	поле́ном	polénom	поле́ньями△	polénʹjami△							
-log		prepositional	поле́не	poléne	поле́ньях△	polénʹjax△							
-metal		nominative	мета́лл	metáll	мета́ллы	metálly							
-metal		genitive	мета́лла	metálla	мета́ллов	metállov							
-metal		dative	мета́ллу	metállu	мета́ллам	metállam							
-metal		accusative	мета́лл	metáll	мета́ллы	metálly							
-metal		instrumental	мета́ллом	metállom	мета́ллами	metállami							
-metal		prepositional	мета́лле	metálle	мета́ллах	metállax							
-coin		nominative	моне́та	monéta	моне́ты	monéty							
-coin		genitive	моне́ты	monéty	моне́т	monét							
-coin		dative	моне́те	monéte	моне́там	monétam							
-coin		accusative	моне́ту	monétu	моне́ты	monéty							
-coin		instrumental	моне́той, моне́тою, u	monétoj, monétoju	моне́тами	monétami							
-coin		prepositional	моне́те	monéte	моне́тах	monétax							
-wealth		nominative	бога́тство	bogátstvo	бога́тства	bogátstva							
-wealth		genitive	бога́тства	bogátstva	бога́тств	bogátstv							
-wealth		dative	бога́тству	bogátstvu	бога́тствам	bogátstvam							
-wealth		accusative	бога́тство	bogátstvo	бога́тства	bogátstva							
-wealth		instrumental	бога́тством	bogátstvom	бога́тствами	bogátstvami							
-wealth		prepositional	бога́тстве	bogátstve	бога́тствах	bogátstvax							
-beast		nominative	зве́рь	zvérʹ	зве́ри	zvéri							
-beast		genitive	зве́ря	zvérja	звере́й	zveréj							
-beast		dative	зве́рю	zvérju	зверя́м	zverjám							
-beast		accusative	зве́ря	zvérja	звере́й	zveréj							
-beast		instrumental	зве́рем	zvérem	зверя́ми	zverjámi							
-beast		prepositional	зве́ре	zvére	зверя́х	zverjáx							
-stone		nominative	ка́мень	kámenʹ	ка́мни, каме́нья△**, 	kámni, kaménʹja△**							
-stone		genitive	ка́мня	kámnja	камне́й, ка́мней*, каме́ньев△**, , 	kamnéj, kámnej*, kaménʹjev△**							
-stone		dative	ка́мню	kámnju	камня́м, ка́мням*, каме́ньям△**, , 	kamnjám, kámnjam*, kaménʹjam△**							
-stone		accusative	ка́мень	kámenʹ	ка́мни, каме́нья△**, 	kámni, kaménʹja△**							
-stone		instrumental	ка́мнем	kámnem	камня́ми, ка́мнями*, каме́ньями△**, , 	kamnjámi, kámnjami*, kaménʹjami△**							
-stone		prepositional	ка́мне	kámne	камня́х, ка́мнях*, каме́ньях△**, , 	kamnjáx, kámnjax*, kaménʹjax△**							
-tool		nominative	ору́дие	orúdije	ору́дия	orúdija							
-tool		genitive	ору́дия	orúdija	ору́дий	orúdij							
-tool		dative	ору́дию	orúdiju	ору́диям	orúdijam							
-tool		accusative	ору́дие	orúdije	ору́дия	orúdija							
-tool		instrumental	ору́дием	orúdijem	ору́диями	orúdijami							
-tool		prepositional	ору́дии	orúdii	ору́диях	orúdijax							
-treasure		nominative	кла́д	klád	кла́ды	klády							
-treasure		genitive	кла́да	kláda	кла́дов	kládov							
-treasure		dative	кла́ду	kládu	кла́дам	kládam							
-treasure		accusative	кла́д	klád	кла́ды	klády							
-treasure		instrumental	кла́дом	kládom	кла́дами	kládami							
-treasure		prepositional	кла́де	kláde	кла́дах	kládax							
-heat		nominative	жа́р	žár									
-heat		genitive	жа́ра	žára									
-heat		dative	жа́ру	žáru									
-heat		accusative	жа́р	žár									
-heat		instrumental	жа́ром	žárom									
-heat		prepositional	жа́ре	žáre									
-heat		locative	в жару́	v žarú									
-wolf		nominative	во́лк	vólk	во́лки	vólki							
-wolf		genitive	во́лка	vólka	волко́в	volkóv							
-wolf		dative	во́лку	vólku	волка́м	volkám							
-wolf		accusative	во́лка	vólka	волко́в	volkóv							
-wolf		instrumental	во́лком	vólkom	волка́ми	volkámi							
-wolf		prepositional	во́лке	vólke	волка́х	volkáx							
-wolf		vocative	во́лче*	vólče*									
-wood		nominative	древеси́на	drevesína	древеси́ны	drevesíny							
-wood		genitive	древеси́ны	drevesíny	древеси́н	drevesín							
-wood		dative	древеси́не	drevesíne	древеси́нам	drevesínam							
-wood		accusative	древеси́ну	drevesínu	древеси́ны	drevesíny							
-wood		instrumental	древеси́ной, древеси́ною, u	drevesínoj, drevesínoju	древеси́нами	drevesínami							
-wood		prepositional	древеси́не	drevesíne	древеси́нах	drevesínax							
-worker		nominative	рабо́тник	rabótnik	рабо́тники	rabótniki							
-worker		genitive	рабо́тника	rabótnika	рабо́тников	rabótnikov							
-worker		dative	рабо́тнику	rabótniku	рабо́тникам	rabótnikam							
-worker		accusative	рабо́тника	rabótnika	рабо́тников	rabótnikov							
-worker		instrumental	рабо́тником	rabótnikom	рабо́тниками	rabótnikami							
-worker		prepositional	рабо́тнике	rabótnike	рабо́тниках	rabótnikax							
-worm		nominative	че́рвь	čérvʹ	че́рви	čérvi							
-worm		genitive	червя́	červjá	черве́й	červéj							
-worm		dative	червю́	červjú	червя́м	červjám							
-worm	animate	accusative	червя́	červjá	черве́й	červéj							
-worm	inanimate 	accusative	че́рвь	čérvʹ	че́рви	čérvi							
-worm		instrumental	червём	červjóm	червя́ми	červjámi							
-worm		prepositional	черве́	červé	червя́х	červjáx							
-language		nominative	ре́чь	réčʹ	ре́чи	réči							
-language		genitive	ре́чи	réči	рече́й	rečéj							
-language		dative	ре́чи	réči	реча́м	rečám							
-language		accusative	ре́чь	réčʹ	ре́чи	réči							
-language		instrumental	ре́чью	réčʹju	реча́ми	rečámi							
-language		prepositional	ре́чи	réči	реча́х	rečáx							
-city		nominative	го́род	górod	города́△	gorodá△							
-city		genitive	го́рода	góroda	городо́в	gorodóv							
-city		dative	го́роду	górodu	города́м	gorodám							
-city		accusative	го́род	górod	города́△	gorodá△							
-city		instrumental	го́родом	górodom	города́ми	gorodámi							
-city		prepositional	го́роде	górode	города́х	gorodáx							
-city		locative	городу́*	gorodú*									
-town		nominative	посёлок	posjólok	посёлки	posjólki							
-town		genitive	посёлка	posjólka	посёлков	posjólkov							
-town		dative	посёлку	posjólku	посёлкам	posjólkam							
-town		accusative	посёлок	posjólok	посёлки	posjólki							
-town		instrumental	посёлком	posjólkom	посёлками	posjólkami							
-town		prepositional	посёлке	posjólke	посёлках	posjólkax							
-river		nominative	река́	reká	ре́ки	réki							
-river		genitive	реки́	rekí	ре́к	rék							
-river		dative	реке́	reké	ре́кам, река́м*, 	rékam, rekám*							
-river		accusative	ре́ку, реку́*, 	réku, rekú*	ре́ки	réki							
-river		instrumental	реко́й, реко́ю, u	rekój, rekóju	ре́ками, река́ми*, 	rékami, rekámi*							
-river		prepositional	реке́	reké	ре́ках, река́х*, 	rékax, rekáx*							
-summer		nominative	ле́то	léto	лета́	letá							
-summer		genitive	ле́та	léta	ле́т	lét							
-summer		dative	ле́ту	létu	лета́м	letám							
-summer		accusative	ле́то	léto	лета́	letá							
-summer		instrumental	ле́том	létom	лета́ми	letámi							
-summer		prepositional	ле́те	léte	лета́х	letáx							
-spring		nominative	весна́	vesná	вёсны	vjósny							
-spring		genitive	весны́	vesný	вёсен	vjósen							
-spring		dative	весне́	vesné	вёснам	vjósnam							
-spring		accusative	весну́	vesnú	вёсны	vjósny							
-spring		instrumental	весно́й, весно́ю, u	vesnój, vesnóju	вёснами	vjósnami							
-spring		prepositional	весне́	vesné	вёснах	vjósnax							
-autumn		nominative	о́сень	ósenʹ	о́сени	óseni							
-autumn		genitive	о́сени	óseni	о́сеней	ósenej							
-autumn		dative	о́сени	óseni	о́сеням	ósenjam							
-autumn		accusative	о́сень	ósenʹ	о́сени	óseni							
-autumn		instrumental	о́сенью	ósenʹju	о́сенями	ósenjami							
-autumn		prepositional	о́сени	óseni	о́сенях	ósenjax							
-winter		nominative	зима́	zimá	зи́мы	zímy							
-winter		genitive	зимы́	zimý	зи́м	zím							
-winter		dative	зиме́	zimé	зи́мам	zímam							
-winter		accusative	зи́му	zímu	зи́мы	zímy							
-winter		instrumental	зимо́й, зимо́ю, u	zimój, zimóju	зи́мами	zímami							
-winter		prepositional	зиме́	zimé	зи́мах	zímax							
-year		nominative	го́д	gód	го́ды, года́△, лета́△, , 	gódy, godá△, letá△							
-year		genitive	го́да	góda	годо́в, ле́т△, 	godóv, lét△							
-year		dative	го́ду	gódu	года́м, лета́м△, 	godám, letám△							
-year		accusative	го́д	gód	го́ды, года́△, лета́△, , 	gódy, godá△, letá△							
-year		instrumental	го́дом	gódom	года́ми, лета́ми△, 	godámi, letámi△							
-year		prepositional	го́де	góde	года́х, лета́х△, 	godáx, letáx△							
-year	#	partitive	го́ду	gódu									
-year		locative	в году́	v godú									
-day		nominative	де́нь	dénʹ	дни́	dní							
-day		genitive	дня́	dnjá	дне́й	dnéj							
-day		dative	дню́	dnjú	дня́м	dnjám							
-day		accusative	де́нь	dénʹ	дни́	dní							
-day		instrumental	днём	dnjóm	дня́ми	dnjámi							
-day		prepositional	дне́	dné	дня́х	dnjáx							
-day		locative	дню́	dnjú									
-moon		nominative	луна́	luná	лу́ны	lúny							
-moon		genitive	луны́	luný	лу́н	lún							
-moon		dative	луне́	luné	лу́нам	lúnam							
-moon		accusative	луну́	lunú	лу́ны	lúny							
-moon		instrumental	луно́й, луно́ю, u	lunój, lunóju	лу́нами	lúnami							
-moon		prepositional	луне́	luné	лу́нах	lúnax							
-sun		nominative	со́лнце	sólnce	со́лнца	sólnca							
-sun		genitive	со́лнца	sólnca	со́лнц	sólnc							
-sun		dative	со́лнцу	sólncu	со́лнцам	sólncam							
-sun		accusative	со́лнце	sólnce	со́лнца	sólnca							
-sun		instrumental	со́лнцем	sólncem	со́лнцами	sólncami							
-sun		prepositional	со́лнце	sólnce	со́лнцах	sólncax							
-planet		nominative	плане́та	planéta	плане́ты	planéty							
-planet		genitive	плане́ты	planéty	плане́т	planét							
-planet		dative	плане́те	planéte	плане́там	planétam							
-planet		accusative	плане́ту	planétu	плане́ты	planéty							
-planet		instrumental	плане́той, плане́тою, u	planétoj, planétoju	плане́тами	planétami							
-planet		prepositional	плане́те	planéte	плане́тах	planétax							
-star		nominative	звезда́	zvezdá	звёзды	zvjózdy							
-star		genitive	звезды́	zvezdý	звёзд	zvjózd							
-star		dative	звезде́	zvezdé	звёздам	zvjózdam							
-star		accusative	звезду́	zvezdú	звёзды	zvjózdy							
-star		instrumental	звездо́й, звездо́ю, u	zvezdój, zvezdóju	звёздами	zvjózdami							
-star		prepositional	звезде́	zvezdé	звёздах	zvjózdax							
-human		nominative	челове́к	čelovék	лю́ди△, челове́ки*, 	ljúdi△, čelovéki*							
-human		genitive	челове́ка	čelovéka	люде́й△, челове́к△*, челове́ков*, , 	ljudéj△, čelovék△*, čelovékov*							
-human		dative	челове́ку	čelovéku	лю́дям△, челове́кам*, 	ljúdjam△, čelovékam*							
-human		accusative	челове́ка	čelovéka	люде́й△, челове́ков△*, 	ljudéj△, čelovékov△*							
-human		instrumental	челове́ком	čelovékom	людьми́△, челове́ками*, 	ljudʹmí△, čelovékami*							
-human		prepositional	челове́ке	čelovéke	лю́дях△, челове́ках*, 	ljúdjax△, čelovékax*							
-human		vocative	челове́че*	čelovéče*									
-mother		nominative	ма́ма	máma	ма́мы	mámy							
-mother		genitive	ма́мы	mámy	ма́м	mám							
-mother		dative	ма́ме	máme	ма́мам	mámam							
-mother	animate	accusative	ма́му	mámu	ма́м	mám							
-mother	inanimate 	accusative	ма́му	mámu	ма́мы	mámy							
-mother		instrumental	ма́мой, ма́мою, u	mámoj, mámoju	ма́мами	mámami							
-mother		prepositional	ма́ме	máme	ма́мах	mámax							
-mother		vocative	ма́м*	mám*									
-father		nominative	па́па	pápa	па́пы	pápy							
-father		genitive	па́пы	pápy	па́п	páp							
-father		dative	па́пе	pápe	па́пам	pápam							
-father	animate	accusative	па́пу	pápu	па́п	páp							
-father	inanimate 	accusative	па́пу	pápu	па́пы	pápy							
-father		instrumental	па́пой, па́пою, u	pápoj, pápoju	па́пами	pápami							
-father		prepositional	па́пе	pápe	па́пах	pápax							
-father		vocative	па́п*	páp*									
-sister		nominative	сестра́	sestrá	сёстры	sjóstry							
-sister		genitive	сестры́	sestrý	сестёр△	sestjór△							
-sister		dative	сестре́	sestré	сёстрам	sjóstram							
-sister		accusative	сестру́	sestrú	сестёр△	sestjór△							
-sister		instrumental	сестро́й, сестро́ю, u	sestrój, sestróju	сёстрами	sjóstrami							
-sister		prepositional	сестре́	sestré	сёстрах	sjóstrax							
-grandmother		nominative	ба́ба	bába	ба́бы	báby							
-grandmother		genitive	ба́бы	báby	ба́б	báb							
-grandmother		dative	ба́бе	bábe	ба́бам	bábam							
-grandmother	animate	accusative	ба́бу	bábu	ба́б	báb							
-grandmother	inanimate 	accusative	ба́бу	bábu	ба́бы	báby							
-grandmother		instrumental	ба́бой, ба́бою, u	báboj, báboju	ба́бами	bábami							
-grandmother		prepositional	ба́бе	bábe	ба́бах	bábax							
-grandmother		vocative	ба́б	báb									
-grandfather		nominative	де́д	déd	де́ды	dédy							
-grandfather		genitive	де́да	déda	де́дов	dédov							
-grandfather		dative	де́ду	dédu	де́дам	dédam							
-grandfather		accusative	де́да	déda	де́дов	dédov							
-grandfather		instrumental	де́дом	dédom	де́дами	dédami							
-grandfather		prepositional	де́де	déde	де́дах	dédax							
-grandfather		vocative	де́да*	déda*									
-north		nominative	се́вер	séver	севера́△, се́веры, 	severá△, sévery							
-north		genitive	се́вера	sévera	северо́в, се́веров, 	severóv, séverov							
-north		dative	се́веру	séveru	севера́м, се́верам, 	severám, séveram							
-north		accusative	се́вер	séver	севера́△, се́веры, 	severá△, sévery							
-north		instrumental	се́вером	séverom	севера́ми, се́верами, 	severámi, séverami							
-north		prepositional	се́вере	sévere	севера́х, се́верах, 	severáx, séverax							
-south		nominative	ю́г	júg	юга́△	jugá△							
-south		genitive	ю́га	júga	юго́в	jugóv							
-south		dative	ю́гу	júgu	юга́м	jugám							
-south		accusative	ю́г	júg	юга́△	jugá△							
-south		instrumental	ю́гом	júgom	юга́ми	jugámi							
-south		prepositional	ю́ге	júge	юга́х	jugáx							
-east		nominative	восто́к	vostók	восто́к	vostók							
-east		genitive	восто́ка	vostóka	восто́ка	vostóka							
-east		dative	восто́ку	vostóku	восто́ку	vostóku							
-east		accusative	восто́к	vostók	восто́к	vostók							
-east		instrumental	восто́ком	vostókom	восто́ком	vostókom							
-east		prepositional	восто́ке	vostóke 	восто́ке	vostóke 							
-west		nominative	за́пад	západ	за́пады	západy							
-west		genitive	за́пада	západa	за́падов	západov							
-west		dative	за́паду	západu	за́падам	západam							
-west		accusative	за́пад	západ	за́пады	západy							
-west		instrumental	за́падом	západom	за́падами	západami							
-west		prepositional	за́паде	západe	за́падах	západax							
-bee		nominative	пчела́	pčelá	пчёлы	pčóly							
-bee		genitive	пчелы́	pčelý	пчёл	pčól							
-bee		dative	пчеле́	pčelé	пчёлам	pčólam							
-bee		accusative	пчелу́	pčelú	пчёл	pčól							
-bee		instrumental	пчело́й, пчело́ю, u	pčelój, pčelóju	пчёлами	pčólami							
-bee		prepositional	пчеле́	pčelé	пчёлах	pčólax							
-shirt		nominative	руба́шка	rubáška	руба́шки	rubáški							
-shirt		genitive	руба́шки	rubáški	руба́шек	rubášek							
-shirt		dative	руба́шке	rubáške	руба́шкам	rubáškam							
-shirt		accusative	руба́шку	rubášku	руба́шки	rubáški							
-shirt		instrumental	руба́шкой, руба́шкою, u	rubáškoj, rubáškoju	руба́шками	rubáškami							
-shirt		prepositional	руба́шке	rubáške	руба́шках	rubáškax							
-present		nominative	пода́рок	podárok	пода́рки	podárki							
-present		genitive	пода́рка	podárka	пода́рков	podárkov							
-present		dative	пода́рку	podárku	пода́ркам	podárkam							
-present		accusative	пода́рок	podárok	пода́рки	podárki							
-present		instrumental	пода́рком	podárkom	пода́рками	podárkami							
-present		prepositional	пода́рке	podárke	пода́рках	podárkax							
-king		nominative	коро́ль	korólʹ	короли́	korolí							
-king		genitive	короля́	koroljá	короле́й	koroléj							
-king		dative	королю́	koroljú	короля́м	koroljám							
-king		accusative	короля́	koroljá	короле́й	koroléj							
-king		instrumental	королём	koroljóm	короля́ми	koroljámi							
-king		prepositional	короле́	korolé	короля́х	koroljáx							
-maternal-grandmother		nominative	ба́бушка	bábuška	ба́бушки	bábuški							
-maternal-grandmother		genitive	ба́бушки	bábuški	ба́бушек	bábušek							
-maternal-grandmother		dative	ба́бушке	bábuške	ба́бушкам	bábuškam							
-maternal-grandmother		accusative	ба́бушку	bábušku	ба́бушек	bábušek							
-maternal-grandmother		instrumental	ба́бушкой, ба́бушкою, u	bábuškoj, bábuškoju	ба́бушками	bábuškami							
-maternal-grandmother		prepositional	ба́бушке	bábuške	ба́бушках	bábuškax							
-night		nominative	но́чь	nóčʹ	но́чи	nóči							
-night		genitive	но́чи	nóči	ноче́й	nočéj							
-night		dative	но́чи	nóči	ноча́м	nočám							
-night		accusative	но́чь	nóčʹ	но́чи	nóči							
-night		instrumental	но́чью	nóčʹju	ноча́ми	nočámi							
-night		prepositional	но́чи	nóči	ноча́х	nočáx							
-night		locative	ночи́	nočí									
-paternal-grandmother		nominative	ба́бушка	bábuška	ба́бушки	bábuški							
-paternal-grandmother		genitive	ба́бушки	bábuški	ба́бушек	bábušek							
-paternal-grandmother		dative	ба́бушке	bábuške	ба́бушкам	bábuškam							
-paternal-grandmother		accusative	ба́бушку	bábušku	ба́бушек	bábušek							
-paternal-grandmother		instrumental	ба́бушкой, ба́бушкою, u	bábuškoj, bábuškoju	ба́бушками	bábuškami							
-paternal-grandmother		prepositional	ба́бушке	bábuške	ба́бушках	bábuškax							
+*	*	*	singular	singular	plural	plural	#
+*	*	*	cyrillic	latin	cyrillic	latin	#
+hello			приве́т	privét	приве́т	privét	#
+animal		nominative	живо́тное	živótnoje	живо́тные	živótnyje	#
+animal		vocative	живо́тное	živótnoje	живо́тные	živótnyje	#
+animal		genitive	живо́тного	živótnovo	живо́тных	živótnyx	#
+animal		dative	живо́тному	živótnomu	живо́тным	živótnym	#
+animal		accusative	живо́тное	živótnoje	живо́тных	živótnyx	#
+animal		instrumental	живо́тным	živótnym	живо́тными	živótnymi	#
+animal		prepositional	живо́тном	živótnom	живо́тных	živótnyx	#
+attention		nominative	внима́ние	vnimánije	внима́ния	vnimánija	#
+attention		vocative	внима́ние	vnimánije	внима́ния	vnimánija	#
+attention		genitive	внима́ния	vnimánija	внима́ний	vnimánij	#
+attention		dative	внима́нию	vnimániju	внима́ниям	vnimánijam	#
+attention		accusative	внима́ние	vnimánije	внима́ния	vnimánija	#
+attention		instrumental	внима́нием	vnimánijem	внима́ниями	vnimánijami	#
+attention		prepositional	внима́нии	vnimánii	внима́ниях	vnimánijax	#
+bird		nominative	пти́ца	ptíca	пти́цы	ptícy	#
+bird		vocative	пти́ца	ptíca	пти́цы	ptícy	#
+bird		genitive	пти́цы	ptícy	пти́ц	ptíc	#
+bird		dative	пти́це	ptíce	пти́цам	ptícam	#
+bird		accusative	пти́цу	ptícu	пти́ц	ptíc	#
+bird		instrumental	пти́цей, пти́цею, u	ptícej, ptíceju	пти́цами	ptícami	#
+bird		prepositional	пти́це	ptíce	пти́цах	ptícax	#
+boat		nominative	ло́дка	lódka	ло́дки	lódki	#
+boat		vocative	ло́дка	lódka	ло́дки	lódki	#
+boat		genitive	ло́дки	lódki	ло́док	lódok	#
+boat		dative	ло́дке	lódke	ло́дкам	lódkam	#
+boat		accusative	ло́дку	lódku	ло́дки	lódki	#
+boat		instrumental	ло́дкой, ло́дкою, u	lódkoj, lódkoju	ло́дками	lódkami	#
+boat		prepositional	ло́дке	lódke	ло́дках	lódkax	#
+book		nominative 	кни́га	kníga 	кни́ги	knígi	#
+book		genitive 	кни́ги	knígi 	кни́г	kníg	#
+book		dative 	кни́ге	kníge 	кни́гам	knígam	#
+book		accusative 	кни́гу	knígu 	кни́ги	knígi	#
+book		instrumental 	кни́гой, кни́гою	knígoj, knígoju 	кни́гами	knígami	#
+book		prepositional 	кни́ге	kníge 	кни́гах	knígax 	#
+brother		nominative	бра́т	brát	бра́тья*	brátʹja*	#
+brother		vocative	бра́те	bráte	бра́тья*	brátʹja*	#
+brother		genitive	бра́та	bráta	бра́тьев*	brátʹjev*	#
+brother		dative	бра́ту	brátu	бра́тьям*	brátʹjam*	#
+brother		accusative	бра́та	bráta	бра́тьев*	brátʹjev*	#
+brother		instrumental	бра́том	brátom	бра́тьями*	brátʹjami*	#
+brother		prepositional	бра́те	bráte	бра́тьях*	brátʹjax*	#
+bug		nominative	бука́шка	bukáška	бука́шки	bukáški	#
+bug		vocative	бука́шка	bukáška	бука́шки	bukáški	#
+bug		genitive	бука́шки	bukáški	бука́шек	bukášek	#
+bug		dative	бука́шке	bukáške	бука́шкам	bukáškam	#
+bug		accusative	бука́шку	bukášku	бука́шек	bukášek	#
+bug		instrumental	бука́шкой, бука́шкою, u	bukáškoj, bukáškoju	бука́шками	bukáškami	#
+bug		prepositional	бука́шке	bukáške	бука́шках	bukáškax	#
+clothing		nominative	оде́жда	odéžda	оде́жды	odéždy	#
+clothing		vocative	оде́жда	odéžda	оде́жды	odéždy	#
+clothing		genitive	оде́жды	odéždy	оде́жд	odéžd	#
+clothing		dative	оде́жде	odéžde	оде́ждам	odéždam	#
+clothing		accusative	оде́жду	odéždu	оде́жды	odéždy	#
+clothing		instrumental	оде́ждой, оде́ждою, u	odéždoj, odéždoju	оде́ждами	odéždami	#
+clothing		prepositional	оде́жде	odéžde	оде́ждах	odéždax	#
+daughter		nominative	до́чь	dóčʹ	до́чери	dóčeri	#
+daughter		vocative	до́ча*	dóča*	до́чери	dóčeri	#
+daughter		genitive	до́чери	dóčeri	дочере́й	dočeréj	#
+daughter		dative	до́чери	dóčeri	дочеря́м	dočerjám	#
+daughter		accusative	до́чь	dóčʹ	дочере́й	dočeréj	#
+daughter		instrumental	до́черью	dóčerʹju	дочерьми́, дочеря́ми, 	dočerʹmí, dočerjámi	#
+daughter		prepositional	до́чери	dóčeri	дочеря́х	dočerjáx	#
+dog		nominative	соба́ка	sobáka	соба́ки	sobáki	#
+dog		vocative	соба́ка	sobáka	соба́ки	sobáki	#
+dog		genitive	соба́ки	sobáki	соба́к	sobák	#
+dog		dative	соба́ке	sobáke	соба́кам	sobákam	#
+dog		accusative	соба́ку	sobáku	соба́к	sobák	#
+dog		instrumental	соба́кой, соба́кою, u	sobákoj, sobákoju	соба́ками	sobákami	#
+dog		prepositional	соба́ке	sobáke	соба́ках	sobákax	#
+door		nominative	две́рь	dvérʹ	две́ри	dvéri	#
+door		vocative	две́рь	dvérʹ	две́ри	dvéri	#
+door		genitive	две́ри	dvéri	двере́й	dveréj	#
+door		dative	две́ри	dvéri	дверя́м	dverjám	#
+door		accusative	две́рь	dvérʹ	две́ри	dvéri	#
+door		instrumental	две́рью	dvérʹju	дверя́ми, дверьми́, 	dverjámi, dverʹmí	#
+door		prepositional	две́ри	dvéri	дверя́х	dverjáx	#
+door		locative	двери́	dverí			#
+drum		nominative	бараба́н	barabán	бараба́ны	barabány	#
+drum		vocative	бараба́н	barabán	бараба́ны	barabány	#
+drum		genitive	бараба́на	barabána	бараба́нов	barabánov	#
+drum		dative	бараба́ну	barabánu	бараба́нам	barabánam	#
+drum		accusative	бараба́н	barabán	бараба́ны	barabány	#
+drum		instrumental	бараба́ном	barabánom	бараба́нами	barabánami	#
+drum		prepositional	бараба́не	barabáne	бараба́нах	barabánax	#
+enemy		nominative	вра́г	vrág	враги́	vragí	#
+enemy		vocative	вра́г	vrág	враги́	vragí	#
+enemy		genitive	врага́	vragá	враго́в	vragóv	#
+enemy		dative	врагу́	vragú	врага́м	vragám	#
+enemy		accusative	врага́	vragá	враго́в	vragóv	#
+enemy		instrumental	враго́м	vragóm	врага́ми	vragámi	#
+enemy		prepositional	враге́	vragé	врага́х	vragáx	#
+fire		nominative	ого́нь	ogónʹ	огни́	ogní	#
+fire		vocative	ого́нь	ogónʹ	огни́	ogní	#
+fire		genitive	огня́	ognjá	огне́й	ognéj	#
+fire		dative	огню́	ognjú	огня́м	ognjám	#
+fire		accusative	ого́нь	ogónʹ	огни́	ogní	#
+fire		instrumental	огнём	ognjóm	огня́ми	ognjámi	#
+fire		prepositional	огне́	ogné	огня́х	ognjáx	#
+food		nominative	еда́	jedá	—	—	#
+food		vocative	еда́	jedá	—	—	#
+food		genitive	еды́	jedý	—	—	#
+food		dative	еде́	jedé	—	—	#
+food		accusative	еду́	jedú	—	—	#
+food		instrumental	едо́й, едо́ю, u	jedój, jedóju	—	—	#
+food		prepositional	еде́	jedé	—	—	#
+gift		nominative	пода́рок	podárok	пода́рки	podárki	#
+gift		vocative	пода́рок	podárok	пода́рки	podárki	#
+gift		genitive	пода́рка	podárka	пода́рков	podárkov	#
+gift		dative	пода́рку	podárku	пода́ркам	podárkam	#
+gift		accusative	пода́рок	podárok	пода́рки	podárki	#
+gift		instrumental	пода́рком	podárkom	пода́рками	podárkami	#
+gift		prepositional	пода́рке	podárke	пода́рках	podárkax	#
+glass		nominative	стекло́	stekló	стёкла	stjókla	#
+glass		vocative	стекло́	stekló	стёкла	stjókla	#
+glass		genitive	стекла́	steklá	стёкол	stjókol	#
+glass		dative	стеклу́	steklú	стёклам	stjóklam	#
+glass		accusative	стекло́	stekló	стёкла	stjókla	#
+glass		instrumental	стекло́м	steklóm	стёклами	stjóklami	#
+glass		prepositional	стекле́	steklé	стёклах	stjóklax	#
+guard		nominative	стра́жник	strážnik	стра́жники	strážniki	#
+guard		vocative	стра́жник	strážnik	стра́жники	strážniki	#
+guard		genitive	стра́жника	strážnika	стра́жников	strážnikov	#
+guard		dative	стра́жнику	strážniku	стра́жникам	strážnikam	#
+guard		accusative	стра́жника	strážnika	стра́жников	strážnikov	#
+guard		instrumental	стра́жником	strážnikom	стра́жниками	strážnikami	#
+guard		prepositional	стра́жнике	strážnike	стра́жниках	strážnikax	#
+horse		nominative	ло́шадь	lóšadʹ	ло́шади	lóšadi	#
+horse		vocative	ло́шадь	lóšadʹ	ло́шади	lóšadi	#
+horse		genitive	ло́шади	lóšadi	лошаде́й	lošadéj	#
+horse		dative	ло́шади	lóšadi	лошадя́м	lošadjám	#
+horse		accusative	ло́шадь	lóšadʹ	лошаде́й	lošadéj	#
+horse		instrumental	ло́шадью	lóšadʹju	лошадьми́, лошадя́ми, 	lošadʹmí, lošadjámi	#
+horse		prepositional	ло́шади	lóšadi	лошадя́х	lošadjáx	#
+house		nominative	до́м	dóm	дома́	domá	#
+house		vocative	до́м	dóm	дома́	domá	#
+house		genitive	до́ма	dóma	домо́в	domóv	#
+house		dative	до́му	dómu	дома́м	domám	#
+house		accusative	до́м	dóm	дома́	domá	#
+house		instrumental	до́мом	dómom	дома́ми	domámi	#
+house		prepositional	до́ме	dóme	дома́х	domáx	#
+house	#	partitive	до́му	dómu			#
+house		locative	дому́	domú			#
+livestock		nominative	ско́т	skót	скоты́	skotý	#
+livestock		vocative	ско́т	skót	скоты́	skotý	#
+livestock		genitive	скота́	skotá	ското́в	skotóv	#
+livestock		dative	скоту́	skotú	скота́м	skotám	#
+livestock		accusative	скота́	skotá	ското́в	skotóv	#
+livestock		instrumental	ското́м	skotóm	скота́ми	skotámi	#
+livestock		prepositional	скоте́	skoté	скота́х	skotáx	#
+love		nominative	любо́вь	ljubóvʹ	любви́	ljubví	#
+love		vocative	любо́вь	ljubóvʹ	любви́	ljubví	#
+love		genitive	любви́	ljubví	любве́й	ljubvéj	#
+love		dative	любви́	ljubví	любвя́м	ljubvjám	#
+love		accusative	любо́вь	ljubóvʹ	любви́	ljubví	#
+love		instrumental	любо́вью	ljubóvʹju	любвя́ми	ljubvjámi	#
+love		prepositional	любви́	ljubví	любвя́х	ljubvjáx	#
+idea		nominative	иде́я	idéja	иде́и	idéi	#
+idea		vocative	иде́я	idéja	иде́и	idéi	#
+idea		genitive	иде́и	idéi	иде́й	idéj	#
+idea		dative	иде́е	idéje	иде́ям	idéjam	#
+idea		accusative	иде́ю	idéju	иде́и	idéi	#
+idea		instrumental	иде́ей, иде́ею, u	idéjej, idéjeju	иде́ями	idéjami	#
+idea		prepositional	иде́е	idéje	иде́ях	idéjax	#
+man		nominative	мужчи́на	mužčína	мужчи́ны	mužčíny	#
+man		vocative	мужчи́на	mužčína	мужчи́ны	mužčíny	#
+man		genitive	мужчи́ны	mužčíny	мужчи́н	mužčín	#
+man		dative	мужчи́не	mužčíne	мужчи́нам	mužčínam	#
+man		accusative	мужчи́ну	mužčínu	мужчи́н	mužčín	#
+man		instrumental	мужчи́ной, мужчи́ною, u	mužčínoj, mužčínoju	мужчи́нами	mužčínami	#
+man		prepositional	мужчи́не	mužčíne	мужчи́нах	mužčínax	#
+money		nominative	де́ньги	dénʹgi	де́ньги	dénʹgi	#
+money		vocative	де́ньги	dénʹgi	де́ньги	dénʹgi	#
+money		genitive	де́нег	déneg	де́нег	déneg	#
+money		dative	деньга́м	denʹgám	деньга́м	denʹgám	#
+money		accusative	де́ньги	dénʹgi	де́ньги	dénʹgi	#
+money		instrumental	деньга́ми	denʹgámi	деньга́ми	denʹgámi	#
+money		prepositional	деньга́х	denʹgáx	деньга́х	denʹgáx	#
+monster		nominative	чудо́вище	čudóvišče	чудо́вища	čudóvišča	#
+monster		vocative	чудо́вище	čudóvišče	чудо́вища	čudóvišča	#
+monster		genitive	чудо́вища	čudóvišča	чудо́вищ	čudóvišč	#
+monster		dative	чудо́вищу	čudóvišču	чудо́вищам	čudóviščam	#
+monster		accusative	чудо́вище	čudóvišče	чудо́вищ	čudóvišč	#
+monster		instrumental	чудо́вищем	čudóviščem	чудо́вищами	čudóviščami	#
+monster		prepositional	чудо́вище	čudóvišče	чудо́вищах	čudóviščax	#
+name		nominative	и́мя	ímja	имена́	imená	#
+name		vocative	и́мя	ímja	имена́	imená	#
+name		genitive	и́мени	ímeni	имён	imjón	#
+name		dative	и́мени	ímeni	имена́м	imenám	#
+name		accusative	и́мя	ímja	имена́	imená	#
+name		instrumental	и́менем	ímenem	имена́ми	imenámi	#
+name		prepositional	и́мени	ímeni	имена́х	imenáx	#
+rock		nominative	ка́мень	kámenʹ	ка́мни	kámni	#
+rock		vocative	ка́мень	kámenʹ	ка́мни	kámni	#
+rock		genitive	ка́мня	kámnja	камне́й	kamnéj	#
+rock		dative	ка́мню	kámnju	камня́м	kamnjám	#
+rock		accusative	ка́мень	kámenʹ	ка́мни	kámni	#
+rock		instrumental	ка́мнем	kámnem	камня́ми	kamnjámi	#
+rock		prepositional	ка́мне	kámne	камня́х	kamnjáx	#
+rope		nominative	кана́т	kanát	кана́ты	kanáty	#
+rope		vocative	кана́т	kanát	кана́ты	kanáty	#
+rope		genitive	кана́та	kanáta	кана́тов	kanátov	#
+rope		dative	кана́ту	kanátu	кана́там	kanátam	#
+rope		accusative	кана́т	kanát	кана́ты	kanáty	#
+rope		instrumental	кана́том	kanátom	кана́тами	kanátami	#
+rope		prepositional	кана́те	kanáte	кана́тах	kanátax	#
+size		nominative	величина́	veličiná	величи́ны	veličíny	#
+size		vocative	величина́	veličiná	величи́ны	veličíny	#
+size		genitive	величины́	veličiný	величи́н	veličín	#
+size		dative	величине́	veličiné	величи́нам	veličínam	#
+size		accusative	величину́	veličinú	величи́ны	veličíny	#
+size		instrumental	величино́й, величино́ю	veličinój, veličinóju	величи́нами	veličínami	#
+size		prepositional	величине́	veličiné	величи́нах	veličínax	#
+son		nominative	сы́н	sýn	сыновья́	synovʹjá	#
+son		vocative	сы́не	sýne	сыновья́	synovʹjá	#
+son		genitive	сы́на	sýna	сынове́й	synovéj	#
+son		dative	сы́ну	sýnu	сыновья́м	synovʹjám	#
+son		accusative	сы́на	sýna	сынове́й	synovéj	#
+son		instrumental	сы́ном	sýnom	сыновья́ми	synovʹjámi	#
+son		prepositional	сы́не	sýne	сыновья́х	synovʹjáx	#
+sound		nominative	зву́к	zvúk	зву́ки	zvúki	#
+sound		vocative	зву́к	zvúk	зву́ки	zvúki	#
+sound		genitive	зву́ка	zvúka	зву́ков	zvúkov	#
+sound		dative	зву́ку	zvúku	зву́кам	zvúkam	#
+sound		accusative	зву́к	zvúk	зву́ки	zvúki	#
+sound		instrumental	зву́ком	zvúkom	зву́ками	zvúkami	#
+sound		prepositional	зву́ке	zvúke	зву́ках	zvúkax	#
+warmth		nominative	тепло́	tepló	—	—	#
+warmth		vocative	тепло́	tepló	—	—	#
+warmth		genitive	тепла́	teplá	—	—	#
+warmth		dative	теплу́	teplú	—	—	#
+warmth		accusative	тепло́	tepló	—	—	#
+warmth		instrumental	тепло́м	teplóm	—	—	#
+warmth		prepositional	тепле́	teplé	—	—	#
+water		nominative	вода́	vodá	во́ды	vódy	#
+water		vocative	вода́	vodá	во́ды	vódy	#
+water		genitive	воды́	vodý	во́д	vód	#
+water		dative	воде́	vodé	во́дам	vódam	#
+water		accusative	во́ду	vódu	во́ды	vódy	#
+water		instrumental	водо́й, водо́ю, u	vodój, vodóju	во́дами	vódami	#
+water		prepositional	воде́	vodé	во́дах	vódax	#
+way		nominative	пу́ть	pútʹ	пути́	putí	#
+way		vocative	пу́ть	pútʹ	пути́	putí	#
+way		genitive	пути́	putí	путе́й	putéj	#
+way		dative	пути́	putí	путя́м	putjám	#
+way		accusative	пу́ть	pútʹ	пути́	putí	#
+way		instrumental	путём	putjóm	путя́ми	putjámi	#
+way		prepositional	пути́	putí	путя́х	putjáx	#
+wind		nominative	ве́тер	véter	ве́тры	vétry	#
+wind		vocative	ве́тер	véter	ве́тры	vétry	#
+wind		genitive	ве́тра	vétra	ветро́в, ве́тров, 	vetróv, vétrov	#
+wind		dative	ве́тру	vétru	ветра́м, ве́трам, 	vetrám, vétram	#
+wind		accusative	ве́тер	véter	ве́тры	vétry	#
+wind		instrumental	ве́тром	vétrom	ветра́ми, ве́трами, 	vetrámi, vétrami	#
+wind		prepositional	ве́тре	vétre	ветра́х, ве́трах, 	vetráx, vétrax	#
+wind	#	partitive	ве́тру	vétru	—	—	#
+wind		locative	на ветру́	na vetrú	—	—	#
+window		nominative	окно́	oknó	о́кна	ókna	#
+window		vocative	окно́	oknó	о́кна	ókna	#
+window		genitive	окна́	okná	о́кон	ókon	#
+window		dative	окну́	oknú	о́кнам	óknam	#
+window		accusative	окно́	oknó	о́кна	ókna	#
+window		instrumental	окно́м	oknóm	о́кнами	óknami	#
+window		prepositional	окне́	okné	о́кнах	óknax	#
+woman		nominative	же́нщина	žénščina	же́нщины	žénščiny	#
+woman		vocative	же́нщина	žénščina	же́нщины	žénščiny	#
+woman		genitive	же́нщины	žénščiny	же́нщин	žénščin	#
+woman		dative	же́нщине	žénščine	же́нщинам	žénščinam	#
+woman		accusative	же́нщину	žénščinu	же́нщин	žénščin	#
+woman		instrumental	же́нщиной, же́нщиною, u	žénščinoj, žénščinoju	же́нщинами	žénščinami	#
+woman		prepositional	же́нщине	žénščine	же́нщинах	žénščinax	#
+work		nominative	рабо́та	rabóta	рабо́ты	rabóty	#
+work		vocative	рабо́та	rabóta	рабо́ты	rabóty	#
+work		genitive	рабо́ты	rabóty	рабо́т	rabót	#
+work		dative	рабо́те	rabóte	рабо́там	rabótam	#
+work		accusative	рабо́ту	rabótu	рабо́ты	rabóty	#
+work		instrumental	рабо́той, рабо́тою, u	rabótoj, rabótoju	рабо́тами	rabótami	#
+work		prepositional	рабо́те	rabóte	рабо́тах	rabótax	#
+job		nominative	рабо́та	rabóta	рабо́ты	rabóty	#
+job		vocative	рабо́та	rabóta	рабо́ты	rabóty	#
+job		genitive	рабо́ты	rabóty	рабо́т	rabót	#
+job		dative	рабо́те	rabóte	рабо́там	rabótam	#
+job		accusative	рабо́ту	rabótu	рабо́ты	rabóty	#
+job		instrumental	рабо́той, рабо́тою, u	rabótoj, rabótoju	рабо́тами	rabótami	#
+job		prepositional	рабо́те	rabóte	рабо́тах	rabótax	#
+bathhouse		nominative	ба́ня	bánja	ба́ни	báni	#
+bathhouse		vocative	ба́ня	bánja	ба́ни	báni	#
+bathhouse		genitive	ба́ни	báni	ба́нь	bánʹ	#
+bathhouse		dative	ба́не	báne	ба́ням	bánjam	#
+bathhouse		accusative	ба́ню	bánju	ба́ни	báni	#
+bathhouse		instrumental	ба́ней, ба́нею, u	bánej, báneju	ба́нями	bánjami	#
+bathhouse		prepositional	ба́не	báne	ба́нях	bánjax	#
+line		nominative	ли́ния	línija	ли́нии	línii	#
+line		vocative	ли́ния	línija	ли́нии	línii	#
+line		genitive	ли́нии	línii	ли́ний	línij	#
+line		dative	ли́нии	línii	ли́ниям	línijam	#
+line		accusative	ли́нию	líniju	ли́нии	línii	#
+line		instrumental	ли́нией, ли́ниею, u	línijej, línijeju	ли́ниями	línijami	#
+line		prepositional	ли́нии	línii	ли́ниях	línijax	#
+movie		nominative	фи́льм	fílʹm	фи́льмы	fílʹmy	#
+movie		vocative	фи́льм	fílʹm	фи́льмы	fílʹmy	#
+movie		genitive	фи́льма	fílʹma	фи́льмов	fílʹmov	#
+movie		dative	фи́льму	fílʹmu	фи́льмам	fílʹmam	#
+movie		accusative	фи́льм	fílʹm	фи́льмы	fílʹmy	#
+movie		instrumental	фи́льмом	fílʹmom	фи́льмами	fílʹmami	#
+movie		prepositional	фи́льме	fílʹme	фи́льмах	fílʹmax	#
+writer		nominative	писа́тель	pisátelʹ	писа́тели	pisáteli	#
+writer		vocative	писа́тель	pisátelʹ	писа́тели	pisáteli	#
+writer		genitive	писа́теля	pisátelja	писа́телей	pisátelej	#
+writer		dative	писа́телю	pisátelju	писа́телям	pisáteljam	#
+writer		accusative	писа́теля	pisátelja	писа́телей	pisátelej	#
+writer		instrumental	писа́телем	pisátelem	писа́телями	pisáteljami	#
+writer		prepositional	писа́теле	pisátele	писа́телях	pisáteljax	#
+hero		nominative	геро́й	gerój	геро́и	gerói	#
+hero		vocative	геро́й	gerój	геро́и	gerói	#
+hero		genitive	геро́я	gerója	геро́ев	gerójev	#
+hero		dative	геро́ю	geróju	геро́ям	gerójam	#
+hero		accusative	геро́я	gerója	геро́ев	gerójev	#
+hero		instrumental	геро́ем	gerójem	геро́ями	gerójami	#
+hero		prepositional	геро́е	geróje	геро́ях	gerójax	#
+comment		nominative	коммента́рий	kommentárij	коммента́рии	kommentárii	#
+comment		vocative	коммента́рий	kommentárij	коммента́рии	kommentárii	#
+comment		genitive	коммента́рия	kommentárija	коммента́риев	kommentárijev	#
+comment		dative	коммента́рию	kommentáriju	коммента́риям	kommentárijam	#
+comment		accusative	коммента́рий	kommentárij	коммента́рии	kommentárii	#
+comment		instrumental	коммента́рием	kommentárijem	коммента́риями	kommentárijami	#
+comment		prepositional	коммента́рии	kommentárii	коммента́риях	kommentárijax	#
+building		nominative	зда́ние	zdánije	зда́ния	zdánija	#
+building		vocative	зда́ние	zdánije	зда́ния	zdánija	#
+building		genitive	зда́ния	zdánija	зда́ний	zdánij	#
+building		dative	зда́нию	zdániju	зда́ниям	zdánijam	#
+building		accusative	зда́ние	zdánije	зда́ния	zdánija	#
+building		instrumental	зда́нием	zdánijem	зда́ниями	zdánijami	#
+building		prepositional	зда́нии	zdánii	зда́ниях	zdánijax	#
+bone		nominative	ко́сть	kóstʹ	ко́сти	kósti	#
+bone		vocative	ко́сть	kóstʹ	ко́сти	kósti	#
+bone		genitive	ко́сти	kósti	косте́й	kostéj	#
+bone		dative	ко́сти	kósti	костя́м	kostjám	#
+bone		accusative	ко́сть	kóstʹ	ко́сти	kósti	#
+bone		instrumental	ко́стью	kóstʹju	костя́ми	kostjámi	#
+bone		prepositional	ко́сти	kósti	костя́х	kostjáx	#
+bone		locative	кости́	kostí	—	—	#
+mouse		nominative	мы́шь	mýšʹ	мы́ши	mýši	#
+mouse		vocative	мы́шь	mýšʹ	мы́ши	mýši	#
+mouse		genitive	мы́ши	mýši	мыше́й	myšéj	#
+mouse		dative	мы́ши	mýši	мыша́м	myšám	#
+mouse		accusative	мы́шь	mýšʹ	мыше́й	myšéj	#
+mouse		instrumental	мы́шью	mýšʹju	мыша́ми	myšámi	#
+mouse		prepositional	мы́ши	mýši	мыша́х	myšáx	#
+place		nominative 	ме́сто	mésto 	места́	mestá	#
+place		vocative	ме́сто	mésto 	места́	mestá	#
+place		genitive 	ме́ста	mésta 	ме́ст	mést	#
+place		dative 	ме́сту	méstu 	места́м	mestám	#
+place		accusative 	ме́сто	mésto 	места́	mestá	#
+place		instrumental 	ме́стом	méstom 	места́ми	mestámi	#
+place		prepositional 	ме́сте	méste 	места́х	mestáx 	#
+sea		nominative 	мо́ре	móre 	моря́	morjá	#
+sea		vocative	мо́ре	móre 	моря́	morjá	#
+sea		genitive 	мо́ря	mórja 	море́й	moréj	#
+sea		dative 	мо́рю	mórju 	моря́м	morjám	#
+sea		accusative 	мо́ре	móre 	моря́	morjá	#
+sea		instrumental 	мо́рем	mórem 	моря́ми	morjámi	#
+sea		prepositional 	мо́ре	móre 	моря́х	morjáx 	#
+focus		nominative	концентра́ция	koncentrácija	концентра́ции	koncentrácii	
+focus		genitive	концентра́ции	koncentrácii	концентра́ций	koncentrácij	
+focus		dative	концентра́ции	koncentrácii	концентра́циям	koncentrácijam	
+focus		accusative	концентра́цию	koncentráciju	концентра́ции	koncentrácii	
+focus		instrumental	концентра́цией, концентра́циею, u	koncentrácijej, koncentrácijeju	концентра́циями	koncentrácijami	
+focus		prepositional	концентра́ции	koncentrácii	концентра́циях	koncentrácijax	
+thought		nominative	мы́сль	mýslʹ	мы́сли	mýsli	
+thought		genitive	мы́сли	mýsli	мы́слей	mýslej	
+thought		dative	мы́сли	mýsli	мы́слям	mýsljam	
+thought		accusative	мы́сль	mýslʹ	мы́сли	mýsli	
+thought		instrumental	мы́слью	mýslʹju	мы́слями	mýsljami	
+thought		prepositional	мы́сли	mýsli	мы́слях	mýsljax	
+ball		nominative	мя́ч	mjáč	мячи́	mjačí	
+ball		genitive	мяча́	mjačá	мяче́й	mjačéj	
+ball		dative	мячу́	mjačú	мяча́м	mjačám	
+ball		accusative	мя́ч	mjáč	мячи́	mjačí	
+ball		instrumental	мячо́м	mjačóm	мяча́ми	mjačámi	
+ball		prepositional	мяче́	mjačé	мяча́х	mjačáx	
+bridge		nominative	мо́ст	móst	мосты́	mostý	
+bridge		genitive	моста́, мо́ста*, 	mostá, mósta*	мосто́в	mostóv	
+bridge		dative	мосту́, мо́сту*, 	mostú, móstu*	моста́м	mostám	
+bridge		accusative	мо́ст	móst	мосты́	mostý	
+bridge		instrumental	мосто́м, мо́стом*, 	mostóm, móstom*	моста́ми	mostámi	
+bridge		prepositional	мосте́, мо́сте*, 	mosté, móste*	моста́х	mostáx	
+bridge		locative	на мосту́	na mostú			
+sparrow		nominative	воробе́й	vorobéj	воробьи́	vorobʹí	
+sparrow		genitive	воробья́	vorobʹjá	воробьёв	vorobʹjóv	
+sparrow		dative	воробью́	vorobʹjú	воробья́м	vorobʹjám	
+sparrow		accusative	воробья́	vorobʹjá	воробьёв	vorobʹjóv	
+sparrow		instrumental	воробьём	vorobʹjóm	воробья́ми	vorobʹjámi	
+sparrow		prepositional	воробье́	vorobʹjé	воробья́х	vorobʹjáx	
+swallow		nominative	ла́сточка	lástočka	ла́сточки	lástočki	
+swallow		genitive	ла́сточки	lástočki	ла́сточек	lástoček	
+swallow		dative	ла́сточке	lástočke	ла́сточкам	lástočkam	
+swallow		accusative	ла́сточку	lástočku	ла́сточек	lástoček	
+swallow		instrumental	ла́сточкой, ла́сточкою, u	lástočkoj, lástočkoju	ла́сточками	lástočkami	
+swallow		prepositional	ла́сточке	lástočke	ла́сточках	lástočkax	
+finch		nominative	зя́блик	zjáblik	зя́блики	zjábliki	
+finch		genitive	зя́блика	zjáblika	зя́бликов	zjáblikov	
+finch		dative	зя́блику	zjábliku	зя́бликам	zjáblikam	
+finch		accusative	зя́блика	zjáblika	зя́бликов	zjáblikov	
+finch		instrumental	зя́бликом	zjáblikom	зя́бликами	zjáblikami	
+finch		prepositional	зя́блике	zjáblike	зя́бликах	zjáblikax	
+eagle		nominative	орёл	orjól	орлы́	orlý	
+eagle		genitive	орла́	orlá	орло́в	orlóv	
+eagle		dative	орлу́	orlú	орла́м	orlám	
+eagle		accusative	орла́	orlá	орло́в	orlóv	
+eagle		instrumental	орло́м	orlóm	орла́ми	orlámi	
+eagle		prepositional	орле́	orlé	орла́х	orláx	
+swan		nominative	ле́бедь	lébedʹ	ле́беди	lébedi	
+swan		genitive	ле́бедя	lébedja	лебеде́й	lebedéj	
+swan		dative	ле́бедю	lébedju	лебедя́м	lebedjám	
+swan		accusative	ле́бедя	lébedja	лебеде́й	lebedéj	
+swan		instrumental	ле́бедем	lébedem	лебедя́ми	lebedjámi	
+swan		prepositional	ле́беде	lébede	лебедя́х	lebedjáx	
+chick		nominative	цыплёнок	cypljónok	цыпля́та	cypljáta	
+chick		genitive	цыплёнка	cypljónka	цыпля́т	cyplját	
+chick		dative	цыплёнку	cypljónku	цыпля́там	cypljátam	
+chick		accusative	цыплёнка	cypljónka	цыпля́т	cyplját	
+chick		instrumental	цыплёнком	cypljónkom	цыпля́тами	cypljátami	
+chick		prepositional	цыплёнке	cypljónke	цыпля́тах	cypljátax	
+chicken		nominative	ку́рица	kúrica	ку́ры△, ку́рицы, 	kúry△, kúricy	
+chicken		genitive	ку́рицы	kúricy	ку́р△, куре́й△*, ку́риц, , 	kúr△, kuréj△*, kúric	
+chicken		dative	ку́рице	kúrice	ку́рам△, куря́м△*, ку́рицам, , 	kúram△, kurjám△*, kúricam	
+chicken		accusative	ку́рицу	kúricu	ку́р△, куре́й△*, ку́риц, , 	kúr△, kuréj△*, kúric	
+chicken		instrumental	ку́рицей, ку́рицею, u	kúricej, kúriceju	ку́рами△, куря́ми△*, ку́рицами, , 	kúrami△, kurjámi△*, kúricami	
+chicken		prepositional	ку́рице	kúrice	ку́рах△, куря́х△*, ку́рицах, , 	kúrax△, kurjáx△*, kúricax	
+dove		nominative	го́лубь	gólubʹ	го́луби	gólubi	
+dove		genitive	го́лубя	gólubja	голубе́й	golubéj	
+dove		dative	го́лубю	gólubju	голубя́м	golubjám	
+dove		accusative	го́лубя	gólubja	голубе́й	golubéj	
+dove		instrumental	го́лубем	gólubem	голубя́ми	golubjámi	
+dove		prepositional	го́лубе	gólube	голубя́х	golubjáx	
+pigeon		nominative	го́лубь	gólubʹ	го́луби	gólubi	
+pigeon		genitive	го́лубя	gólubja	голубе́й	golubéj	
+pigeon		dative	го́лубю	gólubju	голубя́м	golubjám	
+pigeon		accusative	го́лубя	gólubja	голубе́й	golubéj	
+pigeon		instrumental	го́лубем	gólubem	голубя́ми	golubjámi	
+pigeon		prepositional	го́лубе	gólube	голубя́х	golubjáx	
+crow		nominative	воро́на	voróna	воро́ны	voróny	
+crow		genitive	воро́ны	voróny	воро́н	vorón	
+crow		dative	воро́не	voróne	воро́нам	vorónam	
+crow		accusative	воро́ну	vorónu	воро́н	vorón	
+crow		instrumental	воро́ной, воро́ною, u	vorónoj, vorónoju	воро́нами	vorónami	
+crow		prepositional	воро́не	voróne	воро́нах	vorónax	
+child		nominative	ча́до	čádo	ча́да	čáda	
+child		genitive	ча́да	čáda	ча́д	čád	
+child		dative	ча́ду	čádu	ча́дам	čádam	
+child		accusative	ча́до	čádo	ча́д	čád	
+child		instrumental	ча́дом	čádom	ча́дами	čádami	
+child		prepositional	ча́де	čáde	ча́дах	čádax	
+egg		nominative	яйцо́	jajcó	я́йца	jájca	
+egg		genitive	яйца́	jajcá	яи́ц△, я́иц△*, 	jaíc△, jáic△*	
+egg		dative	яйцу́	jajcú	я́йцам	jájcam	
+egg		accusative	яйцо́	jajcó	я́йца	jájca	
+egg		instrumental	яйцо́м	jajcóm	я́йцами	jájcami	
+egg		prepositional	яйце́	jajcé	я́йцах	jájcax	
+nest		nominative	гнездо́	gnezdó	гнёзда	gnjózda	
+nest		genitive	гнезда́	gnezdá	гнёзд	gnjózd	
+nest		dative	гнезду́	gnezdú	гнёздам	gnjózdam	
+nest		accusative	гнездо́	gnezdó	гнёзда	gnjózda	
+nest		instrumental	гнездо́м	gnezdóm	гнёздами	gnjózdami	
+nest		prepositional	гнезде́	gnezdé	гнёздах	gnjózdax	
+tree		nominative	дре́во	drévo	древеса́△	drevesá△	
+tree		genitive	дре́ва	dréva	древе́с△	drevés△	
+tree		dative	дре́ву	drévu	древеса́м△	drevesám△	
+tree		accusative	дре́во	drévo	древеса́△	drevesá△	
+tree		instrumental	дре́вом	drévom	древеса́ми△	drevesámi△	
+tree		prepositional	дре́ве	dréve	древеса́х△	drevesáx△	
+insect		nominative	бука́шка	bukáška	бука́шки	bukáški	
+insect		genitive	бука́шки	bukáški	бука́шек	bukášek	
+insect		dative	бука́шке	bukáške	бука́шкам	bukáškam	
+insect		accusative	бука́шку	bukášku	бука́шек	bukášek	
+insect		instrumental	бука́шкой, бука́шкою, u	bukáškoj, bukáškoju	бука́шками	bukáškami	
+insect		prepositional	бука́шке	bukáške	бука́шках	bukáškax	
+beetle		nominative	жу́к	žúk	жуки́	žukí	
+beetle		genitive	жука́	žuká	жуко́в	žukóv	
+beetle		dative	жуку́	žukú	жука́м	žukám	
+beetle		accusative	жука́	žuká	жуко́в	žukóv	
+beetle		instrumental	жуко́м	žukóm	жука́ми	žukámi	
+beetle		prepositional	жуке́	žuké	жука́х	žukáx	
+louse		nominative	во́шь	vóšʹ	вши́	vší	
+louse		genitive	вши́	vší	вше́й	všéj	
+louse		dative	вши́	vší	вша́м	všám	
+louse		accusative	во́шь	vóšʹ	вше́й	všéj	
+louse		instrumental	во́шью	vóšʹju	вша́ми	všámi	
+louse		prepositional	вши́	vší	вша́х	všáx	
+garment		nominative	оде́жда	odéžda	оде́жды	odéždy	
+garment		genitive	оде́жды	odéždy	оде́жд	odéžd	
+garment		dative	оде́жде	odéžde	оде́ждам	odéždam	
+garment		accusative	оде́жду	odéždu	оде́жды	odéždy	
+garment		instrumental	оде́ждой, оде́ждою, u	odéždoj, odéždoju	оде́ждами	odéždami	
+garment		prepositional	оде́жде	odéžde	оде́ждах	odéždax	
+fish		nominative	ры́ба	rýba	ры́бы	rýby	
+fish		genitive	ры́бы	rýby	ры́б	rýb	
+fish		dative	ры́бе	rýbe	ры́бам	rýbam	
+fish	animate	accusative	ры́бу	rýbu	ры́б	rýb	
+fish	inanimate 	accusative	ры́бу	rýbu	ры́бы	rýby	
+fish		instrumental	ры́бой	ры́бою	ры́бами	rýbami	
+fish		prepositional	ры́бе	rýbe	ры́бах	rýbax	
+forest		nominative	ле́с	lés	леса́△	lesá△	
+forest		genitive	ле́са	lésa	лесо́в	lesóv	
+forest		dative	ле́су	lésu	леса́м	lesám	
+forest		accusative	ле́с	lés	леса́△	lesá△	
+forest		instrumental	ле́сом	lésom	леса́ми	lesámi	
+forest		prepositional	ле́се	lése	леса́х	lesáx	
+forest	#	partitive	ле́су	lésu			
+forest		locative	лесу́	lesú			
+gate		nominative	кали́тка	kalítka	кали́тки	kalítki	
+gate		genitive	кали́тки	kalítki	кали́ток	kalítok	
+gate		dative	кали́тке	kalítke	кали́ткам	kalítkam	
+gate		accusative	кали́тку	kalítku	кали́тки	kalítki	
+gate		instrumental	кали́ткой, кали́ткою, u	kalítkoj, kalítkoju	кали́тками	kalítkami	
+gate		prepositional	кали́тке	kalítke	кали́тках	kalítkax	
+hill		nominative	го́рка	górka	го́рки	górki	
+hill		genitive	го́рки	górki	го́рок	górok	
+hill		dative	го́рке	górke	го́ркам	górkam	
+hill		accusative	го́рку	górku	го́рки	górki	
+hill		instrumental	го́ркой, го́ркою, u	górkoj, górkoju	го́рками	górkami	
+hill		prepositional	го́рке	górke	го́рках	górkax	
+log		nominative	поле́но	poléno	поле́нья△	polénʹja△	
+log		genitive	поле́на	poléna	поле́ньев△	polénʹjev△	
+log		dative	поле́ну	polénu	поле́ньям△	polénʹjam△	
+log		accusative	поле́но	poléno	поле́нья△	polénʹja△	
+log		instrumental	поле́ном	polénom	поле́ньями△	polénʹjami△	
+log		prepositional	поле́не	poléne	поле́ньях△	polénʹjax△	
+metal		nominative	мета́лл	metáll	мета́ллы	metálly	
+metal		genitive	мета́лла	metálla	мета́ллов	metállov	
+metal		dative	мета́ллу	metállu	мета́ллам	metállam	
+metal		accusative	мета́лл	metáll	мета́ллы	metálly	
+metal		instrumental	мета́ллом	metállom	мета́ллами	metállami	
+metal		prepositional	мета́лле	metálle	мета́ллах	metállax	
+coin		nominative	моне́та	monéta	моне́ты	monéty	
+coin		genitive	моне́ты	monéty	моне́т	monét	
+coin		dative	моне́те	monéte	моне́там	monétam	
+coin		accusative	моне́ту	monétu	моне́ты	monéty	
+coin		instrumental	моне́той, моне́тою, u	monétoj, monétoju	моне́тами	monétami	
+coin		prepositional	моне́те	monéte	моне́тах	monétax	
+wealth		nominative	бога́тство	bogátstvo	бога́тства	bogátstva	
+wealth		genitive	бога́тства	bogátstva	бога́тств	bogátstv	
+wealth		dative	бога́тству	bogátstvu	бога́тствам	bogátstvam	
+wealth		accusative	бога́тство	bogátstvo	бога́тства	bogátstva	
+wealth		instrumental	бога́тством	bogátstvom	бога́тствами	bogátstvami	
+wealth		prepositional	бога́тстве	bogátstve	бога́тствах	bogátstvax	
+beast		nominative	зве́рь	zvérʹ	зве́ри	zvéri	
+beast		genitive	зве́ря	zvérja	звере́й	zveréj	
+beast		dative	зве́рю	zvérju	зверя́м	zverjám	
+beast		accusative	зве́ря	zvérja	звере́й	zveréj	
+beast		instrumental	зве́рем	zvérem	зверя́ми	zverjámi	
+beast		prepositional	зве́ре	zvére	зверя́х	zverjáx	
+stone		nominative	ка́мень	kámenʹ	ка́мни, каме́нья△**, 	kámni, kaménʹja△**	
+stone		genitive	ка́мня	kámnja	камне́й, ка́мней*, каме́ньев△**, , 	kamnéj, kámnej*, kaménʹjev△**	
+stone		dative	ка́мню	kámnju	камня́м, ка́мням*, каме́ньям△**, , 	kamnjám, kámnjam*, kaménʹjam△**	
+stone		accusative	ка́мень	kámenʹ	ка́мни, каме́нья△**, 	kámni, kaménʹja△**	
+stone		instrumental	ка́мнем	kámnem	камня́ми, ка́мнями*, каме́ньями△**, , 	kamnjámi, kámnjami*, kaménʹjami△**	
+stone		prepositional	ка́мне	kámne	камня́х, ка́мнях*, каме́ньях△**, , 	kamnjáx, kámnjax*, kaménʹjax△**	
+tool		nominative	ору́дие	orúdije	ору́дия	orúdija	
+tool		genitive	ору́дия	orúdija	ору́дий	orúdij	
+tool		dative	ору́дию	orúdiju	ору́диям	orúdijam	
+tool		accusative	ору́дие	orúdije	ору́дия	orúdija	
+tool		instrumental	ору́дием	orúdijem	ору́диями	orúdijami	
+tool		prepositional	ору́дии	orúdii	ору́диях	orúdijax	
+treasure		nominative	кла́д	klád	кла́ды	klády	
+treasure		genitive	кла́да	kláda	кла́дов	kládov	
+treasure		dative	кла́ду	kládu	кла́дам	kládam	
+treasure		accusative	кла́д	klád	кла́ды	klády	
+treasure		instrumental	кла́дом	kládom	кла́дами	kládami	
+treasure		prepositional	кла́де	kláde	кла́дах	kládax	
+heat		nominative	жа́р	žár			
+heat		genitive	жа́ра	žára			
+heat		dative	жа́ру	žáru			
+heat		accusative	жа́р	žár			
+heat		instrumental	жа́ром	žárom			
+heat		prepositional	жа́ре	žáre			
+heat		locative	в жару́	v žarú			
+wolf		nominative	во́лк	vólk	во́лки	vólki	
+wolf		genitive	во́лка	vólka	волко́в	volkóv	
+wolf		dative	во́лку	vólku	волка́м	volkám	
+wolf		accusative	во́лка	vólka	волко́в	volkóv	
+wolf		instrumental	во́лком	vólkom	волка́ми	volkámi	
+wolf		prepositional	во́лке	vólke	волка́х	volkáx	
+wolf		vocative	во́лче*	vólče*			
+wood		nominative	древеси́на	drevesína	древеси́ны	drevesíny	
+wood		genitive	древеси́ны	drevesíny	древеси́н	drevesín	
+wood		dative	древеси́не	drevesíne	древеси́нам	drevesínam	
+wood		accusative	древеси́ну	drevesínu	древеси́ны	drevesíny	
+wood		instrumental	древеси́ной, древеси́ною, u	drevesínoj, drevesínoju	древеси́нами	drevesínami	
+wood		prepositional	древеси́не	drevesíne	древеси́нах	drevesínax	
+worker		nominative	рабо́тник	rabótnik	рабо́тники	rabótniki	
+worker		genitive	рабо́тника	rabótnika	рабо́тников	rabótnikov	
+worker		dative	рабо́тнику	rabótniku	рабо́тникам	rabótnikam	
+worker		accusative	рабо́тника	rabótnika	рабо́тников	rabótnikov	
+worker		instrumental	рабо́тником	rabótnikom	рабо́тниками	rabótnikami	
+worker		prepositional	рабо́тнике	rabótnike	рабо́тниках	rabótnikax	
+worm		nominative	че́рвь	čérvʹ	че́рви	čérvi	
+worm		genitive	червя́	červjá	черве́й	červéj	
+worm		dative	червю́	červjú	червя́м	červjám	
+worm	animate	accusative	червя́	červjá	черве́й	červéj	
+worm	inanimate 	accusative	че́рвь	čérvʹ	че́рви	čérvi	
+worm		instrumental	червём	červjóm	червя́ми	červjámi	
+worm		prepositional	черве́	červé	червя́х	červjáx	
+language		nominative	ре́чь	réčʹ	ре́чи	réči	
+language		genitive	ре́чи	réči	рече́й	rečéj	
+language		dative	ре́чи	réči	реча́м	rečám	
+language		accusative	ре́чь	réčʹ	ре́чи	réči	
+language		instrumental	ре́чью	réčʹju	реча́ми	rečámi	
+language		prepositional	ре́чи	réči	реча́х	rečáx	
+city		nominative	го́род	górod	города́△	gorodá△	
+city		genitive	го́рода	góroda	городо́в	gorodóv	
+city		dative	го́роду	górodu	города́м	gorodám	
+city		accusative	го́род	górod	города́△	gorodá△	
+city		instrumental	го́родом	górodom	города́ми	gorodámi	
+city		prepositional	го́роде	górode	города́х	gorodáx	
+city		locative	городу́*	gorodú*			
+town		nominative	посёлок	posjólok	посёлки	posjólki	
+town		genitive	посёлка	posjólka	посёлков	posjólkov	
+town		dative	посёлку	posjólku	посёлкам	posjólkam	
+town		accusative	посёлок	posjólok	посёлки	posjólki	
+town		instrumental	посёлком	posjólkom	посёлками	posjólkami	
+town		prepositional	посёлке	posjólke	посёлках	posjólkax	
+river		nominative	река́	reká	ре́ки	réki	
+river		genitive	реки́	rekí	ре́к	rék	
+river		dative	реке́	reké	ре́кам, река́м*, 	rékam, rekám*	
+river		accusative	ре́ку, реку́*, 	réku, rekú*	ре́ки	réki	
+river		instrumental	реко́й, реко́ю, u	rekój, rekóju	ре́ками, река́ми*, 	rékami, rekámi*	
+river		prepositional	реке́	reké	ре́ках, река́х*, 	rékax, rekáx*	
+summer		nominative	ле́то	léto	лета́	letá	
+summer		genitive	ле́та	léta	ле́т	lét	
+summer		dative	ле́ту	létu	лета́м	letám	
+summer		accusative	ле́то	léto	лета́	letá	
+summer		instrumental	ле́том	létom	лета́ми	letámi	
+summer		prepositional	ле́те	léte	лета́х	letáx	
+spring		nominative	весна́	vesná	вёсны	vjósny	
+spring		genitive	весны́	vesný	вёсен	vjósen	
+spring		dative	весне́	vesné	вёснам	vjósnam	
+spring		accusative	весну́	vesnú	вёсны	vjósny	
+spring		instrumental	весно́й, весно́ю, u	vesnój, vesnóju	вёснами	vjósnami	
+spring		prepositional	весне́	vesné	вёснах	vjósnax	
+autumn		nominative	о́сень	ósenʹ	о́сени	óseni	
+autumn		genitive	о́сени	óseni	о́сеней	ósenej	
+autumn		dative	о́сени	óseni	о́сеням	ósenjam	
+autumn		accusative	о́сень	ósenʹ	о́сени	óseni	
+autumn		instrumental	о́сенью	ósenʹju	о́сенями	ósenjami	
+autumn		prepositional	о́сени	óseni	о́сенях	ósenjax	
+winter		nominative	зима́	zimá	зи́мы	zímy	
+winter		genitive	зимы́	zimý	зи́м	zím	
+winter		dative	зиме́	zimé	зи́мам	zímam	
+winter		accusative	зи́му	zímu	зи́мы	zímy	
+winter		instrumental	зимо́й, зимо́ю, u	zimój, zimóju	зи́мами	zímami	
+winter		prepositional	зиме́	zimé	зи́мах	zímax	
+year		nominative	го́д	gód	го́ды, года́△, лета́△, , 	gódy, godá△, letá△	
+year		genitive	го́да	góda	годо́в, ле́т△, 	godóv, lét△	
+year		dative	го́ду	gódu	года́м, лета́м△, 	godám, letám△	
+year		accusative	го́д	gód	го́ды, года́△, лета́△, , 	gódy, godá△, letá△	
+year		instrumental	го́дом	gódom	года́ми, лета́ми△, 	godámi, letámi△	
+year		prepositional	го́де	góde	года́х, лета́х△, 	godáx, letáx△	
+year	#	partitive	го́ду	gódu			
+year		locative	в году́	v godú			
+day		nominative	де́нь	dénʹ	дни́	dní	
+day		genitive	дня́	dnjá	дне́й	dnéj	
+day		dative	дню́	dnjú	дня́м	dnjám	
+day		accusative	де́нь	dénʹ	дни́	dní	
+day		instrumental	днём	dnjóm	дня́ми	dnjámi	
+day		prepositional	дне́	dné	дня́х	dnjáx	
+day		locative	дню́	dnjú			
+moon		nominative	луна́	luná	лу́ны	lúny	
+moon		genitive	луны́	luný	лу́н	lún	
+moon		dative	луне́	luné	лу́нам	lúnam	
+moon		accusative	луну́	lunú	лу́ны	lúny	
+moon		instrumental	луно́й, луно́ю, u	lunój, lunóju	лу́нами	lúnami	
+moon		prepositional	луне́	luné	лу́нах	lúnax	
+sun		nominative	со́лнце	sólnce	со́лнца	sólnca	
+sun		genitive	со́лнца	sólnca	со́лнц	sólnc	
+sun		dative	со́лнцу	sólncu	со́лнцам	sólncam	
+sun		accusative	со́лнце	sólnce	со́лнца	sólnca	
+sun		instrumental	со́лнцем	sólncem	со́лнцами	sólncami	
+sun		prepositional	со́лнце	sólnce	со́лнцах	sólncax	
+planet		nominative	плане́та	planéta	плане́ты	planéty	
+planet		genitive	плане́ты	planéty	плане́т	planét	
+planet		dative	плане́те	planéte	плане́там	planétam	
+planet		accusative	плане́ту	planétu	плане́ты	planéty	
+planet		instrumental	плане́той, плане́тою, u	planétoj, planétoju	плане́тами	planétami	
+planet		prepositional	плане́те	planéte	плане́тах	planétax	
+star		nominative	звезда́	zvezdá	звёзды	zvjózdy	
+star		genitive	звезды́	zvezdý	звёзд	zvjózd	
+star		dative	звезде́	zvezdé	звёздам	zvjózdam	
+star		accusative	звезду́	zvezdú	звёзды	zvjózdy	
+star		instrumental	звездо́й, звездо́ю, u	zvezdój, zvezdóju	звёздами	zvjózdami	
+star		prepositional	звезде́	zvezdé	звёздах	zvjózdax	
+human		nominative	челове́к	čelovék	лю́ди△, челове́ки*, 	ljúdi△, čelovéki*	
+human		genitive	челове́ка	čelovéka	люде́й△, челове́к△*, челове́ков*, , 	ljudéj△, čelovék△*, čelovékov*	
+human		dative	челове́ку	čelovéku	лю́дям△, челове́кам*, 	ljúdjam△, čelovékam*	
+human		accusative	челове́ка	čelovéka	люде́й△, челове́ков△*, 	ljudéj△, čelovékov△*	
+human		instrumental	челове́ком	čelovékom	людьми́△, челове́ками*, 	ljudʹmí△, čelovékami*	
+human		prepositional	челове́ке	čelovéke	лю́дях△, челове́ках*, 	ljúdjax△, čelovékax*	
+human		vocative	челове́че*	čelovéče*			
+mother		nominative	ма́ма	máma	ма́мы	mámy	
+mother		genitive	ма́мы	mámy	ма́м	mám	
+mother		dative	ма́ме	máme	ма́мам	mámam	
+mother	animate	accusative	ма́му	mámu	ма́м	mám	
+mother	inanimate 	accusative	ма́му	mámu	ма́мы	mámy	
+mother		instrumental	ма́мой, ма́мою, u	mámoj, mámoju	ма́мами	mámami	
+mother		prepositional	ма́ме	máme	ма́мах	mámax	
+mother		vocative	ма́м*	mám*			
+father		nominative	па́па	pápa	па́пы	pápy	
+father		genitive	па́пы	pápy	па́п	páp	
+father		dative	па́пе	pápe	па́пам	pápam	
+father	animate	accusative	па́пу	pápu	па́п	páp	
+father	inanimate 	accusative	па́пу	pápu	па́пы	pápy	
+father		instrumental	па́пой, па́пою, u	pápoj, pápoju	па́пами	pápami	
+father		prepositional	па́пе	pápe	па́пах	pápax	
+father		vocative	па́п*	páp*			
+sister		nominative	сестра́	sestrá	сёстры	sjóstry	
+sister		genitive	сестры́	sestrý	сестёр△	sestjór△	
+sister		dative	сестре́	sestré	сёстрам	sjóstram	
+sister		accusative	сестру́	sestrú	сестёр△	sestjór△	
+sister		instrumental	сестро́й, сестро́ю, u	sestrój, sestróju	сёстрами	sjóstrami	
+sister		prepositional	сестре́	sestré	сёстрах	sjóstrax	
+sister		vocative	сестра́	sestrá	сёстры	sjóstry	
+grandmother		nominative	ба́ба	bába	ба́бы	báby	
+grandmother		genitive	ба́бы	báby	ба́б	báb	
+grandmother		dative	ба́бе	bábe	ба́бам	bábam	
+grandmother	animate	accusative	ба́бу	bábu	ба́б	báb	
+grandmother	inanimate 	accusative	ба́бу	bábu	ба́бы	báby	
+grandmother		instrumental	ба́бой, ба́бою, u	báboj, báboju	ба́бами	bábami	
+grandmother		prepositional	ба́бе	bábe	ба́бах	bábax	
+grandmother		vocative	ба́б	báb			
+grandfather		nominative	де́д	déd	де́ды	dédy	
+grandfather		genitive	де́да	déda	де́дов	dédov	
+grandfather		dative	де́ду	dédu	де́дам	dédam	
+grandfather		accusative	де́да	déda	де́дов	dédov	
+grandfather		instrumental	де́дом	dédom	де́дами	dédami	
+grandfather		prepositional	де́де	déde	де́дах	dédax	
+grandfather		vocative	де́да*	déda*			
+north		nominative	се́вер	séver	севера́△, се́веры, 	severá△, sévery	
+north		genitive	се́вера	sévera	северо́в, се́веров, 	severóv, séverov	
+north		dative	се́веру	séveru	севера́м, се́верам, 	severám, séveram	
+north		accusative	се́вер	séver	севера́△, се́веры, 	severá△, sévery	
+north		instrumental	се́вером	séverom	севера́ми, се́верами, 	severámi, séverami	
+north		prepositional	се́вере	sévere	севера́х, се́верах, 	severáx, séverax	
+south		nominative	ю́г	júg	юга́△	jugá△	
+south		genitive	ю́га	júga	юго́в	jugóv	
+south		dative	ю́гу	júgu	юга́м	jugám	
+south		accusative	ю́г	júg	юга́△	jugá△	
+south		instrumental	ю́гом	júgom	юга́ми	jugámi	
+south		prepositional	ю́ге	júge	юга́х	jugáx	
+east		nominative	восто́к	vostók	восто́к	vostók	
+east		genitive	восто́ка	vostóka	восто́ка	vostóka	
+east		dative	восто́ку	vostóku	восто́ку	vostóku	
+east		accusative	восто́к	vostók	восто́к	vostók	
+east		instrumental	восто́ком	vostókom	восто́ком	vostókom	
+east		prepositional	восто́ке	vostóke 	восто́ке	vostóke 	
+west		nominative	за́пад	západ	за́пады	západy	
+west		genitive	за́пада	západa	за́падов	západov	
+west		dative	за́паду	západu	за́падам	západam	
+west		accusative	за́пад	západ	за́пады	západy	
+west		instrumental	за́падом	západom	за́падами	západami	
+west		prepositional	за́паде	západe	за́падах	západax	
+bee		nominative	пчела́	pčelá	пчёлы	pčóly	
+bee		genitive	пчелы́	pčelý	пчёл	pčól	
+bee		dative	пчеле́	pčelé	пчёлам	pčólam	
+bee		accusative	пчелу́	pčelú	пчёл	pčól	
+bee		instrumental	пчело́й, пчело́ю, u	pčelój, pčelóju	пчёлами	pčólami	
+bee		prepositional	пчеле́	pčelé	пчёлах	pčólax	
+shirt		nominative	руба́шка	rubáška	руба́шки	rubáški	
+shirt		genitive	руба́шки	rubáški	руба́шек	rubášek	
+shirt		dative	руба́шке	rubáške	руба́шкам	rubáškam	
+shirt		accusative	руба́шку	rubášku	руба́шки	rubáški	
+shirt		instrumental	руба́шкой, руба́шкою, u	rubáškoj, rubáškoju	руба́шками	rubáškami	
+shirt		prepositional	руба́шке	rubáške	руба́шках	rubáškax	
+present		nominative	пода́рок	podárok	пода́рки	podárki	
+present		genitive	пода́рка	podárka	пода́рков	podárkov	
+present		dative	пода́рку	podárku	пода́ркам	podárkam	
+present		accusative	пода́рок	podárok	пода́рки	podárki	
+present		instrumental	пода́рком	podárkom	пода́рками	podárkami	
+present		prepositional	пода́рке	podárke	пода́рках	podárkax	
+king		nominative	коро́ль	korólʹ	короли́	korolí	
+king		genitive	короля́	koroljá	короле́й	koroléj	
+king		dative	королю́	koroljú	короля́м	koroljám	
+king		accusative	короля́	koroljá	короле́й	koroléj	
+king		instrumental	королём	koroljóm	короля́ми	koroljámi	
+king		prepositional	короле́	korolé	короля́х	koroljáx	
+maternal-grandmother		nominative	ба́бушка	bábuška	ба́бушки	bábuški	
+maternal-grandmother		genitive	ба́бушки	bábuški	ба́бушек	bábušek	
+maternal-grandmother		dative	ба́бушке	bábuške	ба́бушкам	bábuškam	
+maternal-grandmother		accusative	ба́бушку	bábušku	ба́бушек	bábušek	
+maternal-grandmother		instrumental	ба́бушкой, ба́бушкою, u	bábuškoj, bábuškoju	ба́бушками	bábuškami	
+maternal-grandmother		prepositional	ба́бушке	bábuške	ба́бушках	bábuškax	
+night		nominative	но́чь	nóčʹ	но́чи	nóči	
+night		genitive	но́чи	nóči	ноче́й	nočéj	
+night		dative	но́чи	nóči	ноча́м	nočám	
+night		accusative	но́чь	nóčʹ	но́чи	nóči	
+night		instrumental	но́чью	nóčʹju	ноча́ми	nočámi	
+night		prepositional	но́чи	nóči	ноча́х	nočáx	
+night		locative	ночи́	nočí			
+paternal-grandmother		nominative	ба́бушка	bábuška	ба́бушки	bábuški	
+paternal-grandmother		genitive	ба́бушки	bábuški	ба́бушек	bábušek	
+paternal-grandmother		dative	ба́бушке	bábuške	ба́бушкам	bábuškam	
+paternal-grandmother		accusative	ба́бушку	bábušku	ба́бушек	bábušek	
+paternal-grandmother		instrumental	ба́бушкой, ба́бушкою, u	bábuškoj, bábuškoju	ба́бушками	bábuškami	
+paternal-grandmother		prepositional	ба́бушке	bábuške	ба́бушках	bábuškax	

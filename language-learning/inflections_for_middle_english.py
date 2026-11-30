@@ -81,9 +81,9 @@ foreign_language = Language(
                         tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/conjugations.tsv')),
                 ])),
             UniformDictLookup([
-                (r'(\w+)nde',  'send',   'se'),    # weak, -te
-                (r'(\w+)de',   'feed',   'fe'),    # weak, -de
-                (r'(\w+)e',    'joke',   'gam'),   # weak, -ed
+                (r'(\w+)nden',  'send',   'se'),    # weak, -te
+                (r'(\w+)den',   'feed',   'fe'),    # weak, -de
+                (r'(\w+)en',    'joke',   'gam'),   # weak, -ed
             ])),
         RegularInflectionFallbackLookup('noun',
             noun_lemma_population.index(
