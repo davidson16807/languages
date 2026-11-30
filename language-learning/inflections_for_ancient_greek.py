@@ -466,7 +466,7 @@ gender_agreement_traversal = parse.tokenpath(
     neuter     animal
     ''')
 
-gender_noun_whitelist = (
+noun_gender_lookup = (
     noun_gender_population.index(
         noun_gender_annotation.annotate(
             tsv_parsing.rows('data/inflection/indo-european/greek/attic/genders.tsv')))
@@ -643,10 +643,9 @@ write('flashcards/ancient-greek/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            (((declension_noun_traversal * axis['number'] * axis['noun'])
+            noun_gender_lookup(
+                (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
-                * axis['gender'])
-                & gender_noun_whitelist
         ),
         tag_templates ={
             'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
