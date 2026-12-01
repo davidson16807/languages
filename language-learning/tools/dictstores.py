@@ -411,6 +411,21 @@ class DictLookup:
              for inpoint in inpath
              if inpoint in self])
         return composition
+    def __and__(self, other):
+        '''
+        Return the intersection of `self` with a `DictSet`s whose keys are disjoint with those of `self`.
+        '''
+        assert type(other) in {DictSet, DictSpace}
+        name = f'({self.name}) & ({other.name})'
+        result = DicSpace(name,
+            self.indexing,
+            content = {
+                tuplekey : value
+                for (tuplekey, value) in self.content.items()
+                if {**self.indexing.dictkey(tuplekey), **value} in other
+            })
+        if result.empty(): raise ValueError(f'Empty DicSpace: {name}')
+        return result
     def __contains__(self, dictkey):
         assert type(dictkey) in {tuple, str, dict}
         if type(dictkey) in {tuple,str}:
