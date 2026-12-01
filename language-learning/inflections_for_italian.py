@@ -127,7 +127,7 @@ foreign_language = Language(
 
 foreign_termaxis_to_terms = {
     **termaxis_to_terms,
-    **parse_any.termaxis_to_terms('''
+    **parse_any.terms_from_termaxis('''
         gender :  masculine feminine
         number :  singular plural
         formality: informal formal
@@ -141,14 +141,14 @@ foreign_termaxis_to_terms = {
         subjectivity: subject addressee direct-object adnominal indirect-object adverbial adnominal
         degree :  positive comparative superlative
     '''),
-    **parse_any.token_to_tokens('''
+    **parse_any.tokens_from_token('''
         adjective: good bad big small high low
         verb : work see hear
         noun : man woman
     '''),
 }
 
-foreign_term_to_termaxis = dict_bundles.bundle_to_map(foreign_termaxis_to_terms)
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
 
 parse = TermParsing(foreign_term_to_termaxis)
 
@@ -314,7 +314,7 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
+dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -415,8 +415,8 @@ write('flashcards/romance/italian/finite-conjugation.html',
             * conjugation_traversal
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
+            'test'    : parse.term_from_termaxis('personal associated agent subject'),
+            'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
         },
     ))
 
@@ -435,8 +435,8 @@ write('flashcards/romance/italian/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal definite'),
         },
     ))
 
@@ -452,8 +452,8 @@ write('flashcards/romance/italian/pronoun-declension.html',
             - subjectivity_nounform_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term(''),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
         },
     ))
 
@@ -473,8 +473,8 @@ write('flashcards/romance/italian/adjective-agreement.html',
             & agreement_roles) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -496,8 +496,8 @@ write('flashcards/romance/italian/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal-possessive adefinite'),
         },
     ))
 

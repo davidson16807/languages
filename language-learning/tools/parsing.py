@@ -40,12 +40,12 @@ class TokenParsing:
             for row in rows
             if row.strip()]
         return tokenpoints
-    def token_to_text(self, string):
+    def text_from_token(self, string):
         return {
             key: ' '.join(tokens)
-            for (key,tokens) in self.token_to_tokens(string).items()
+            for (key,tokens) in self.tokens_from_token(string).items()
         }
-    def token_to_tokens(self, string):
+    def tokens_from_token(self, string):
         def itemtoken(item):
             tokens = [token.strip() for token in item.split()]
             return [token for token in tokens if token]
@@ -72,10 +72,10 @@ class TokenParsing:
     def tokenmask(self, name, header, body):
         return DictSet   (name, self.tokenindexing(header), self.tokenpoints(body))
     def tokenspace(self, name, header, body):
-        return DictSpace (name, self.tokenindexing(header), self.token_to_tokens(body))
-    def tokenpoint_to_token(self, name, header, body=''):
+        return DictSpace (name, self.tokenindexing(header), self.tokens_from_token(body))
+    def token_from_tokenpoint(self, name, header, body=''):
         assert not body, "support for `body` parameter is not currently implemented"
-        return DictLookup(name, self.tokenindexing(header), self.token_to_text(body))
+        return DictLookup(name, self.tokenindexing(header), self.text_from_token(body))
 
 
 class TermParsing(TokenParsing):
@@ -143,10 +143,10 @@ class TermParsing(TokenParsing):
                         *[str(dupe) for dupe in dupes]
                     ]))
         return tokenpoints
-    def termaxis_to_term(self, string):
+    def term_from_termaxis(self, string):
         delimeter = '\n' if '\n' in string else ','
         if ':' in string:
-            result = self.token_to_text(string)
+            result = self.text_from_token(string)
             invalid = {token
                 for token in result.keys()
                 if token not in self._termaxes}
@@ -160,7 +160,7 @@ class TermParsing(TokenParsing):
             '''
             term_to_termaxis guarantees that to each term there is a known termaxis
             since termaxis is completely determined by term, 
-            termaxis_to_term() is uniquely determined by a list of terms
+            term_from_termaxis() is uniquely determined by a list of terms
             '''
             items = [[self._term_to_termaxis[term], term]
                 for term in self.terms(string)]
@@ -169,9 +169,9 @@ class TermParsing(TokenParsing):
             assert not dupes, f'The following keys have duplicate entries: {dupes}'
             return {item[0]: item[1]
                 for item in items}
-    def termaxis_to_terms(self, string):
+    def terms_from_termaxis(self, string):
         if ':' in string:
-            result = self.token_to_tokens(string)
+            result = self.tokens_from_token(string)
             invalid = {key
                 for key in result.keys()
                 if key not in self._termaxes}
@@ -199,8 +199,8 @@ class TermParsing(TokenParsing):
     def termmask(self, name, header, body):
         return DictSet   (name, self.termindexing(header), self.termpoints(body))
     def termspace(self, name, header, body):
-        return DictSpace (name, self.termindexing(header), self.termaxis_to_terms(body))
-    def termpoint_to_token(self, name, header, body=''):
+        return DictSpace (name, self.termindexing(header), self.terms_from_termaxis(body))
+    def token_from_termpoint(self, name, header, body=''):
         assert not body, "support for `body` parameter is not currently implemented"
         return DictLookup(name, self.termindexing(header), {})
 

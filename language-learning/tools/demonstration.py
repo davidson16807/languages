@@ -20,8 +20,8 @@ def TextDemonstration(
                 semes = {
                     label:{
                         **tags, 
-                        **label_editing.termaxis_to_term(
-                            label_filtering.termaxis_to_term(tags, label),
+                        **label_editing.term_from_termaxis(
+                            label_filtering.term_from_termaxis(tags, label),
                             strip=label),
                         **(tag_templates[label]  if label in tag_templates else {})}
                     for label in 'test dummy speaker participle'.split()
@@ -89,8 +89,8 @@ def EmojiDemonstration(
                     possessed = noun({**tags, 'noun-form':'lexical'}, tag_templates)
                     possessor = noun({
                             'noun-form': 'personal',
-                            **label_editing.termaxis_to_term(
-                                label_filtering.termaxis_to_term(tags, 'possessor'),
+                            **label_editing.term_from_termaxis(
+                                label_filtering.term_from_termaxis(tags, 'possessor'),
                                 strip='possessor'),
                             'script': 'emoji',
                         }, tag_templates)
@@ -119,8 +119,8 @@ def EmojiDemonstration(
                 return template
             def scene(clause_tags, tag_templates):
                 dummy_tags = {
-                    **label_editing.termaxis_to_term(
-                        label_filtering.termaxis_to_term(clause_tags, 'dummy'),
+                    **label_editing.term_from_termaxis(
+                        label_filtering.term_from_termaxis(clause_tags, 'dummy'),
                         strip='dummy'),
                     **tag_templates['dummy'], 
                     'script': 'emoji'
@@ -134,7 +134,7 @@ def EmojiDemonstration(
                     **{tagaxis: clause_tags[tagaxis]
                        for tagaxis in clause_tags.keys()
                        if tagaxis != 'verb' or is_actor_test},
-                    **label_filtering.termaxis_to_term(clause_tags, 'possessor'),
+                    **label_filtering.term_from_termaxis(clause_tags, 'possessor'),
                     **tag_templates['test'], 
                     'script': 'emoji'
                 }

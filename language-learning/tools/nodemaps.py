@@ -453,11 +453,11 @@ class ListTools:
         def _map(machine, tree, memory):
             return []
         return _map
-    def memory_to_preprocess(lookup):
+    def preprocess_from_memory(lookup):
         def _map(self, machine, tree, memory):
             return [*lookup[memory], tree[0], *machine.map(tree[1:], memory)]
         return _map
-    def memory_to_postprocess(lookup):
+    def postprocess_from_memory(lookup):
         def _map(self, machine, tree, memory):
             return [tree[0], *lookup[memory], *machine.map(tree[1:], memory)]
         return _map

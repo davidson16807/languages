@@ -128,7 +128,7 @@ foreign_language = Language(
 
 foreign_termaxis_to_terms = {
     **termaxis_to_terms,
-    **parse_any.termaxis_to_terms('''
+    **parse_any.terms_from_termaxis('''
         gender :  masculine feminine neuter
         number :  singular plural
         motion :  approached acquired associated departed leveraged surpassed
@@ -140,14 +140,14 @@ foreign_termaxis_to_terms = {
         subjectivity: subject addressee direct-object indirect-object adverbial adnominal
         degree :  positive comparative superlative
     '''),
-    **parse_any.token_to_tokens('''
+    **parse_any.tokens_from_token('''
         adjective:tall holy poor mean old nimble swift jovial
         verb   :  be be-able want become go carry eat love advise capture hear
         noun   :  man day hand night thing name son war air boy animal star tower horn sailor foundation echo phenomenon vine myth atom nymph comet 
     '''),
 }
 
-foreign_term_to_termaxis = dict_bundles.bundle_to_map(foreign_termaxis_to_terms)
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
 
 parse = TermParsing(foreign_term_to_termaxis)
 
@@ -398,7 +398,7 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
+dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -514,9 +514,9 @@ write('flashcards/romance/latin/nonfinite-conjugation.html',
               - constant['imperative'])
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
-            'speaker' : parse.termaxis_to_term('personal associated agent subject 1 singular masculine sapient man familiar present simple active atelic indicative'),
+            'test'    : parse.term_from_termaxis('personal associated agent subject'),
+            'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
+            'speaker' : parse.term_from_termaxis('personal associated agent subject 1 singular masculine sapient man familiar present simple active atelic indicative'),
         },
     ))
 
@@ -531,8 +531,8 @@ write('flashcards/romance/latin/finite-conjugation.html',
             * conjugation_traversal
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
+            'test'    : parse.term_from_termaxis('personal associated agent subject'),
+            'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
         },
     ))
 
@@ -552,9 +552,9 @@ write('flashcards/romance/latin/participle-declension.html',
               & constant['atelic'])
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'participle' : parse.termaxis_to_term('lexical definite participle subject'),
+            'test'    : parse.term_from_termaxis('lexical definite associated agent subject'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'participle' : parse.term_from_termaxis('lexical definite participle subject'),
         },
     ))
 
@@ -573,8 +573,8 @@ write('flashcards/romance/latin/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal definite'),
         },
     ))
 
@@ -590,8 +590,8 @@ write('flashcards/romance/latin/lexical-noun-declension.html',
                 & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -608,8 +608,8 @@ write('flashcards/romance/latin/pronoun-declension.html',
             - subjectivity_person_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term(''),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
         },
     ))
 
@@ -625,8 +625,8 @@ write('flashcards/romance/latin/correlative-declension.html',
             - subjectivity_person_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term(''),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
         },
     ))
 
@@ -645,8 +645,8 @@ write('flashcards/romance/latin/adjective-agreement.html',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -668,8 +668,8 @@ write('flashcards/romance/latin/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal-possessive adefinite'),
         },
     ))
 

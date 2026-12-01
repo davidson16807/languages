@@ -108,7 +108,7 @@ foreign_language = Language(
 
 foreign_termaxis_to_terms = {
     **termaxis_to_terms,
-    **parse_any.termaxis_to_terms('''
+    **parse_any.terms_from_termaxis('''
         gender :  masculine feminine neuter
         number :  singular dual plural
         motion :  approached acquired associated departed leveraged surpassed
@@ -119,7 +119,7 @@ foreign_termaxis_to_terms = {
         role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
         subjectivity: subject addressee direct-object adnominal indirect-object adverbial
     '''),
-    **parse_any.token_to_tokens('''
+    **parse_any.tokens_from_token('''
         verb : release be go
         noun : young-man soldier polity village person street gift 
          circumnavigation bone hero fish oak city axe town 
@@ -133,7 +133,7 @@ foreign_termaxis_to_terms = {
     '''),
 }
 
-foreign_term_to_termaxis = dict_bundles.bundle_to_map(foreign_termaxis_to_terms)
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
 
 parse = TermParsing(foreign_term_to_termaxis)
 
@@ -484,7 +484,7 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
+dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -602,8 +602,8 @@ write('flashcards/ancient-greek/finite-conjugation.html',
             * conjugation_traversal
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
+            'test'    : parse.term_from_termaxis('personal associated agent subject'),
+            'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
         },
     ))
 
@@ -645,8 +645,8 @@ write('flashcards/ancient-greek/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal definite'),
         },
     ))
 
@@ -662,8 +662,8 @@ write('flashcards/ancient-greek/lexical-noun-declension.html',
                 & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -679,8 +679,8 @@ write('flashcards/ancient-greek/pronoun-declension.html',
             & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term(''),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
         },
     ))
 
@@ -721,8 +721,8 @@ write('flashcards/ancient-greek/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal-possessive adefinite'),
         },
     ))
 

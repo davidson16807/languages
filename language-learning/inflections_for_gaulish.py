@@ -143,7 +143,7 @@ foreign_language = Language(
 
 foreign_termaxis_to_terms = {
     **termaxis_to_terms,
-    **parse_any.termaxis_to_terms('''
+    **parse_any.terms_from_termaxis('''
         gender :  masculine feminine neuter
         number :  singular dual plural
         motion :  approached acquired associated departed leveraged surpassed
@@ -155,14 +155,14 @@ foreign_termaxis_to_terms = {
         subjectivity: subject addressee direct-object adnominal indirect-object adverbial
         degree :  positive equative comparative superlative
     '''),
-    **parse_any.token_to_tokens('''
+    **parse_any.tokens_from_token('''
         verb : swim read strike see walk agree buy create go be lay-down load 
         noun : man tree rock woman deer victory animal lake dog name sky friend tooth king mother
         adjective: bad good big doomed
     '''),
 }
 
-foreign_term_to_termaxis = dict_bundles.bundle_to_map(foreign_termaxis_to_terms)
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
 
 parse = TermParsing(foreign_term_to_termaxis)
 
@@ -294,7 +294,7 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
+dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -413,8 +413,8 @@ write('flashcards/gaulish/finite-conjugation.html',
             * conjugation_traversal
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
+            'test'    : parse.term_from_termaxis('personal associated agent subject'),
+            'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
         },
     ))
 
@@ -456,8 +456,8 @@ write('flashcards/gaulish/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal definite'),
         },
     ))
 
@@ -473,8 +473,8 @@ write('flashcards/gaulish/lexical-noun-declension.html',
                 & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -491,8 +491,8 @@ write('flashcards/gaulish/pronoun-declension.html',
             - subjectivity_nounform_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term(''),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
         },
     ))
 
@@ -511,8 +511,8 @@ write('flashcards/gaulish/adjective-agreement.html',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('lexical definite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
 
@@ -534,8 +534,8 @@ write('flashcards/gaulish/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal-possessive adefinite'),
         },
     ))
 

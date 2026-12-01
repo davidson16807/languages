@@ -10,14 +10,14 @@ class EnglishIpaInflection:
 		return not self.is_maybe_plural(text)
 	def is_maybe_possessive(self, text):
 		return self.is_maybe_plural(text)
-	def plural_to_singular(self, plural_ipa):
+	def singular_from_plural(self, plural_ipa):
 		return re.sub(f'[ieɘə]?[sz]\\b', '', plural_ipa)
-	def singular_to_plural(self, singular_ipa):
+	def plural_from_singular(self, singular_ipa):
 		return f'{singular_ipa}z' if singular_ipa[-1] in 'bvdðgmnrl' else f'{singular_ipa}s'
-	def possessive_to_root(self, possessive_ipa):
+	def root_from_possessive(self, possessive_ipa):
 		return re.sub(f'[ieɘə]?[sz]\\b', '', possessive_ipa)
-	def root_to_possessive(self, root_ipa):
-		return self.singular_to_plural(root_ipa)
+	def possessive_from_root(self, root_ipa):
+		return self.plural_from_singular(root_ipa)
 
 
 class EnglishTextInflection:
@@ -29,11 +29,11 @@ class EnglishTextInflection:
 		return not self.is_maybe_plural(text)
 	def is_maybe_possessive(self, text):
 		return "'" in text
-	def plural_to_singular(self, plural_ipa):
+	def singular_from_plural(self, plural_ipa):
 		return inflection.singularize(plural_ipa)
-	def singular_to_plural(self, singular_ipa):
+	def plural_from_singular(self, singular_ipa):
 		return inflection.pluralize(singular_ipa)
-	def possessive_to_root(self, posessive_ipa):
+	def root_from_possessive(self, posessive_ipa):
 		return posessive_ipa.split("'")[0]
 
 
@@ -57,13 +57,13 @@ class LanguageIpaReference:
 	def pronounce(self, word):
 		lower_case = word.lower()
 		stripped = lower_case.strip("'")
-		singular = self.text_inflection.plural_to_singular(word)
+		singular = self.text_inflection.singular_from_plural(word)
 		return (list(self.ipa_lookup[lower_case])[0] if lower_case in self.ipa_lookup
 			else f"'{self.pronounce(stripped) or ''}" if lower_case.startswith("'") and lower_case.endswith("'")
 			else f"'{self.pronounce(stripped) or ''}" if lower_case.startswith("'")
 			else f"{self.pronounce(stripped) or ''}'" if lower_case.endswith("'")
-			else self.ipa_inflection.singular_to_plural(list(self.ipa_lookup[singular])[0]) 
+			else self.ipa_inflection.plural_from_singular(list(self.ipa_lookup[singular])[0]) 
 				if singular in self.ipa_lookup
-			else self.ipa_inflection.root_to_possessive(self.pronounce(self.text_inflection.possessive_to_root(stripped)) or '') 
+			else self.ipa_inflection.possessive_from_root(self.pronounce(self.text_inflection.root_from_possessive(stripped)) or '') 
 				if self.text_inflection.is_maybe_possessive(stripped)
 			else None)

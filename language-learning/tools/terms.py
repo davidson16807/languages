@@ -284,10 +284,10 @@ tagaxis_to_tags = {
     'verb-form':  'finite infinitive participle gerundive gerund adverbial supine group'.split(),
 }
 
-tag_to_tagaxis = dict_bundles.bundle_to_map(tagaxis_to_tags)
-episemes_to_case_episemaxis = dict_bundles.bundle_to_map(case_episemaxis_to_episemes)
-episemes_to_mood_episemaxis = dict_bundles.bundle_to_map(mood_episemaxis_to_episemes)
-episemes_to_aspect_episemaxis = dict_bundles.bundle_to_map(aspect_episemaxis_to_episemes)
+tag_to_tagaxis = dict_bundles.map_from_bundle(tagaxis_to_tags)
+episemes_to_case_episemaxis = dict_bundles.map_from_bundle(case_episemaxis_to_episemes)
+episemes_to_mood_episemaxis = dict_bundles.map_from_bundle(mood_episemaxis_to_episemes)
+episemes_to_aspect_episemaxis = dict_bundles.map_from_bundle(aspect_episemaxis_to_episemes)
 
 termaxis_to_terms = {
     **tagaxis_to_tags,
@@ -296,7 +296,7 @@ termaxis_to_terms = {
     **aspect_episemaxis_to_episemes,
 }
 
-term_to_termaxis = dict_bundles.bundle_to_map(termaxis_to_terms)
+term_to_termaxis = dict_bundles.map_from_bundle(termaxis_to_terms)
 parse_any = TermParsing(term_to_termaxis)
 
 verbial_declension_hashing = parse_any.tokenindexing('verb voice number gender case script')
@@ -373,19 +373,19 @@ declension_template_lookups = DictLookup(
     'declension',
     DictKeyIndexing('noun-form'), 
     {
-        'lexical': parse_any.tokenpoint_to_token('lexical', 
+        'lexical': parse_any.token_from_tokenpoint('lexical', 
             'noun number gender animacy definiteness partitivity degree strength case script', ''),
-        'personal': parse_any.termpoint_to_token('personal', 
+        'personal': parse_any.token_from_termpoint('personal', 
             'person number gender clusivity formality case clitic script', ''),
-        'lexical-possessive': parse_any.tokenpoint_to_token('lexical-possessive', 
+        'lexical-possessive': parse_any.token_from_tokenpoint('lexical-possessive', 
             'possessor-noun possessor-number number gender case clitic script', ''),
-        'personal-possessive': parse_any.termpoint_to_token('personal-possessive', 
+        'personal-possessive': parse_any.token_from_termpoint('personal-possessive', 
             'possessor-person possessor-number possessor-gender possessor-clusivity possessor-formality number animacy gender case clitic script', ''),
-        'reflexive-possessive': parse_any.termpoint_to_token('reflexive-possessive', 
+        'reflexive-possessive': parse_any.token_from_termpoint('reflexive-possessive', 
             'possessor-number number gender case clitic script', ''),
-        'demonstrative': parse_any.termpoint_to_token('demonstrative', 
+        'demonstrative': parse_any.token_from_termpoint('demonstrative', 
             'distance number gender animacy partitivity case script', ''),
-        'quantifier': parse_any.termpoint_to_token('quantifier', 
+        'quantifier': parse_any.token_from_termpoint('quantifier', 
             'quantity number gender animacy partitivity case script', ''),
         'interrogative':      DictLookup('interrogative',      basic_pronoun_declension_hashing),
         # 'indefinite':         DictLookup('indefinite',         basic_pronoun_declension_hashing),
@@ -494,7 +494,7 @@ case_usage_dict = {
     'script':tagaxis_to_tags['script'],
 }
 case_usage_annotation = CellAnnotation('case', 
-    dict_bundles.bundle_to_map(case_usage_dict), {0:'column'}, {}, {})
+    dict_bundles.map_from_bundle(case_usage_dict), {0:'column'}, {}, {})
 case_usage_population = NestedLookupPopulation(
     DefaultDictLookup('case-usage', 
         DictTupleIndexing(
@@ -506,7 +506,7 @@ case_usage_population = NestedLookupPopulation(
     KeyEvaluation('case')
 )
 
-mood_usage_annotation = CellAnnotation('mood', dict_bundles.bundle_to_map(mood_episemaxis_to_episemes), {0:'column'}, {}, {}, debug=True)
+mood_usage_annotation = CellAnnotation('mood', dict_bundles.map_from_bundle(mood_episemaxis_to_episemes), {0:'column'}, {}, {}, debug=True)
 mood_usage_population = NestedLookupPopulation(
     DefaultDictLookup('mood-usage', 
         DictTupleIndexing(
@@ -518,7 +518,7 @@ mood_usage_population = NestedLookupPopulation(
     KeyEvaluation('mood')
 )
 
-aspect_usage_annotation = CellAnnotation('aspect', dict_bundles.bundle_to_map(aspect_episemaxis_to_episemes), {0:'column'}, {}, {})
+aspect_usage_annotation = CellAnnotation('aspect', dict_bundles.map_from_bundle(aspect_episemaxis_to_episemes), {0:'column'}, {}, {})
 aspect_usage_population = NestedLookupPopulation(
     DefaultDictLookup('aspect-usage', 
         DictTupleIndexing(
@@ -730,7 +730,7 @@ possessor_possession_whitelist = parse_any.tokenmask(
 ''')
 
 
-tag_defaults = parse_any.termaxis_to_term('''
+tag_defaults = parse_any.term_from_termaxis('''
     valency:      transitive
     subjectivity: direct-object
     
