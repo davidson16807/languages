@@ -52,6 +52,8 @@ class DictList:
         return self*DictSpace('fallback',
                         other.indexing - self.indexing,
                         other.key_to_values)
+    def override(self, other):
+        return other.fallback(self)
     def __add__(self, other):
         '''
         Return a `DictList` that contains the contents of `self` followed by `other`.
@@ -320,6 +322,12 @@ class DictLookup:
         self.name = name
         self.indexing = indexing
         self.content = content or {}
+    def __iter__(self):
+        return self.content.__iter__()
+    def __len__(self):
+        return self.content.__len__()
+    def empty(self):
+        return len(self.content) < 1
     def __str__(self):
         cell_width = 13
         return '\n'.join([
@@ -426,6 +434,21 @@ class DictLookup:
             })
         if result.empty(): raise ValueError(f'Empty DictLookup: {name}')
         return result
+    def __sub__(self, other):
+        '''
+        Return the intersection of `self` with a `DictSet`s whose keys are disjoint with those of `self`.
+        '''
+        assert type(other) in {DictSet, DictSpace}
+        name = f'({self.name}) & ({other.name})'
+        result = DictLookup(name,
+            self.indexing,
+            content = {
+                tuplekey : value
+                for (tuplekey, value) in self.content.items()
+                if {**self.indexing.dictkey(tuplekey), **value} not in other
+            })
+        if result.empty(): raise ValueError(f'Empty DictLookup: {name}')
+        return result
     def __contains__(self, dictkey):
         assert type(dictkey) in {tuple, str, dict}
         if type(dictkey) in {tuple,str}:
@@ -434,12 +457,6 @@ class DictLookup:
             # self.indexing.check(dictkey)
             tuplekeys = list(self.indexing.tuplekeys(dictkey))
             return len(tuplekeys) == 1 and tuplekeys[0] in self
-    def __iter__(self):
-        return self.content.__iter__()
-    def __len__(self):
-        return self.content.__len__()
-    def empty(self):
-        return len(self.content) < 1
 
 class DefaultDictLookup:
     '''
