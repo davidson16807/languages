@@ -159,7 +159,11 @@ foreign_demonstration = LanguageSpecificTextDemonstration(
     lambda tags, text: text,
     card_formatting.foreign_focus,
     [('∅',''), 
-     ('-',''),]
+     ('-',''),
+     (r"\b(il|lo|la) (?=[aeiouàèéìòùh])", "l'"),
+     (r"\bi (?=[aeiouàèéìòùh])", "gli "),
+     (r"\bil (?=s[^aeiouàèéìòù]|z|gn|pn|ps|x|y)", "lo "),
+     (r"\bi (?=s[^aeiouàèéìòù]|z|gn|pn|ps|x|y)", "gli "),]
 )
 
 emoji_demonstration = LanguageSpecificEmojiDemonstration(

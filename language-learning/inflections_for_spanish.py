@@ -166,10 +166,10 @@ foreign_demonstration = LanguageSpecificTextDemonstration(
     card_formatting.foreign_focus,
     [('∅',''), 
      ('-',''),
-     ('con mi','conmigo'),
-     ('con ti','contigo'),
-     ('de el','del'),
-     ('a el','al')]
+     (r'\bcon mi\b','conmigo'),
+     (r'\bcon ti\b','contigo'),
+     (r'\bde el\b','del'),
+     (r'\ba el\b','al')]
 )
 
 emoji_demonstration = LanguageSpecificEmojiDemonstration(

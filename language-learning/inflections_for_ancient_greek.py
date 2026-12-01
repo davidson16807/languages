@@ -139,11 +139,16 @@ parse = TermParsing(foreign_term_to_termaxis)
 
 # DEMONSTRATIONS #
 
+contractions = [
+    # ἐκ becomes ἐξ before vowels, which bear a breathing when initial
+    (r'\bἐκ (?=[αεηιουωᾰᾱῐῑῠῡ\u1f00-\u1f6f\u1f80-\u1faf])', 'ἐξ '),
+]
+
 foreign_demonstration = LanguageSpecificTextDemonstration(
     Orthography('greek', foreign_language),
     lambda tags, text: text,
     card_formatting.foreign_focus,
-    [('∅',''), ('-','')]
+    [('∅',''), ('-',''), *contractions]
 )
 
 transliteration = parse_any.tokenpoints('''
@@ -322,7 +327,7 @@ transliterated_demonstration = LanguageSpecificTextDemonstration(
     Orthography('greek', foreign_language),
     lambda tags, text: text,
     card_formatting.foreign_side_note,
-    transliteration
+    [*contractions, *transliteration]
 )
 
 emoji_demonstration = LanguageSpecificEmojiDemonstration(

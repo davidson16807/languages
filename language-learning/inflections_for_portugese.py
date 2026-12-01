@@ -179,10 +179,13 @@ foreign_demonstration = LanguageSpecificTextDemonstration(
     card_formatting.foreign_focus,
     [('∅',''), 
      ('-',''),
-     (' a o ',' ao '),
-     (' a os ',' aos '),
-     (' a a ',' à '),
-     (' a as ',' às '),]
+     (r'\ba (os?)\b', r'a\1'),
+     (r'\ba a(s?)\b', r'à\1'),
+     (r'\bde (os?|as?)\b', r'd\1'),
+     (r'\bem (os?|as?)\b', r'n\1'),
+     (r'\bpor (os?|as?)\b', r'pel\1'),
+     (r'\bde (el[ea]s?)\b', r'd\1'),
+     (r'\bem (el[ea]s?)\b', r'n\1'),]
 )
 
 emoji_demonstration = LanguageSpecificEmojiDemonstration(

@@ -1,3 +1,5 @@
+import re
+
 from .shorthands import EmojiPerson
 
 def TextDemonstration(
@@ -38,8 +40,8 @@ def TextDemonstration(
                                 debug=debug,
                             ))
                 for step in self.postprocessing:
-                    (replaced, replacement) = (step[0], '') if len(step)==1 else step
-                    text = text.replace(replaced, replacement)
+                    (pattern, replacement) = (step[0], '') if len(step)==1 else step
+                    text = re.sub(pattern, replacement, text)
                 return self.format_card(text)
             return demonstrate
     return LanguageSpecificTextDemonstration

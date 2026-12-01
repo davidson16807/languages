@@ -185,11 +185,17 @@ parse = TermParsing(foreign_term_to_termaxis)
 
 # DEMONSTRATIONS #
 
+contractions = [
+    (r'\b(к|в) мне\b', r'\1о мне'),
+    (r'\bо мне\b', 'обо мне'),
+    (r'\bс мной\b', 'со мной'),
+]
+
 foreign_demonstration = LanguageSpecificTextDemonstration(
     Orthography('cyrillic', foreign_language),
     lambda tags, text: text,
     card_formatting.foreign_focus,
-    [('∅',''), ('-','')]
+    [('∅',''), ('-',''), *contractions]
 )
 
 transliteration = parse_any.tokenpoints('''
@@ -282,7 +288,7 @@ transliterated_demonstration = LanguageSpecificTextDemonstration(
     lambda tags, text: text,
     card_formatting.foreign_side_note,
     # [('∅',''), ('-','')]
-    transliteration
+    [*contractions, *transliteration]
 )
 
 emoji_demonstration = LanguageSpecificEmojiDemonstration(

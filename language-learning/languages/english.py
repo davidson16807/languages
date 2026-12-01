@@ -481,5 +481,5 @@ native_english_demonstration = LanguageSpecificTextDemonstration(
     english_orthography,
     english_mood_context,
     card_formatting.native_word, 
-    [('[the mass of]','')]
+    [(r'\[the mass of\]','')]
 )
