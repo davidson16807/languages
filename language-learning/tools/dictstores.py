@@ -417,14 +417,14 @@ class DictLookup:
         '''
         assert type(other) in {DictSet, DictSpace}
         name = f'({self.name}) & ({other.name})'
-        result = DicSpace(name,
+        result = DictLookup(name,
             self.indexing,
             content = {
                 tuplekey : value
                 for (tuplekey, value) in self.content.items()
                 if {**self.indexing.dictkey(tuplekey), **value} in other
             })
-        if result.empty(): raise ValueError(f'Empty DicSpace: {name}')
+        if result.empty(): raise ValueError(f'Empty DictLookup: {name}')
         return result
     def __contains__(self, dictkey):
         assert type(dictkey) in {tuple, str, dict}
@@ -438,6 +438,8 @@ class DictLookup:
         return self.content.__iter__()
     def __len__(self):
         return self.content.__len__()
+    def empty(self):
+        return len(self.content) < 1
 
 class DefaultDictLookup:
     '''
