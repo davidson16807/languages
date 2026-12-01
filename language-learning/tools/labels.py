@@ -56,10 +56,10 @@ class TermLabelEditing:
             self.termindexing(termpath.indexing, append, strip),
             self.termpoints(termpath.sequence, append, strip)
         )
-    def termfield(self, termfield, append='', strip=''):
-        return DictLookup(termfield.name, 
-            self.termindexing(termfield.indexing, append, strip),
-            self.terms_to_token(termfield.content, append, strip)
+    def termpoint_to_token(self, termpoint_to_token, append='', strip=''):
+        return DictLookup(termpoint_to_token.name, 
+            self.termindexing(termpoint_to_token.indexing, append, strip),
+            self.terms_to_token(termpoint_to_token.content, append, strip)
         )
     def termpoint_to_termpoint(self, termpoint_to_termpoint, append='', strip=''):
         return DictLookup(termpoint_to_termpoint.name, 
@@ -113,8 +113,8 @@ class TermLabelFiltering:
             self.termindexing(termpath.indexing, label),
             self.termpoints(termpath.sequence, label)
         )
-    def termfield(self, termfield, label):
-        return DictLookup(termfield.name, 
-            self.termindexing(termfield.indexing, label),
-            self.terms_to_token(termfield.content, label)
+    def termpoint_to_token(self, termpoint_to_token, label):
+        return DictLookup(termpoint_to_token.name, 
+            self.termindexing(termpoint_to_token.indexing, label),
+            self.terms_to_token(termpoint_to_token.content, label)
         )

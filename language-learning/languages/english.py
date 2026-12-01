@@ -384,8 +384,8 @@ english_conjugation_template_lookups = DictLookup(
     'english-conjugation',
     DictKeyIndexing('verb-form'), 
     {
-        'finite': parse_any.tokenfield('english-finite-verb', 'verb person number tense aspect'),
-        'infinitive': parse_any.tokenfield('english-infinitive-verb', 'verb'),
+        'finite': parse_any.tokenpoint_to_token('english-finite-verb', 'verb person number tense aspect'),
+        'infinitive': parse_any.tokenpoint_to_token('english-infinitive-verb', 'verb'),
     })
 
 english_conjugation_population = NestedLookupPopulation(
