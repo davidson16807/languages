@@ -467,10 +467,19 @@ gender_agreement_traversal = parse.tokenpath(
     ''')
 
 noun_gender_lookup = (
-    noun_gender_population.index(
-        noun_gender_annotation.annotate(
-            tsv_parsing.rows('data/inflection/indo-european/greek/attic/genders.tsv')))
+    noun_gender_population.index([
+        *noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/greek/attic/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_annotation.annotate([
+            ['∅',      'masculine'],
+            ['big',    'masculine'],
+            ['strong', 'masculine'],
+        ]),
+    ])
 )
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -546,7 +555,7 @@ tense_progress_mood_voice_verb_traversal = (
     - verb_progress_blacklist
 ) * constant['subject'] 
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus possessor location interior surface presence aid lack interest time company')
@@ -567,12 +576,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
         ' cool fall change occupy show see watch startle displease appear be')
 
 declension_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal)
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 # DECK #
@@ -589,7 +598,7 @@ write('flashcards/ancient-greek/finite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -610,7 +619,7 @@ write('flashcards/ancient-greek/participle-declension.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'participle' : parse.termaxis_to_term('lexical definite participle subject'),
         },
     ))
@@ -631,7 +640,7 @@ write('flashcards/ancient-greek/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal definite'),
         },
     ))
@@ -648,7 +657,7 @@ write('flashcards/ancient-greek/lexical-noun-declension.html',
                 & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -665,7 +674,7 @@ write('flashcards/ancient-greek/pronoun-declension.html',
             & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -707,7 +716,7 @@ write('flashcards/ancient-greek/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
         },
     ))

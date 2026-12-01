@@ -61,6 +61,12 @@ class TermLabelEditing:
             self.termindexing(termfield.indexing, append, strip),
             self.terms_to_token(termfield.content, append, strip)
         )
+    def termpoint_to_termpoint(self, termpoint_to_termpoint, append='', strip=''):
+        return DictLookup(termpoint_to_termpoint.name, 
+            self.termindexing(termpoint_to_termpoint.indexing, append, strip),
+            {self.termpoint(termpoint, append, strip):self.termaxis_to_term(termaxis_to_term, append, strip)
+             for termpoint,termaxis_to_term in termpoint_to_termpoint.content.items()}
+        )
 
 class TermLabelFiltering:
     '''
