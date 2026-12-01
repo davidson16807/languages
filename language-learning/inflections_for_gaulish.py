@@ -33,6 +33,7 @@ from tools.terms import (
     emoji_casts,
     template_verb_whitelist,
     template_dummy_lookup,
+    noun_gender_annotation, noun_gender_population,
     template_tree_lookup,
     noun_template_whitelist,
 )
@@ -280,72 +281,20 @@ gender_agreement_traversal = parse.tokenpath(
     neuter     food
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender',
-    '''
-    animal    masculine
-    #attention 
-    bird      masculine
-    #boat      
-    book      masculine
-    bug       masculine
-    clothing  feminine
-    daughter  feminine
-    dog       masculine
-    dog       feminine
-    door      neuter
-    drum      masculine
-    #enemy     
-    fire      masculine
-    fire      feminine
-    food      neuter
-    gift      masculine
-    gift      feminine
-    glass     masculine
-    guard     masculine
-    horse     masculine
-    house     feminine
-    livestock masculine
-    love      feminine
-    idea      masculine
-    idea      feminine
-    man       masculine
-    money     neuter
-    monster   masculine
-    monster   feminine
-    name      neuter
-    rock      feminine
-    rope      feminine
-    size      neuter
-    son       masculine
-    sound     masculine
-    sound     feminine
-    thought   masculine
-    thought   feminine
-    warmth    masculine
-    warmth    feminine
-    water     neuter
-    way       neuter
-    wind      masculine
-    window    masculine
-    woman     feminine
-    work      neuter
-
-    boy       masculine
-    tree      neuter
-    deer      masculine
-    deer      feminine
-    victory   neuter
-    lake      neuter
-    sky       masculine
-    friend    masculine
-    friend    feminine
-    tooth     neuter
-    king      masculine
-    mother    feminine
-    '''
+noun_gender_lookup = (
+    noun_gender_population.index([
+        *noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/celtic/gaulish/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_annotation.annotate([
+            ['∅',      'masculine'],
+            ['big',    'masculine'],
+            ['strong', 'masculine'],
+        ]),
+    ])
 )
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -412,7 +361,7 @@ tense_progress_mood_voice_verb_traversal = (
         * axis['verb'])
 ) * constant['subject'] 
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus possessor location interior surface presence aid lack interest time company')
@@ -434,12 +383,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
 
 
 declension_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal)
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 defaults = DictSpace(
@@ -465,7 +414,7 @@ write('flashcards/gaulish/finite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -486,7 +435,7 @@ write('flashcards/gaulish/participle-declension.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'participle' : parse.termaxis_to_term('lexical definite participle subject'),
         },
     ))
@@ -507,7 +456,7 @@ write('flashcards/gaulish/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal definite'),
         },
     ))
@@ -519,13 +468,12 @@ write('flashcards/gaulish/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            (((declension_noun_traversal * axis['number'] * axis['noun'])
+            noun_gender_lookup(
+                (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
-                * axis['gender'])
-                & gender_noun_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -543,7 +491,7 @@ write('flashcards/gaulish/pronoun-declension.html',
             - subjectivity_nounform_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -563,7 +511,7 @@ write('flashcards/gaulish/adjective-agreement.html',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -586,7 +534,7 @@ write('flashcards/gaulish/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
         },
     ))

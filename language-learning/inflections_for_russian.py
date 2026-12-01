@@ -33,6 +33,7 @@ from tools.terms import (
     emoji_casts,
     template_verb_whitelist,
     template_dummy_lookup,
+    noun_gender_animacy_annotation, noun_gender_animacy_population,
     template_tree_lookup,
     noun_template_whitelist,
 )
@@ -429,65 +430,20 @@ gender_agreement_traversal = parse.tokenpath(
     inanimate neuter     building
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender animacy',
-    '''
-
-    animal    neuter    animate
-    attention neuter    inanimate
-    bird      feminine  animate
-    boat      feminine  inanimate
-    book      feminine  inanimate
-    brother   masculine animate
-    bug       feminine  animate
-    clothing  feminine  inanimate
-    daughter  feminine  animate
-    dog       feminine  animate
-    door      feminine  inanimate
-    drum      masculine inanimate
-    enemy     masculine animate
-    fire      masculine inanimate
-    food      feminine  inanimate
-    gift      masculine inanimate
-    glass     neuter    inanimate
-    guard     masculine animate
-    horse     feminine  animate
-    house     masculine inanimate
-    livestock masculine inanimate
-    love      feminine  inanimate
-    idea      feminine  inanimate
-    man       masculine animate
-    money     feminine  inanimate
-    monster   neuter    animate
-    name      neuter    inanimate
-    rock      masculine inanimate
-    rope      masculine inanimate
-    size      feminine  inanimate
-    son       masculine animate
-    sound     masculine inanimate
-    warmth    neuter    inanimate
-    water     feminine  inanimate
-    way       masculine inanimate
-    wind      masculine inanimate
-    window    neuter    inanimate
-    woman     feminine  animate
-    work      feminine  inanimate
-
-    job       feminine  inanimate
-    bathhouse feminine  inanimate
-    line      feminine  inanimate
-    movie     masculine inanimate
-    writer    masculine animate
-    hero      masculine animate
-    comment   masculine inanimate
-    building  neuter    inanimate
-    place     neuter    inanimate
-    sea       neuter    inanimate
-    bone      feminine  inanimate
-    mouse     feminine  animate
-    '''
+noun_gender_lookup = (
+    noun_gender_animacy_population.index([
+        *noun_gender_animacy_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/slavic/russian/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_animacy_annotation.annotate([
+            ['∅',      'masculine', 'inanimate'],
+            ['big',    'masculine', 'inanimate'],
+            ['strong', 'masculine', 'inanimate'],
+        ]),
+    ])
 )
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -557,7 +513,7 @@ tense_progress_mood_voice_verb_traversal = (
         * axis['verb'])
 ) * constant['subject'] 
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus possessor location interior surface presence aid lack interest time company')
@@ -578,12 +534,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
         ' cool fall change occupy show see watch startle displease appear be')
 
 declension_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal)
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 # DECK #
@@ -601,7 +557,7 @@ write('flashcards/slavic/russian/finite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -622,7 +578,7 @@ write('flashcards/slavic/russian/participle-declension.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'participle' : parse.termaxis_to_term('lexical definite participle subject'),
         },
     ))
@@ -643,7 +599,7 @@ write('flashcards/slavic/russian/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal definite'),
         },
     ))
@@ -655,13 +611,12 @@ write('flashcards/slavic/russian/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            (((declension_noun_traversal * axis['number'] * axis['noun'])
+            noun_gender_lookup(
+                (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
-                * axis['gender'] * axis['animacy'])
-                & gender_noun_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -679,7 +634,7 @@ write('flashcards/slavic/russian/pronoun-declension.html',
             - constant['addressee']
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -698,7 +653,7 @@ write('flashcards/slavic/russian/adjective-agreement.html',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -721,7 +676,7 @@ write('flashcards/slavic/russian/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
         },
     ))

@@ -33,6 +33,7 @@ from tools.terms import (
     emoji_casts,
     template_verb_whitelist,
     template_dummy_lookup,
+    noun_gender_annotation, noun_gender_population,
     template_tree_lookup,
     noun_template_whitelist,
 )
@@ -312,53 +313,20 @@ gender_agreement_traversal = parse.tokenpath(
     feminine   woman 
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender',
-    '''
-    animal    masculine
-    #attention 
-    bird      masculine
-    #boat      
-    book      masculine
-    bug       feminine
-    clothing  feminine
-    daughter  feminine
-    dog       masculine
-    dog       feminine
-    #door      
-    drum      masculine
-    #enemy     
-    fire      masculine
-    food      feminine
-    gift      masculine
-    gift      feminine
-    #glass     
-    guard     feminine
-    horse     masculine
-    house     feminine
-    livestock masculine
-    love      feminine
-    idea      feminine
-    man       masculine
-    money     masculine
-    monster   masculine
-    name      masculine
-    rock      feminine
-    rope      feminine
-    sister    feminine
-    size      masculine
-    son       masculine
-    sound     masculine
-    thought   feminine
-    warmth    masculine
-    water     feminine
-    way       feminine
-    wind      feminine
-    window    feminine
-    woman     feminine
-    work      masculine
-    ''')
+noun_gender_lookup = (
+    noun_gender_population.index([
+        *noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/romance/spanish/modern/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_annotation.annotate([
+            ['∅',      'masculine'],
+            ['big',    'masculine'],
+            ['strong', 'masculine'],
+        ]),
+    ])
+)
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -420,7 +388,7 @@ tense_progress_mood_voice_verb_traversal = ((
         * axis['verb'])
 ) * constant['subject'])
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus possessor location interior surface presence aid lack interest time company')
@@ -442,12 +410,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
 
 
 declension_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal)
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 # DECK #
@@ -464,7 +432,7 @@ write('flashcards/romance/spanish/finite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -483,7 +451,7 @@ write('flashcards/romance/spanish/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine tuteo'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular tuteo'),
             'test'       : parse.termaxis_to_term('personal definite tuteo'),
         },
     ))
@@ -500,7 +468,7 @@ write('flashcards/romance/spanish/pronoun-declension.html',
             - subjectivity_nounform_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine tuteo'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular tuteo'),
             'test'       : parse.termaxis_to_term('tuteo'),
         },
     ))
@@ -521,7 +489,7 @@ write('flashcards/romance/spanish/adjective-agreement.html',
             & agreement_roles) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine tuteo'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular tuteo'),
             'test'       : parse.termaxis_to_term('lexical definite tuteo'),
         },
     ))
@@ -544,7 +512,7 @@ write('flashcards/romance/spanish/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine tuteo'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular tuteo'),
             'test'       : parse.termaxis_to_term('personal-possessive adefinite tuteo'),
         },
     ))

@@ -1,0 +1,40 @@
+animal	masculine
+attention	feminine
+bird	masculine
+brother	masculine
+boat	masculine
+book	masculine
+bug	masculine
+clothing	masculine
+daughter	feminine
+dog	feminine
+drum	masculine
+enemy	masculine
+fire	masculine
+food	feminine
+gift	masculine
+guard	masculine
+horse	masculine
+house	feminine
+livestock	masculine
+love	masculine
+idea	feminine
+man	masculine
+monster	masculine
+name	masculine
+rock	masculine
+rope	feminine
+sister	feminine
+size	feminine
+son	masculine
+sound	masculine
+warmth	feminine
+water	feminine
+way	masculine
+window	feminine
+woman	feminine
+work	masculine
+hello	masculine	#	also feminine in former gender_noun_whitelist
+money	masculine	#	argent
+thought	feminine	#	pensée
+wind	masculine	#	vent

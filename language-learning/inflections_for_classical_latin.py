@@ -33,6 +33,7 @@ from tools.terms import (
     emoji_casts,
     template_verb_whitelist,
     template_dummy_lookup,
+    noun_gender_annotation, noun_gender_population,
     template_tree_lookup,
     noun_template_whitelist,
 )
@@ -384,74 +385,20 @@ gender_agreement_traversal = parse.tokenpath(
     neuter     animal
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender',
-    '''
-    animal    neuter
-    attention feminine
-    bird      feminine
-    brother   masculine
-    boat      feminine
-    book      masculine
-    bug       masculine
-    clothing  feminine
-    daughter  feminine
-    dog       masculine
-    dog       feminine
-    door      feminine
-    drum      neuter
-    enemy     masculine
-    fire      masculine
-    food      masculine
-    gift      neuter
-    glass     neuter
-    guard     masculine
-    horse     masculine
-    house     feminine
-    livestock neuter
-    love      feminine
-    idea      feminine
-    man       masculine
-    money     feminine
-    monster   feminine
-    name      neuter
-    rock      neuter
-    rope      feminine
-    sister    feminine
-    size      feminine
-    son       masculine
-    sound     masculine
-    thought   feminine
-    warmth    masculine
-    water     feminine
-    way       feminine
-    wind      masculine
-    window    feminine
-    woman     feminine
-    work      masculine
-
-    day       feminine
-    hand      masculine
-    night     feminine
-    thing     feminine
-    war       masculine
-    air       masculine
-    boy       masculine
-    star      feminine
-    tower     feminine
-    horn      neuter
-    sailor    masculine
-    foundation feminine
-    echo       neuter
-    phenomenon neuter
-    vine      feminine
-    myth      masculine
-    atom      feminine
-    nymph     feminine
-    comet     masculine
-    '''
+noun_gender_lookup = (
+    noun_gender_population.index([
+        *noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/romance/latin/classic/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_annotation.annotate([
+            ['∅',      'masculine'],
+            ['big',    'masculine'],
+            ['strong', 'masculine'],
+        ]),
+    ])
 )
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -515,7 +462,7 @@ tense_progress_mood_voice_verb_traversal = (
     - mood_progress_blacklist
 ) * constant['subject'] 
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus location possessor interior surface presence aid lack interest time company')
@@ -537,12 +484,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
 
 
 declension_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal) 
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 # DECK #
@@ -568,7 +515,7 @@ write('flashcards/romance/latin/nonfinite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
             'speaker' : parse.termaxis_to_term('personal associated agent subject 1 singular masculine sapient man familiar present simple active atelic indicative'),
         },
     ))
@@ -585,7 +532,7 @@ write('flashcards/romance/latin/finite-conjugation.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -606,7 +553,7 @@ write('flashcards/romance/latin/participle-declension.html',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'participle' : parse.termaxis_to_term('lexical definite participle subject'),
         },
     ))
@@ -626,7 +573,7 @@ write('flashcards/romance/latin/adpositions.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal definite'),
         },
     ))
@@ -638,13 +585,12 @@ write('flashcards/romance/latin/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            (((declension_noun_traversal * axis['number'] * axis['noun'])
+            noun_gender_lookup(
+                (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
-                * axis['gender'])
-                & gender_noun_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -662,7 +608,7 @@ write('flashcards/romance/latin/pronoun-declension.html',
             - subjectivity_person_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -679,7 +625,7 @@ write('flashcards/romance/latin/correlative-declension.html',
             - subjectivity_person_blacklist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -699,7 +645,7 @@ write('flashcards/romance/latin/adjective-agreement.html',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -722,7 +668,7 @@ write('flashcards/romance/latin/pronoun-possessives.html',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal-possessive adefinite'),
         },
     ))

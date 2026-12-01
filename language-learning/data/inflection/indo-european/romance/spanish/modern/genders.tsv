@@ -1,0 +1,38 @@
+animal	masculine
+bird	masculine
+book	masculine
+bug	feminine
+clothing	feminine
+daughter	feminine
+dog	masculine	#	also feminine in former gender_noun_whitelist
+drum	masculine
+fire	masculine
+food	feminine
+gift	masculine	#	also feminine in former gender_noun_whitelist
+guard	feminine
+horse	masculine
+house	feminine
+livestock	masculine
+love	feminine
+idea	feminine
+man	masculine
+money	masculine
+monster	masculine
+name	masculine
+rock	feminine
+rope	feminine
+sister	feminine
+size	masculine
+son	masculine
+sound	masculine
+thought	feminine
+warmth	masculine
+water	feminine
+way	feminine
+wind	feminine
+window	feminine
+woman	feminine
+work	masculine
+attention	feminine	#	atención
+boat	masculine	#	barco
+enemy	feminine	#	enemiga

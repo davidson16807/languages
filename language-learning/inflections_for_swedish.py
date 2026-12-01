@@ -33,6 +33,7 @@ from tools.terms import (
     emoji_casts,
     template_verb_whitelist,
     template_dummy_lookup,
+    noun_gender_annotation, noun_gender_population,
     template_tree_lookup,
     noun_template_whitelist,
 )
@@ -328,59 +329,20 @@ gender_agreement_traversal = parse.tokenpath(
     neuter    animal
     ''')
 
-gender_noun_whitelist = parse.tokenmask(
-    'gender_noun_whitelist', 
-    'noun gender',
-    '''
-    animal  neuter
-    attention masculine
-    bird    masculine
-    boat    masculine
-    book    masculine
-    brother masculine
-    bug     neuter
-    clothing  neuter
-    daughter  feminine
-    dog masculine
-    door    masculine
-    drum    masculine
-    enemy   masculine
-    fire    masculine
-    food    masculine
-    gift    masculine
-    glass   neuter
-    guard   masculine
-    horse   masculine
-    house   neuter
-    livestock neuter
-    love    masculine
-    idea    masculine
-    man     masculine
-    monster neuter
-    name    neuter
-    rock    masculine
-    rope    neuter
-    size    masculine
-    son     masculine
-    size    masculine
-    sound   neuter
-    warmth  masculine
-    warmth  neuter
-    water   neuter
-    way     masculine
-    wind    masculine
-    window  neuter
-    woman   masculine
-    work    neuter
-
-    girl    feminine
-    rose    masculine
-    mother  feminine
-    evening masculine
-    bee     neuter
-    eye     neuter
-    '''
+noun_gender_lookup = (
+    noun_gender_population.index([
+        *noun_gender_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/germanic/swedish/modern/genders.tsv')),
+        # dummies that are not nouns, given the gender that their tag templates gave them previously
+        *noun_gender_annotation.annotate([
+            ['∅',      'masculine'],
+            ['big',    'masculine'],
+            ['strong', 'masculine'],
+        ]),
+    ])
 )
+
+dummy_noun_gender_lookup = label_editing.termpoint_to_termpoint(noun_gender_lookup, append='dummy')
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -431,7 +393,7 @@ tense_progress_mood_voice_verb_traversal = ((
         * axis['verb'])
 ) * constant['subject'])
 
-conjugation_traversal = template_dummy_lookup(tense_progress_mood_voice_verb_traversal)
+conjugation_traversal = dummy_noun_gender_lookup(template_dummy_lookup(tense_progress_mood_voice_verb_traversal))
 
 roles = parse_any.termspace('role', 'role', 
     'role: stimulus possessor location interior surface subsurface presence aid lack interest time company')
@@ -452,12 +414,12 @@ demonstration_verbs = parse_any.tokenspace('demonstration-verbs', 'verb',
         ' cool fall change occupy show see watch startle displease appear be')
 
 adposition_noun_traversal = (
-    template_dummy_lookup(
+    dummy_noun_gender_lookup(template_dummy_lookup(
         (demonstration_verbs
         * axis['template']
         * constant['active']
         * valency_subjectivity_motion_role_traversal)
-        & template_verb_whitelist)
+        & template_verb_whitelist))
 )
 
 declension_noun_traversal = (
@@ -484,7 +446,7 @@ write(f'{deck_path}/finite-conjugation.{deck_format}',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('personal associated agent subject'),
-            'dummy'   : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'   : parse.termaxis_to_term('lexical 3 singular'),
         },
     ))
 
@@ -505,7 +467,7 @@ write(f'{deck_path}/participle-declension.{deck_format}',
         ),
         tag_templates ={
             'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'participle' : parse.termaxis_to_term('lexical definite participle subject'),
         },
     ))
@@ -526,7 +488,7 @@ write(f'{deck_path}/adpositions.{deck_format}',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal definite'),
         },
     ))
@@ -542,7 +504,7 @@ write(f'{deck_path}/lexical-noun-{deck_format}.tsv',
                 & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical'),
         },
     ))
@@ -558,7 +520,7 @@ write(f'{deck_path}/pronoun-declension.{deck_format}',
             & noun_template_whitelist)
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term(''),
         },
     ))
@@ -577,7 +539,7 @@ write(f'{deck_path}/adjective-agreement.{deck_format}',
             & noun_template_whitelist) 
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('lexical definite'),
         },
     ))
@@ -600,7 +562,7 @@ write(f'{deck_path}/pronoun-possessives.{deck_format}',
             & noun_template_whitelist
         ),
         tag_templates ={
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular masculine'),
+            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
             'test'       : parse.termaxis_to_term('personal-possessive masculine'),
         },
     ))

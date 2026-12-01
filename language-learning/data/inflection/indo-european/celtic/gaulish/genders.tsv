@@ -1,0 +1,49 @@
+animal	masculine
+bird	masculine
+book	masculine
+bug	masculine
+clothing	feminine
+daughter	feminine
+dog	masculine	#	also feminine in former gender_noun_whitelist
+door	neuter
+drum	masculine
+fire	masculine	#	also feminine in former gender_noun_whitelist
+food	neuter
+gift	masculine	#	also feminine in former gender_noun_whitelist
+glass	masculine
+guard	masculine
+horse	masculine
+house	feminine
+livestock	masculine
+love	feminine
+idea	masculine	#	also feminine in former gender_noun_whitelist
+man	masculine
+money	neuter
+monster	masculine	#	also feminine in former gender_noun_whitelist
+name	neuter
+rock	feminine
+rope	feminine
+size	neuter
+son	masculine
+sound	masculine	#	also feminine in former gender_noun_whitelist
+thought	masculine	#	also feminine in former gender_noun_whitelist
+warmth	masculine	#	also feminine in former gender_noun_whitelist
+water	neuter
+way	neuter
+wind	masculine
+window	masculine
+woman	feminine
+work	neuter
+boy	masculine
+tree	neuter
+deer	masculine	#	also feminine in former gender_noun_whitelist
+victory	neuter
+lake	neuter
+sky	masculine
+friend	masculine	#	also feminine in former gender_noun_whitelist
+tooth	neuter
+king	masculine
+mother	feminine
+attention	feminine	#	ueliiā
+boat	feminine	#	nawā
+enemy	masculine	#	no word in the noun table
