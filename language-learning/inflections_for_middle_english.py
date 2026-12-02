@@ -296,20 +296,13 @@ gender_agreement_traversal = parse.tokenpath(
 noun_gender_lookup = (
     noun_gender_population.index([
         *noun_gender_annotation.annotate(
-            tsv_parsing.rows('data/inflection/indo-european/germanic/english/middle/genders.tsv')),
-        # dummies that are not nouns, given the gender that their tag templates gave them previously
-        *noun_gender_annotation.annotate([
-            ['∅',      'masculine'],
-            ['big',    'masculine'],
-            ['strong', 'masculine'],
-        ]),
-    ])
-)
+            tsv_parsing.rows('data/inflection/sexes.tsv')),
+    ]))#.fallback(UniformDictLookup({'gender':'neuter'})))
 
 # nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
 dummy_noun_gender_lookup = (
     label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
-        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
+        .fallback(UniformDictLookup({'dummy-gender':'neuter-dummy'})))
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
