@@ -5,7 +5,7 @@ start_time = time.time()
 from tools.labels import TermLabelEditing
 from tools.parsing import TermParsing
 from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup, DictLookup
-from tools.regular import RegularInflectionFallbackLookup
+from tools.regular import RegularInflectionFallbackLookup, RegularTagpointFallbackLookup
 from tools.dictbundles import DictBundles
 from tools.indexing import DictTupleIndexing
 from tools.languages import Language
@@ -342,10 +342,36 @@ noun_gender_lookup = (
     ])
 )
 
-# nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
-dummy_noun_gender_lookup = (
-    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
-        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
+noun_lemma_lookup = (
+    noun_lemma_population.index(
+        noun_lemma_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/proto-indo-european/sihler/noun-lemmas.tsv')))
+)
+
+# genders that are regularly associated with the ending of a lemma, for nouns that have no gender
+noun_gender_patterns = [
+    (r'.+het', {'gender':'masculine'}),
+    (r'.+ning', {'gender':'masculine'}),
+    (r'.+else', {'gender':'masculine'}),
+    (r'.+skap', {'gender':'masculine'}),
+    (r'.+dom', {'gender':'masculine'}),
+    (r'.+lek', {'gender':'masculine'}),
+    (r'.+ist', {'gender':'masculine'}),
+    (r'.+ör', {'gender':'masculine'}),
+    (r'.+ion', {'gender':'masculine'}),
+    (r'.+[ae]nde', {'gender':'neuter'}),
+    (r'.+eri', {'gender':'neuter'}), 
+    (r'.+[ue]m', {'gender':'neuter'}), 
+    (r'.+gram', {'gender':'neuter'}), 
+]
+
+# nouns without a gender are given one according to the ending of their lemma, or else one that cannot be found,
+# so that they display as missing rather than being dropped
+dummy_noun_gender_lookup = RegularTagpointFallbackLookup(
+    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy'),
+    label_editing.token_from_termpoint(noun_lemma_lookup, append='dummy'),
+    [(pattern, label_editing.term_from_termaxis(tagpoint, append='dummy')) for (pattern, tagpoint) in noun_gender_patterns],
+    {'dummy-gender':'masculine-dummy'})
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
