@@ -5,7 +5,7 @@ start_time = time.time()
 from tools.labels import TermLabelEditing
 from tools.parsing import TermParsing
 from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup, DictLookup
-from tools.regular import RegularInflectionFallbackLookup
+from tools.regular import RegularInflectionFallbackLookup, RegularTagpointFallbackLookup
 from tools.dictbundles import DictBundles
 from tools.indexing import DictTupleIndexing
 from tools.languages import Language
@@ -330,16 +330,53 @@ noun_gender_lookup = (
         # dummies that are not nouns, given the gender that their tag templates gave them previously
         *noun_gender_annotation.annotate([
             ['∅',      'masculine'],
-            ['big',    'masculine'],
-            ['strong', 'masculine'],
+            ['big',     'masculine'],
+            ['strong',  'masculine'],
         ]),
     ])
 )
 
-# nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
-dummy_noun_gender_lookup = (
-    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
-        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
+noun_lemma_lookup = (
+    noun_lemma_population.index(
+        noun_lemma_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/germanic/english/old/noun-lemmas.tsv')))
+)
+
+# genders that are regularly associated with the ending of a lemma, for nouns that have no gender
+noun_gender_patterns = [
+
+    (r'.+a', {'gender':'masculine'}), 
+    (r'.+oþ', {'gender':'masculine'}), 
+    (r'.+dōm', {'gender':'masculine'}), 
+    (r'.+end', {'gender':'masculine'}), 
+    (r'.+els', {'gender':'masculine'}), 
+    (r'.+uc', {'gender':'masculine'}), 
+    (r'.+ling', {'gender':'masculine'}), 
+    (r'.+ere', {'gender':'masculine'}), 
+    (r'.+hād', {'gender':'masculine'}), 
+    (r'.+sċipe', {'gender':'masculine'}), 
+
+    (r'.+ung', {'gender':'feminine'}), 
+    (r'.+þu', {'gender':'feminine'}), 
+    (r'.+nes', {'gender':'feminine'}), 
+    (r'.+estre', {'gender':'feminine'}), 
+    (r'.+rǣden', {'gender':'feminine'}), 
+    (r'.+wist', {'gender':'feminine'}), 
+
+    (r'.+lāc', {'gender':'neuter'}), 
+    (r'.+et', {'gender':'neuter'}), 
+    (r'.+ærn', {'gender':'neuter'}), 
+    (r'.+ċen', {'gender':'neuter'}), 
+
+]
+
+# nouns without a gender are given one according to the ending of their lemma, or else one that cannot be found,
+# so that they display as missing rather than being dropped
+dummy_noun_gender_lookup = RegularTagpointFallbackLookup(
+    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy'),
+    label_editing.token_from_termpoint(noun_lemma_lookup, append='dummy'),
+    [(pattern, label_editing.term_from_termaxis(tagpoint, append='dummy')) for (pattern, tagpoint) in noun_gender_patterns],
+    {'dummy-gender':'genderless-dummy'})
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
