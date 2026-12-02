@@ -302,18 +302,21 @@ class EnglishListSubstitution:
             'masculine': '♂',
             'feminine': "♀",
             'neuter': "⚲",
+            'genderless': '',
         }
         formal_singular_gender_marker = {
             'masculine': '[sir]',
             'feminine': "[ma'am]",
             'gendered': '[respectfully]',
             'neuter': "[respectfully]",
+            'genderless': "[respectfully]",
         }
         formal_nonsingular_gender_marker = {
             'masculine': '[gentlemen]',
             'feminine': "[ladies]",
             'gendered': '[respectfully]',
             'neuter': "[respectfully]",
+            'genderless': "[respectfully]",
         }
         gender_marker = {
             ('3','singular'): {
