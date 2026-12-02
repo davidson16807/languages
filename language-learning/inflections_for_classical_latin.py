@@ -5,7 +5,7 @@ start_time = time.time()
 from tools.labels import TermLabelEditing
 from tools.parsing import TermParsing
 from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup
-from tools.regular import RegularInflectionFallbackLookup
+from tools.regular import RegularInflectionFallbackLookup, RegularTagpointFallbackLookup
 from tools.dictbundles import DictBundles
 from tools.indexing import DictTupleIndexing
 from tools.languages import Language
@@ -398,10 +398,28 @@ noun_gender_lookup = (
     ])
 )
 
-# nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
-dummy_noun_gender_lookup = (
-    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
-        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
+noun_lemma_lookup = (
+    noun_lemma_population.index(
+        noun_lemma_annotation.annotate(
+            tsv_parsing.rows('data/inflection/indo-european/romance/latin/classic/noun-lemmas.tsv')))
+)
+
+# genders that are regularly associated with the ending of a lemma, for nouns that have no gender
+noun_gender_patterns = [
+    (r'.+(?:tiō|siō)', {'gender':'feminine'}), # nātiō
+    (r'.+a', {'gender':'feminine'}), # fēmina
+    (r'.+us', {'gender':'masculine'}), # lupus
+    (r'.+um', {'gender':'neuter'}), # bellum
+    (r'.+(?:or|er)', {'gender':'masculine'}), # victor
+]
+
+# nouns without a gender are given one according to the ending of their lemma, or else one that cannot be found,
+# so that they display as missing rather than being dropped
+dummy_noun_gender_lookup = RegularTagpointFallbackLookup(
+    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy'),
+    label_editing.token_from_termpoint(noun_lemma_lookup, append='dummy'),
+    [(pattern, label_editing.term_from_termaxis(tagpoint, append='dummy')) for (pattern, tagpoint) in noun_gender_patterns],
+    {'dummy-gender':'genderless-dummy'})
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -588,7 +606,7 @@ write('flashcards/romance/latin/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            noun_gender_lookup.fallback(UniformDictLookup({'gender':'genderless'}))(
+            RegularTagpointFallbackLookup(noun_gender_lookup, noun_lemma_lookup, noun_gender_patterns, {'gender':'genderless'})(
                 (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
         ),

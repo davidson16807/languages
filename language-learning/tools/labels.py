@@ -30,7 +30,7 @@ class TermLabelEditing:
     def termpoints(self, termpoints, append='', strip=''):
         return [self.termpoint(termpoint, append, strip) for termpoint in termpoints]
     def token_from_terms(self, terms_to_token, append='', strip=''):
-        return {self.termpoint(termpoint):token for termpoint,token in terms_to_token.items()}
+        return {self.termpoint(termpoint, append, strip):token for termpoint,token in terms_to_token.items()}
     def termindexing(self, indexing, append='', strip=''):
         '''NOTE: fuck polymorphism, I don't want to pollute *Indexing classes
         with design decisions that regard how *Labeling represents labels in strings'''

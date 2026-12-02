@@ -1,5 +1,7 @@
 import re
 
+from .dictstores import DictLookup
+
 '''
 `regular` expands upon `dictstores` to provide `DictLookup`s 
 that fall back to regular patterns of language when a value is missing. 
@@ -65,7 +67,7 @@ class RegularTagpointFallbackLookup:
     '''
     `RegularTagpointFallbackLookup` is a lookup for tagpoints, such as the gender of a noun,
     that returns a tagpoint that is regularly associated with the lemma of a lexeme, such as its ending.
-    It is intended as the fallback of another lookup, e.g. `noun_gender_lookup.fallback(...)`.
+    It returns the value of `tag_lookup` where one exists, and can be composed in place of it.
 
     `patterns` is a list of (pattern, tagpoint) tuples where:
     * `pattern` is a regular expression that must fully match the lemma, and
@@ -81,6 +83,15 @@ class RegularTagpointFallbackLookup:
         self.patterns = patterns
         self.missing = missing
         self.unmatched = unmatched if unmatched is not None else missing
+    @property
+    def name(self):
+        return self.tag_lookup.name
+    def __call__(self, other):
+        '''
+        Return the composition of `self` with `other`, as with `DictLookup`,
+        except no point of `other` is dropped, since `self` returns a tagpoint for any tags.
+        '''
+        return DictLookup.__call__(self, other)
     def __getitem__(self, tags):
         if tags in self.tag_lookup:
             return self.tag_lookup[tags]
@@ -121,7 +132,8 @@ RegularInflection('noun',
     }),
 )
 # example of a gender that falls back to the ending of a lemma:
-noun_gender_lookup.fallback(RegularTagpointFallbackLookup(
+RegularTagpointFallbackLookup(
+    noun_gender_lookup,
     {'wolf':'lupus'},
     [
         (r'.+a',  {'gender':'feminine'}),  # fēmina
@@ -129,5 +141,5 @@ noun_gender_lookup.fallback(RegularTagpointFallbackLookup(
         (r'.+um', {'gender':'neuter'}),    # bellum
     ],
     {'gender':'genderless'},
-))
+)
 '''
