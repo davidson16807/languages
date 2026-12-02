@@ -75,14 +75,17 @@ class RegularTagpointFallbackLookup:
     `missing` is the tagpoint that is returned when no pattern matches or no lemma is found,
     such as {'gender':'genderless'}, which is chosen so that anything that depends on it displays as missing.
     '''
-    def __init__(self, tag_lookup, patterns, missing, unmatched=None):
+    def __init__(self, tag_lookup, lemma_for_tags, patterns, missing, unmatched=None):
         self.tag_lookup = tag_lookup
+        self.lemma_for_tags = lemma_for_tags
         self.patterns = patterns
         self.missing = missing
         self.unmatched = unmatched if unmatched is not None else missing
     def __getitem__(self, tags):
         if tags in self.tag_lookup:
-            lemma = self.tag_lookup[tags]
+            return self.tag_lookup[tags]
+        elif tags in self.lemma_for_tags:
+            lemma = self.lemma_for_tags[tags]
             return next((tagpoint 
                 for pattern, tagpoint in self.patterns 
                 if re.fullmatch(pattern, lemma)), self.unmatched)
