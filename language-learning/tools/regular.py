@@ -1,8 +1,8 @@
 import re
 
 '''
-`inflection` expands upon `dictstores` to provide `DictLookup`s 
-that are sensitive to concepts in language. 
+`regular` expands upon `dictstores` to provide `DictLookup`s 
+that fall back to regular patterns of language when a value is missing. 
 '''
 
 class RegularInflectionFallbackLookup:
@@ -61,6 +61,33 @@ class RegularInflectionFallbackLookup:
     def __contains__(self, tags):
         return self[tags] != self.missing
 
+class RegularTagpointFallbackLookup:
+    '''
+    `RegularTagpointFallbackLookup` is a lookup for tagpoints, such as the gender of a noun,
+    that returns a tagpoint that is regularly associated with the lemma of a lexeme, such as its ending.
+    It is intended as the fallback of another lookup, e.g. `noun_gender_lookup.fallback(...)`.
+
+    `patterns` is a list of (pattern, tagpoint) tuples where:
+    * `pattern` is a regular expression that must fully match the lemma, and
+    * `tagpoint` is a dictionary of tags that is returned when it does.
+    Patterns are attempted in order until one matches.
+
+    `missing` is the tagpoint that is returned when no pattern matches or no lemma is found,
+    such as {'gender':'genderless'}, which is chosen so that anything that depends on it displays as missing.
+    '''
+    def __init__(self, tag_lookup, patterns, missing, unmatched=None):
+        self.tag_lookup = tag_lookup
+        self.patterns = patterns
+        self.missing = missing
+        self.unmatched = unmatched if unmatched is not None else missing
+    def __getitem__(self, tags):
+        if tags in self.tag_lookup:
+            lemma = self.tag_lookup[tags]
+            return next((tagpoint for pattern, tagpoint in self.patterns if re.fullmatch(pattern, lemma)), self.match)
+        return self.missing
+    def __contains__(self, tags):
+        return True
+
 '''
 # example:
 RegularInflection('verb', 
@@ -88,4 +115,14 @@ RegularInflection('noun',
         ('ipa',):   [(r'(.+)',       'book', 'livʁ')],  # lu   → lu
     }),
 )
+# example of a gender that falls back to the ending of a lemma:
+noun_gender_lookup.fallback(RegularTagpointFallbackLookup(
+    {'wolf':'lupus'},
+    [
+        (r'.+a',  {'gender':'feminine'}),  # fēmina
+        (r'.+us', {'gender':'masculine'}), # lupus
+        (r'.+um', {'gender':'neuter'}),    # bellum
+    ],
+    {'gender':'genderless'},
+))
 '''
