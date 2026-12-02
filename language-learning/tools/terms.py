@@ -201,7 +201,7 @@ tagaxis_to_tags = {
     'degree':     'positive equative comparative superlative'.split(), # 
 
     # needed for gerunds, supines, participles, and gerundives
-    'gender':     'masculine feminine gendered neuter'.split(), # language specific concept where something takes on grammatical forms associated with a sex, "gendered" is used instead of "common" to disambiguate it from common nouns, like the "common" or "lexical" noun-form
+    'gender':     'masculine feminine gendered neuter genderless'.split(), # language specific concept where something takes on grammatical forms associated with a sex, "gendered" is used instead of "common" to disambiguate it from common nouns, like the "common" or "lexical" noun-form, "genderless" is given to nouns whose gender is unknown, so that whatever agrees with them displays as missing
     'virility':   'virile muliebrile avirile'.split(), # language specific where something takes on physical attributes associated with a sex
     'sex':        'male female sexless'.split(), # biological concept assigned at birth
     'animacy':    'animate inanimate'.split(), # language specific concept where something takes on grammatical forms associated with something that moves
