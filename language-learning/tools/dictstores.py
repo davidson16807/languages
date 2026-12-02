@@ -419,6 +419,12 @@ class DictLookup:
              for inpoint in inpath
              if inpoint in self])
         return composition
+    def fallback(self, other):
+        '''
+        Return a lookup that returns values from `other` for any key that is missing from `self`,
+        so that composition with it does not drop points that are missing from `self`.
+        '''
+        return FallbackDictLookup(self, other)
     def __and__(self, other):
         '''
         Return the intersection of `self` with a `DictSet`s whose keys are disjoint with those of `self`.
@@ -553,11 +559,20 @@ class NestedDictLookup:
 
 class FallbackDictLookup:
     '''
-    `NestedDictLookup` is a lookup that returns a procedural value if no value is found from an inner lookup
+    `FallbackDictLookup` is a lookup that returns a value from `fallback` if no value is found from `main`
     '''
     def __init__(self, main, fallback):
         self.main = main
         self.fallback = fallback
+    @property
+    def name(self):
+        return self.main.name
+    def __call__(self, other):
+        '''
+        Return the composition of `self` with `other`, as with `DictLookup`, 
+        except no point of `other` is dropped, since `self` contains every key.
+        '''
+        return DictLookup.__call__(self, other)
     def __getitem__(self, key):
         assert type(key) in {tuple, str, dict}
         if key in self.main:
