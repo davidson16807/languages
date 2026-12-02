@@ -83,7 +83,9 @@ class RegularTagpointFallbackLookup:
     def __getitem__(self, tags):
         if tags in self.tag_lookup:
             lemma = self.tag_lookup[tags]
-            return next((tagpoint for pattern, tagpoint in self.patterns if re.fullmatch(pattern, lemma)), self.match)
+            return next((tagpoint 
+                for pattern, tagpoint in self.patterns 
+                if re.fullmatch(pattern, lemma)), self.unmatched)
         return self.missing
     def __contains__(self, tags):
         return True

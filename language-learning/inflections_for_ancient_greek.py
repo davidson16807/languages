@@ -125,7 +125,7 @@ foreign_termaxis_to_terms = {
          circumnavigation bone hero fish oak city axe town 
          master cow old-woman echo Clio crow vulture rug
          giant tooth old-man property Greek winter Titan
-         light-ray shepherd guide neighbor tipstaff ichor chaff
+         light-ray shepherd guide neighbor ichor chaff
          orator father man Demeter Socrates Pericles arrow
          foundation shame Ares woman Thales Oedipus fire
          Apollo knee wood Zeus liver dog ship ear water hand
@@ -484,7 +484,10 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
+# nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
+dummy_noun_gender_lookup = (
+    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
+        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
@@ -657,7 +660,7 @@ write('flashcards/ancient-greek/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            noun_gender_lookup(
+            noun_gender_lookup.fallback(UniformDictLookup({'gender':'genderless'}))(
                 (declension_noun_traversal * axis['number'] * axis['noun'])
                 & noun_template_whitelist)
         ),

@@ -5,7 +5,7 @@ start_time = time.time()
 from tools.labels import TermLabelEditing
 from tools.parsing import TermParsing
 from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup
-from tools.inflection import RegularInflectionFallbackLookup
+from tools.regular import RegularInflectionFallbackLookup
 from tools.dictbundles import DictBundles
 from tools.indexing import DictTupleIndexing
 from tools.languages import Language
@@ -304,7 +304,10 @@ noun_gender_lookup = (
     ])
 )
 
-dummy_noun_gender_lookup = label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
+# nouns without a gender are given one that cannot be found, so that they display as missing rather than being dropped
+dummy_noun_gender_lookup = (
+    label_editing.termpoint_from_termpoint(noun_gender_lookup, append='dummy')
+        .fallback(UniformDictLookup({'dummy-gender':'genderless-dummy'})))
 
 possession_traversal = parse.tokenpath(
     'possession_traversal', 
