@@ -69,12 +69,12 @@ episemes_from_case_episemaxis = {
     # NOTE: "motion" is introduced here as a grammatical episemaxis to capture certain kinds of motion based use cases
     #  that differ only in whether something is moving towards or away from them, whether something is staying still, or whether something is being leveraged
     # To illustrate, in Finnish motion is what distinguishes the "lative" case from the "allative" case.
-    'subjectivity': 'addressee subject direct-object indirect-object adverbial adnominal verb polar-question-marker negative-marker'.split(),
-    # the kind of relationship that the noun participates in
     'motion':  'departed associated acquired approached surpassed leveraged'.split(),
-    # the kind of relationship that the noun participates in
+    # the function of the word within a clause
+    'subjectivity': 'addressee subject direct-object indirect-object adverbial adnominal verb polar-question-marker negative-marker'.split(),
+    # the arguments provided to a verb and their meaning
     'valency': [
-        'impersonal',    # no subject, e.g. "It's raining"
+        'impersonal',    # no subject, typically an existential clause, e.g. "It's raining"
         'intransitive',  # one argument, e.g. "He works"
         'copulative',    # two arguments, but they are regarded as the same, e.g. "I am king"
         'transitive',    # two separate arguments, e.g. "He kicks the ball"

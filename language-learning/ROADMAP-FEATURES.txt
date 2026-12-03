@@ -10,17 +10,28 @@ DONE:
 	* infinitive conjugation  custom templates
 	* participles             generalize library currently used for english auxillaries
 	* moods                   reimplement
-?	* support regularized inflections, affixes, and clitics
+	* support regularized inflections
+	* support affixes, and clitics
 	* separation of usage aspect vs grammatical aspect
 	* separation of usage mood vs grammatical mood
+	* improve support for copulative statements
 
 TODO:
 	* encode determiner/demonstrative/article distinction and necessity
-	* improve support for roles (predicand, stimulus, etc.) and verb types (copulative, existential, adjectival, etc.)
+	* improve support for roles (predicand, stimulus, etc.)
+	* improve support for verb types (existential, adjectival, etc.)
 
 	* gerundive               degenerate case of participles (passive future participle, e.g. "to be written")
 	* gerund                  adapt declension templates for use with verb roots (indicating concepts, "-ing" or "-tion")
 	* supine                  adapt declension templates for use with verb roots ("accusative" indicating purpose (e.g. "for writing"), "ablative supine" indicating topic of conversation (e.g. "regarding writing"))
 	* correlative agreement   declined→[correlative declined], also add logic to support questions in english
 	* demonstrative agreement declined→[demonstrative declined], also add logic to support questions in english
+
+	* content questions
+		* word order
+		* interrogatives
+	* polarity questions
+		* word order  			e.g. V2
+		* question particles 	e.g. Latin, "est-ne?"
+		* question verbs 		e.g. proto-Uralic *wolik, quenya
 
