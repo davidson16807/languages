@@ -46,6 +46,54 @@ deck_generation = DeckGeneration()
 list_tools = ListTools()
 rule_tools = RuleTools()
 
+# TERMS #
+
+foreign_termaxis_to_terms = {
+    **termaxis_to_terms,
+    **parse_any.terms_from_termaxis('''
+        gender :  masculine feminine neuter
+        number :  singular plural
+        formality: tuteo voseo formal
+        possessor-formality: tuteo-possessor voseo-possessor formal-possessor
+        motion :  approached acquired associated departed leveraged surpassed
+        progress: atelic unfinished finished
+        polarity: affirmative negative
+        tense  :  present past future
+        voice  :  active
+        mood   :  indicative subjunctive imperative
+        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
+        subjectivity: subject addressee direct-object adnominal indirect-object adverbial adnominal
+        degree :  positive superlative
+    '''),
+    **parse_any.tokens_from_token('''
+        adjective: tall strong
+        verb : be-inherently be-momentarily have go have-in-possession work eat drive hear
+        noun : man woman
+    '''),
+}
+
+
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
+
+parse = TermParsing(foreign_term_to_termaxis)
+
+defaults = DictSpace(
+    'defaults',
+    DictTupleIndexing([]),
+    {
+        **tag_defaults,
+        'formality':'tuteo',
+        'noun':'man',
+    }
+)
+
+# annotations whose blank cells stand only for the terms of this language,
+# so that inflections are not indexed for every possible term
+finite_annotation = finite_annotation.restrict(foreign_termaxis_to_terms)
+pronoun_annotation = pronoun_annotation.restrict(foreign_termaxis_to_terms)
+possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_termaxis_to_terms)
+lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_termaxis_to_terms)
+
 # LANGUAGES #
 
 foreign_language = Language(
@@ -127,37 +175,6 @@ foreign_language = Language(
     ]
 )
 
-# TERMS #
-
-foreign_termaxis_to_terms = {
-    **termaxis_to_terms,
-    **parse_any.terms_from_termaxis('''
-        gender :  masculine feminine
-        number :  singular plural
-        formality: tuteo voseo formal
-        possessor-formality: tuteo-possessor voseo-possessor formal-possessor
-        motion :  approached acquired associated departed leveraged surpassed
-        progress: atelic unfinished finished
-        polarity: affirmative negative
-        tense  :  present past future
-        voice  :  active
-        mood   :  indicative subjunctive imperative
-        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
-        subjectivity: subject addressee direct-object adnominal indirect-object adverbial adnominal
-        degree :  positive superlative
-    '''),
-    **parse_any.tokens_from_token('''
-        adjective: tall strong
-        verb : be-inherently be-momentarily have go have-in-possession work eat drive hear
-        noun : man woman
-    '''),
-}
-
-
-foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
-
-parse = TermParsing(foreign_term_to_termaxis)
-
 # DEMONSTRATIONS #
 
 foreign_demonstration = LanguageSpecificTextDemonstration(
@@ -195,14 +212,6 @@ constant = {
     for (tag, axis) in foreign_term_to_termaxis.items()
 }
 
-defaults = DictSpace(
-    'defaults',
-    DictTupleIndexing([]),
-    {
-        **tag_defaults,
-        'noun':'man',
-    }
-)
 
 # stimuli are typically only subjects or direct-objects
 subjectivity_role_blacklist = parse.termmask(

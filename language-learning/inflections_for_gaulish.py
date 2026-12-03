@@ -45,6 +45,49 @@ deck_generation = DeckGeneration()
 list_tools = ListTools()
 rule_tools = RuleTools()
 
+# TERMS #
+
+foreign_termaxis_to_terms = {
+    **termaxis_to_terms,
+    **parse_any.terms_from_termaxis('''
+        gender :  masculine feminine neuter
+        number :  singular dual plural
+        motion :  approached acquired associated departed leveraged surpassed
+        progress: atelic unfinished finished
+        tense  :  present past future
+        voice  :  active passive
+        mood   :  indicative subjunctive
+        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
+        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
+        degree :  positive equative comparative superlative
+    '''),
+    **parse_any.tokens_from_token('''
+        verb : swim read strike see walk agree buy create go be lay-down load 
+        noun : man tree rock woman deer victory animal lake dog name sky friend tooth king mother
+        adjective: bad good big doomed
+    '''),
+}
+
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
+
+parse = TermParsing(foreign_term_to_termaxis)
+
+defaults = DictSpace(
+    'defaults',
+    DictTupleIndexing([]),
+    {
+        **tag_defaults,
+        'noun':'man',
+    }
+)
+
+# annotations whose blank cells stand only for the terms of this language,
+# so that inflections are not indexed for every possible term
+finite_annotation = finite_annotation.restrict(foreign_termaxis_to_terms)
+pronoun_annotation = pronoun_annotation.restrict(foreign_termaxis_to_terms)
+possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_termaxis_to_terms)
+lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_termaxis_to_terms)
+
 # LANGUAGES #
 
 foreign_language = Language(
@@ -138,33 +181,6 @@ foreign_language = Language(
     RuleFormatting(),
     substitutions = []
 )
-
-# TERMS #
-
-foreign_termaxis_to_terms = {
-    **termaxis_to_terms,
-    **parse_any.terms_from_termaxis('''
-        gender :  masculine feminine neuter
-        number :  singular dual plural
-        motion :  approached acquired associated departed leveraged surpassed
-        progress: atelic unfinished finished
-        tense  :  present past future
-        voice  :  active passive
-        mood   :  indicative subjunctive
-        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
-        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
-        degree :  positive equative comparative superlative
-    '''),
-    **parse_any.tokens_from_token('''
-        verb : swim read strike see walk agree buy create go be lay-down load 
-        noun : man tree rock woman deer victory animal lake dog name sky friend tooth king mother
-        adjective: bad good big doomed
-    '''),
-}
-
-foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
-
-parse = TermParsing(foreign_term_to_termaxis)
 
 # DEMONSTRATIONS #
 
@@ -410,14 +426,6 @@ declension_noun_traversal = (
         & template_verb_whitelist))
 )
 
-defaults = DictSpace(
-    'defaults',
-    DictTupleIndexing([]),
-    {
-        **tag_defaults,
-        'noun':'man',
-    }
-)
 
 # DECK #
 

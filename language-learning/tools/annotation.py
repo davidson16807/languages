@@ -65,6 +65,18 @@ class CellAnnotation:
         self.default_attributes = default_attributes
         self.canton_value = canton_value
         self.debug = debug
+    def restrict(self, termaxis_to_terms):
+        '''
+        Return a `CellAnnotation` whose default list of terms for each termaxis
+        only includes terms that are listed in `termaxis_to_terms`,
+        so that blank cells stand only for the terms of a language and are not indexed for every possible term.
+        '''
+        return CellAnnotation(self.cell_termaxis, self.term_to_termaxis,
+            self.header_row_id_to_termaxis, self.header_column_id_to_termaxis,
+            {termaxis: [term for term in terms if term in termaxis_to_terms.get(termaxis, terms)]
+                       if type(terms) in {list} else terms
+             for termaxis, terms in self.default_attributes.items()},
+            self.canton_value, self.debug)
     def annotate(self, rows):
         header_row_count = float('inf')
         header_column_count = 0

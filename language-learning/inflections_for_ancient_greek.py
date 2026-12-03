@@ -42,6 +42,55 @@ deck_generation = DeckGeneration()
 list_tools = ListTools()
 rule_tools = RuleTools()
 
+# TERMS #
+
+foreign_termaxis_to_terms = {
+    **termaxis_to_terms,
+    **parse_any.terms_from_termaxis('''
+        gender :  masculine feminine neuter
+        number :  singular dual plural
+        motion :  approached acquired associated departed leveraged surpassed
+        progress: atelic unfinished finished
+        tense  :  present past future
+        voice  :  active middle passive
+        mood   :  indicative subjunctive imperative optative
+        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
+        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
+    '''),
+    **parse_any.tokens_from_token('''
+        verb : release be go
+        noun : young-man soldier polity village person street gift 
+         circumnavigation bone hero fish oak city axe town 
+         master cow old-woman echo Clio crow vulture rug
+         giant tooth old-man property Greek winter Titan
+         light-ray shepherd guide neighbor ichor chaff
+         orator father man Demeter Socrates Pericles arrow
+         foundation shame Ares woman Thales Oedipus fire
+         Apollo knee wood Zeus liver dog ship ear water hand
+        # adjective:
+    '''),
+}
+
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
+
+parse = TermParsing(foreign_term_to_termaxis)
+
+defaults = DictSpace(
+    'defaults',
+    DictTupleIndexing([]),
+    {
+        **tag_defaults,
+        'noun':'man',
+    }
+)
+
+# annotations whose blank cells stand only for the terms of this language,
+# so that inflections are not indexed for every possible term
+finite_annotation = finite_annotation.restrict(foreign_termaxis_to_terms)
+pronoun_annotation = pronoun_annotation.restrict(foreign_termaxis_to_terms)
+possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_termaxis_to_terms)
+lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_termaxis_to_terms)
+
 # LANGUAGES #
 
 def definiteness(machine, tree, memory):
@@ -103,39 +152,6 @@ foreign_language = Language(
         {'n': definiteness}, # Greek needs annotations to simplify the definition of articles
     ]
 )
-
-# TERMS #
-
-foreign_termaxis_to_terms = {
-    **termaxis_to_terms,
-    **parse_any.terms_from_termaxis('''
-        gender :  masculine feminine neuter
-        number :  singular dual plural
-        motion :  approached acquired associated departed leveraged surpassed
-        progress: atelic unfinished finished
-        tense  :  present past future
-        voice  :  active middle passive
-        mood   :  indicative subjunctive imperative optative
-        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time company
-        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
-    '''),
-    **parse_any.tokens_from_token('''
-        verb : release be go
-        noun : young-man soldier polity village person street gift 
-         circumnavigation bone hero fish oak city axe town 
-         master cow old-woman echo Clio crow vulture rug
-         giant tooth old-man property Greek winter Titan
-         light-ray shepherd guide neighbor ichor chaff
-         orator father man Demeter Socrates Pericles arrow
-         foundation shame Ares woman Thales Oedipus fire
-         Apollo knee wood Zeus liver dog ship ear water hand
-        # adjective:
-    '''),
-}
-
-foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
-
-parse = TermParsing(foreign_term_to_termaxis)
 
 # DEMONSTRATIONS #
 
@@ -354,14 +370,6 @@ constant = {
     for (tag, axis) in foreign_term_to_termaxis.items()
 }
 
-defaults = DictSpace(
-    'defaults',
-    DictTupleIndexing([]),
-    {
-        **tag_defaults,
-        'noun':'man',
-    }
-)
 
 # stimuli are typically only subjects or direct-objects
 subjectivity_role_blacklist = parse.termmask(

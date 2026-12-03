@@ -45,6 +45,50 @@ deck_generation = DeckGeneration()
 list_tools = ListTools()
 rule_tools = RuleTools()
 
+# TERMS #
+
+foreign_termaxis_to_terms = {
+    **termaxis_to_terms,
+    **parse_any.terms_from_termaxis('''
+        gender :  masculine feminine neuter
+        number :  singular plural
+        motion :  approached acquired associated departed leveraged surpassed
+        progress: atelic unfinished finished
+        tense  :  present past future
+        voice  :  active passive
+        mood   :  indicative subjunctive imperative
+        role   :  agent patient stimulus possessor location interior surface presence aid lack interest time company
+        subjectivity: subject addressee direct-object indirect-object adverbial adnominal
+        degree :  positive comparative superlative
+    '''),
+    **parse_any.tokens_from_token('''
+        adjective:tall holy poor mean old nimble swift jovial
+        verb   :  be be-able want become go carry eat love advise capture hear
+        noun   :  man day hand night thing name son war air boy animal star tower horn sailor foundation echo phenomenon vine myth atom nymph comet 
+    '''),
+}
+
+foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
+
+parse = TermParsing(foreign_term_to_termaxis)
+
+defaults = DictSpace(
+    'defaults',
+    DictTupleIndexing([]),
+    {
+        **tag_defaults,
+        'noun':'man',
+    }
+)
+
+# annotations whose blank cells stand only for the terms of this language,
+# so that inflections are not indexed for every possible term
+finite_annotation = finite_annotation.restrict(foreign_termaxis_to_terms)
+nonfinite_annotation = nonfinite_annotation.restrict(foreign_termaxis_to_terms)
+pronoun_annotation = pronoun_annotation.restrict(foreign_termaxis_to_terms)
+possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_termaxis_to_terms)
+lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_termaxis_to_terms)
+
 # LANGUAGES #
 
 foreign_language = Language(
@@ -124,33 +168,6 @@ foreign_language = Language(
     substitutions = []
 )
 
-# TERMS #
-
-foreign_termaxis_to_terms = {
-    **termaxis_to_terms,
-    **parse_any.terms_from_termaxis('''
-        gender :  masculine feminine neuter
-        number :  singular plural
-        motion :  approached acquired associated departed leveraged surpassed
-        progress: atelic unfinished finished
-        tense  :  present past future
-        voice  :  active passive
-        mood   :  indicative subjunctive imperative
-        role   :  agent patient stimulus possessor location interior surface presence aid lack interest time company
-        subjectivity: subject addressee direct-object indirect-object adverbial adnominal
-        degree :  positive comparative superlative
-    '''),
-    **parse_any.tokens_from_token('''
-        adjective:tall holy poor mean old nimble swift jovial
-        verb   :  be be-able want become go carry eat love advise capture hear
-        noun   :  man day hand night thing name son war air boy animal star tower horn sailor foundation echo phenomenon vine myth atom nymph comet 
-    '''),
-}
-
-foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
-
-parse = TermParsing(foreign_term_to_termaxis)
-
 # DEMONSTRATIONS #
 
 foreign_demonstration = LanguageSpecificTextDemonstration(
@@ -183,14 +200,6 @@ constant = {
     for (tag, axis) in foreign_term_to_termaxis.items()
 }
 
-defaults = DictSpace(
-    'defaults',
-    DictTupleIndexing([]),
-    {
-        **tag_defaults,
-        'noun':'man',
-    }
-)
 
 # stimuli are typically only subjects or direct-objects
 subjectivity_role_blacklist = parse.termmask(
