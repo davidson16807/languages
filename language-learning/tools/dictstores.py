@@ -420,11 +420,9 @@ class DictLookup:
              if inpoint in self])
         return composition
     def fallback(self, other):
-        '''
-        Return a lookup that returns values from `other` for any key that is missing from `self`,
-        so that composition with it does not drop points that are missing from `self`.
-        '''
         return FallbackDictLookup(self, other)
+    def override(self, other):
+        return FallbackDictLookup(other, self)
     def __and__(self, other):
         '''
         Return the intersection of `self` with a `DictSet`s whose keys are disjoint with those of `self`.

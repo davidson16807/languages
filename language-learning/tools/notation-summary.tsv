@@ -1,9 +1,9 @@
 			
 	DictTupleIndexing	& | ^ - 	
-path    	DictList  	empty len in + * & -    fallback  override	
-space   	DictSpace  	empty len in + * & -    fallback  override
-field   	DictLookup 	empty len in ∘   & - [] fallback*          restrict*
-mask    	DictSet  	empty len in 	
+path    	DictList  	empty len in & - + *      fallback override	
+space   	DictSpace  	empty len in & - + *      fallback override
+field   	DictLookup 	empty len in & -     ∘ [] fallback override restrict 
+mask    	DictSet  	empty len in  	
         	DefaultDictLookup		
         	NestedDictLookup		
         	FallbackDictLookup		
