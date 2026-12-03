@@ -26,7 +26,7 @@ from tools.terms import (
     conjugation_population, declension_population, 
     case_usage_annotation, mood_usage_annotation, aspect_usage_annotation,
     case_usage_population, mood_usage_population, aspect_usage_population,
-    termaxis_to_terms,
+    terms_from_termaxis,
     tag_defaults, 
     parse_any,
     write, 
@@ -47,8 +47,8 @@ rule_tools = RuleTools()
 
 # TERMS #
 
-foreign_termaxis_to_terms = {
-    **termaxis_to_terms,
+foreign_terms_from_termaxis = {
+    **terms_from_termaxis,
     **parse_any.terms_from_termaxis('''
         gender :  masculine feminine neuter
         number :  singular plural
@@ -68,9 +68,9 @@ foreign_termaxis_to_terms = {
     '''),
 }
 
-foreign_term_to_termaxis = dict_bundles.map_from_bundle(foreign_termaxis_to_terms)
+foreign_termaxis_from_term = dict_bundles.map_from_bundle(foreign_terms_from_termaxis)
 
-parse = TermParsing(foreign_term_to_termaxis)
+parse = TermParsing(foreign_termaxis_from_term)
 
 defaults = DictSpace(
     'defaults',
@@ -83,10 +83,10 @@ defaults = DictSpace(
 
 # annotations whose blank cells stand only for the terms of this language,
 # so that inflections are not indexed for every possible term
-finite_annotation = finite_annotation.restrict(foreign_termaxis_to_terms)
-pronoun_annotation = pronoun_annotation.restrict(foreign_termaxis_to_terms)
-possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_termaxis_to_terms)
-lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_termaxis_to_terms)
+finite_annotation = finite_annotation.restrict(foreign_terms_from_termaxis)
+pronoun_annotation = pronoun_annotation.restrict(foreign_terms_from_termaxis)
+possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_terms_from_termaxis)
+lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_terms_from_termaxis)
 
 # LANGUAGES #
 
@@ -239,12 +239,12 @@ demonstrations = [
 
 axis = {
     axis: DictSpace(axis, DictTupleIndexing([axis]), {axis: tags})
-    for (axis, tags) in foreign_termaxis_to_terms.items()
+    for (axis, tags) in foreign_terms_from_termaxis.items()
 }
 
 constant = {
     tag: DictSpace(tag, DictTupleIndexing([axis]), {axis: tag})
-    for (tag, axis) in foreign_term_to_termaxis.items()
+    for (tag, axis) in foreign_termaxis_from_term.items()
 }
 
 
@@ -502,9 +502,9 @@ write(f'{deck_path}/participle-declension.{deck_format}',
               & constant['atelic'])
         ),
         tag_templates ={
-            'test'    : parse.termaxis_to_term('lexical definite associated agent subject'),
-            'dummy'      : parse.termaxis_to_term('lexical 3 singular'),
-            'participle' : parse.termaxis_to_term('lexical definite participle subject'),
+            'test'    : parse.term_from_termaxis('lexical definite associated agent subject'),
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'participle' : parse.term_from_termaxis('lexical definite participle subject'),
         },
     ))
 """

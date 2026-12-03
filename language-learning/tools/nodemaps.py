@@ -304,7 +304,7 @@ class RuleSyntax:
     def order_noun_phrase(self, treemap, phrase):
         rules = [element for element in phrase.content if isinstance(element, Rule)]
         nonrules = [element for element in phrase.content if not isinstance(element, Rule)]
-        part_to_words = {
+        words_from_part = {
             part: [rule
                 for rule in rules
                 if rule.tag == part]
@@ -314,7 +314,7 @@ class RuleSyntax:
             phrase.tags, 
             treemap.map([element
                         for part in self.noun_phrase_order
-                        for element in part_to_words[part]
+                        for element in words_from_part[part]
             ]))
 
 class RuleFormatting:

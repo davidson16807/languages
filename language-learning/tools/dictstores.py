@@ -51,7 +51,7 @@ class DictList:
         assert type(other) == DictSpace
         return self*DictSpace('fallback',
                         other.indexing - self.indexing,
-                        other.key_to_values)
+                        other.values_from_key)
     def override(self, other):
         return other.fallback(self)
     def __add__(self, other):
@@ -126,60 +126,60 @@ class DictSpace:
     '''
     `DictSpace` is a representation for all possible states that could be assumed by a dictionary,
     given that the dictionary has a set of keys, and each key has a set of values that could be assigned, 
-    as defined by a dictionary, `key_to_values`.
+    as defined by a dictionary, `values_from_key`.
     It supports both deterministic traversal and performant tests for memberships
     '''
-    def __init__(self, name, indexing, key_to_values):
-        missing = [key for key in indexing.keys if key not in key_to_values.keys()]
+    def __init__(self, name, indexing, values_from_key):
+        missing = [key for key in indexing.keys if key not in values_from_key.keys()]
         if missing:
             raise ValueError(f'DictSpace indexing is missing keys: ' + ', '.join(missing))
-        # missing = [key for key in key_to_values.keys() if key not in indexing.keys or type(key_to_values[key]) in {set,list}]
+        # missing = [key for key in values_from_key.keys() if key not in indexing.keys or type(values_from_key[key]) in {set,list}]
         # if missing:
-        #     raise ValueError(f'DictSpace key_to_values is missing keys: ' + ', '.join(missing))
+        #     raise ValueError(f'DictSpace values_from_key is missing keys: ' + ', '.join(missing))
         constants = [key 
-            for (key, values) in key_to_values.items()
+            for (key, values) in values_from_key.items()
             if type(values) not in {set, list}]
         self.name = name
         self.indexing = indexing | DictTupleIndexing(constants)
-        # self.key_to_values = key_to_values
-        self.key_to_values = {
+        # self.values_from_key = values_from_key
+        self.values_from_key = {
             key: (values if type(values) in {set, list} else [values])
-            for key, values in key_to_values.items()
+            for key, values in values_from_key.items()
         }
     def __str__(self):
         return '\n'.join([
             f'DictSpace {self.name}:',
             f'[{len(self)} rows]',
-            *[f'{key:10}:{values}' for (key,values) in self.key_to_values.items()],
+            *[f'{key:10}:{values}' for (key,values) in self.values_from_key.items()],
         ])
     def __repr__(self):
         return '\n'.join([
             f'DictSpace {self.name}:',
             f'[{len(self)} rows]',
-            *[f'{key:10}:{values}' for (key,values) in self.key_to_values.items()],
+            *[f'{key:10}:{values}' for (key,values) in self.values_from_key.items()],
         ])
     def __contains__(self, dictkey):
         assert type(dictkey) in {dict}
         return all([
             key in dictkey and dictkey[key] in values
-            for (key,values) in self.key_to_values.items()])
+            for (key,values) in self.values_from_key.items()])
         # return all([
-        #     key in self.key_to_values and value in self.key_to_values[key]
+        #     key in self.values_from_key and value in self.values_from_key[key]
         #     for (key,value) in dictkey.items()])
     def __iter__(self):
-        return self.indexing.tuplekeys(self.key_to_values).__iter__()
+        return self.indexing.tuplekeys(self.values_from_key).__iter__()
     def __len__(self):
-        return math.prod([len(self.key_to_values[key]) for key in self.indexing])
+        return math.prod([len(self.values_from_key[key]) for key in self.indexing])
     def empty(self):
-        return not any([value for value in self.key_to_values.values()])
+        return not any([value for value in self.values_from_key.values()])
     def fallback(self, other):
         indexing = self.indexing | other.indexing
         assert type(other) == DictSpace
         return DictSpace(
             f'({self.name}) ? ({other.name})',
             indexing,
-            {**other.key_to_values,
-             **self.key_to_values})
+            {**other.values_from_key,
+             **self.values_from_key})
     def override(self, other):
         indexing = other.indexing | self.indexing
         assert type(other) in {DictSpace, DictList}
@@ -187,12 +187,12 @@ class DictSpace:
             return DictSpace(
                 f'({self.name}), ({other.name})',
                 indexing,
-                {**self.key_to_values, 
-                 **other.key_to_values})
+                {**self.values_from_key, 
+                 **other.values_from_key})
         elif type(other) == DictList:
             return other*DictSpace('fallback',
                             self.indexing - other.indexing,
-                            self.key_to_values)
+                            self.values_from_key)
     def __add__(self, other):
         '''
         Return the concatenation of two `DictList`s.
@@ -244,8 +244,8 @@ class DictSpace:
             result = DictSpace(
                 name, indexing,
                 {
-                    **self.key_to_values,
-                    **other.key_to_values,
+                    **self.values_from_key,
+                    **other.values_from_key,
                 })
             return result
     def __and__(self, other):

@@ -38,13 +38,13 @@ class CellAnnotation:
     When a predifined keyword occurs within the cell contents of a header row or column, 
      the row or column associated with that header is marked as having that keyword 
      for an associated attribute.
-    Keywords are indicated by keys within `term_to_termaxis`.
+    Keywords are indicated by keys within `termaxis_from_term`.
     Keywords that are not known at the time of execution may be 
-     indicated using `header_column_id_to_termaxis`, 
+     indicated using `termaxis_from_header_column_id`, 
      which marks all cell contents of a given column as keywords for a given attribute.
 
     As an example, if a header row is marked 'green', and 'green' is a type of 'color',
-     then `term_to_termaxis` may store 'green':'color' as a key:value pair.
+     then `termaxis_from_term` may store 'green':'color' as a key:value pair.
     Anytime 'green' is listed in a header row or column, 
      all contents of the row or column associated with that header cell 
      will be marked as having the color 'green'.
@@ -55,25 +55,25 @@ class CellAnnotation:
     The second representation is a list where each element is annotation,
      i.e., a dict of attribute:keyword where cell contents are associated with a given attribute, `cell_termaxis`.
     '''
-    def __init__(self, cell_termaxis, term_to_termaxis, 
-            header_row_id_to_termaxis, header_column_id_to_termaxis,
+    def __init__(self, cell_termaxis, termaxis_from_term, 
+            termaxis_from_header_row_id, termaxis_from_header_column_id,
             default_attributes, canton_value='*', debug=False):
         self.cell_termaxis = cell_termaxis
-        self.term_to_termaxis = term_to_termaxis
-        self.header_column_id_to_termaxis = header_column_id_to_termaxis
-        self.header_row_id_to_termaxis = header_row_id_to_termaxis
+        self.termaxis_from_term = termaxis_from_term
+        self.termaxis_from_header_column_id = termaxis_from_header_column_id
+        self.termaxis_from_header_row_id = termaxis_from_header_row_id
         self.default_attributes = default_attributes
         self.canton_value = canton_value
         self.debug = debug
-    def restrict(self, termaxis_to_terms):
+    def restrict(self, terms_from_termaxis):
         '''
         Return a `CellAnnotation` whose default list of terms for each termaxis
-        only includes terms that are listed in `termaxis_to_terms`,
+        only includes terms that are listed in `terms_from_termaxis`,
         so that blank cells stand only for the terms of a language and are not indexed for every possible term.
         '''
-        return CellAnnotation(self.cell_termaxis, self.term_to_termaxis,
-            self.header_row_id_to_termaxis, self.header_column_id_to_termaxis,
-            {termaxis: [term for term in terms if term in termaxis_to_terms.get(termaxis, terms)]
+        return CellAnnotation(self.cell_termaxis, self.termaxis_from_term,
+            self.termaxis_from_header_row_id, self.termaxis_from_header_column_id,
+            {termaxis: [term for term in terms if term in terms_from_termaxis.get(termaxis, terms)]
                        if type(terms) in {list} else terms
              for termaxis, terms in self.default_attributes.items()},
             self.canton_value, self.debug)
@@ -88,10 +88,10 @@ class CellAnnotation:
                 for j, cell in enumerate(row):
                     if cell == self.canton_value:
                         header_column_count = max(header_column_count, j+1)
-                    if i in self.header_row_id_to_termaxis:
-                        column_based_attributes[j][self.header_row_id_to_termaxis[i]] = cell
-                    elif cell in self.term_to_termaxis:
-                        column_based_attributes[j][self.term_to_termaxis[cell]] = cell
+                    if i in self.termaxis_from_header_row_id:
+                        column_based_attributes[j][self.termaxis_from_header_row_id[i]] = cell
+                    elif cell in self.termaxis_from_term:
+                        column_based_attributes[j][self.termaxis_from_term[cell]] = cell
                     elif cell and cell!=self.canton_value:
                         raise ValueError(f'The cell at row {i}, column {j} contains an invalid term: "{cell}"')
             else:
@@ -100,10 +100,10 @@ class CellAnnotation:
                 if len(row) >= header_column_count:
                     for i in range(header_column_count):
                         cell = row[i]
-                        if i in self.header_column_id_to_termaxis:
-                            row_based_attributes[self.header_column_id_to_termaxis[i]] = cell
-                        elif cell in self.term_to_termaxis:
-                            row_based_attributes[self.term_to_termaxis[cell]] = cell
+                        if i in self.termaxis_from_header_column_id:
+                            row_based_attributes[self.termaxis_from_header_column_id[i]] = cell
+                        elif cell in self.termaxis_from_term:
+                            row_based_attributes[self.termaxis_from_term[cell]] = cell
                     for i in range(header_column_count,len(row)):
                         cell = row[i]
                         if cell and (row_based_attributes or column_based_attributes[i]):

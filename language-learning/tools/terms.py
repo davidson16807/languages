@@ -32,7 +32,7 @@ from tools.cards import CardFormatting
 
 dict_bundles = DictBundles()
 
-case_episemaxis_to_episemes = {
+episemes_from_case_episemaxis = {
     # NOTE: "role" is used in the sense of "semantic role", a.k.a. "thematic relation": https://en.wikipedia.org/wiki/Thematic_relation
     #   In our analysis, the "role" forms one part (an "episeme") of what is referred to here as "semantic case" (a "seme").
     #   The other part of semantic case is referred to as "motion", which is defined below.
@@ -78,7 +78,7 @@ case_episemaxis_to_episemes = {
     'volition':         'proactive reactive voluntary involuntary'.split(),
 }
 
-mood_episemaxis_to_episemes = {
+episemes_from_mood_episemaxis = {
     # NOTE: "evidentiality", "logic", "confidence", etc. are small parts ("episemes") to a larger part (a "seme") of meaning known as the "semantic mood".
     # A "seme" is simply the domain of any map "seme→tag" that creates distinction 
     #  between the meaning that the speaker intends to convey and the grammatical decision that could be interpreted by the audience.
@@ -122,7 +122,7 @@ mood_episemaxis_to_episemes = {
     'irony':            'ironic unironic'.split(),
 }
 
-aspect_episemaxis_to_episemes = {
+episemes_from_aspect_episemaxis = {
     # NOTE: "duration", "consistency", etc. form what is known as the "semantic aspect".
     # The "semantic aspect" is an instance of a broader concept that we refer to as "seme".
     # A "seme" is simply the domain of any map "seme→tag" that creates distinction 
@@ -147,7 +147,7 @@ aspect_episemaxis_to_episemes = {
     'distribution':        'centralized decentralized undistributed'.split(),
 }
 
-tagaxis_to_tags = {
+tags_from_tagaxis = {
 
     # needed to lookup the argument that is used to demonstrate a verb
     'language-type':  'native foreign'.split(), 
@@ -284,20 +284,20 @@ tagaxis_to_tags = {
     'verb-form':  'finite infinitive participle gerundive gerund adverbial supine group'.split(),
 }
 
-tag_to_tagaxis = dict_bundles.map_from_bundle(tagaxis_to_tags)
-episemes_to_case_episemaxis = dict_bundles.map_from_bundle(case_episemaxis_to_episemes)
-episemes_to_mood_episemaxis = dict_bundles.map_from_bundle(mood_episemaxis_to_episemes)
-episemes_to_aspect_episemaxis = dict_bundles.map_from_bundle(aspect_episemaxis_to_episemes)
+tagaxis_from_tag = dict_bundles.map_from_bundle(tags_from_tagaxis)
+case_episemaxis_from_episemes = dict_bundles.map_from_bundle(episemes_from_case_episemaxis)
+mood_episemaxis_from_episemes = dict_bundles.map_from_bundle(episemes_from_mood_episemaxis)
+aspect_episemaxis_from_episemes = dict_bundles.map_from_bundle(episemes_from_aspect_episemaxis)
 
-termaxis_to_terms = {
-    **tagaxis_to_tags,
-    **case_episemaxis_to_episemes,
-    **mood_episemaxis_to_episemes,
-    **aspect_episemaxis_to_episemes,
+terms_from_termaxis = {
+    **tags_from_tagaxis,
+    **episemes_from_case_episemaxis,
+    **episemes_from_mood_episemaxis,
+    **episemes_from_aspect_episemaxis,
 }
 
-term_to_termaxis = dict_bundles.map_from_bundle(termaxis_to_terms)
-parse_any = TermParsing(term_to_termaxis)
+termaxis_from_term = dict_bundles.map_from_bundle(terms_from_termaxis)
+parse_any = TermParsing(termaxis_from_term)
 
 verbial_declension_hashing = parse_any.tokenindexing('verb voice number gender case script')
 
@@ -397,37 +397,37 @@ declension_template_lookups = DictLookup(
     })
 
 finite_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {0:'verb'}, 
-    {**tagaxis_to_tags, 'script':'latin', 'verb-form':'finite'})
+    'inflection', tagaxis_from_tag, {}, {0:'verb'}, 
+    {**tags_from_tagaxis, 'script':'latin', 'verb-form':'finite'})
 nonfinite_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {0:'verb'},
-    {**tagaxis_to_tags, 'script':'latin', 'verb-form':'infinitive'})
+    'inflection', tagaxis_from_tag, {}, {0:'verb'},
+    {**tags_from_tagaxis, 'script':'latin', 'verb-form':'infinitive'})
 personal_pronoun_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {}, 
-    {**tagaxis_to_tags, 'script':'latin', 'noun-form':'personal'})
+    'inflection', tagaxis_from_tag, {}, {}, 
+    {**tags_from_tagaxis, 'script':'latin', 'noun-form':'personal'})
 pronoun_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {}, 
-    {**tagaxis_to_tags, 'script':'latin'})
+    'inflection', tagaxis_from_tag, {}, {}, 
+    {**tags_from_tagaxis, 'script':'latin'})
 possessive_pronoun_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {},
-    {**tagaxis_to_tags, 'script':'latin', 'noun-form':'personal-possessive'})
+    'inflection', tagaxis_from_tag, {}, {},
+    {**tags_from_tagaxis, 'script':'latin', 'noun-form':'personal-possessive'})
 lexical_noun_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {0:'noun'},
-    {**tagaxis_to_tags, 'script':'latin', 'noun-form':'lexical', 'person':'3'})
+    'inflection', tagaxis_from_tag, {}, {0:'noun'},
+    {**tags_from_tagaxis, 'script':'latin', 'noun-form':'lexical', 'person':'3'})
 emoji_noun_adjective_annotation  = CellAnnotation(
-    'inflection', tag_to_tagaxis, {}, {0:'adjective',1:'noun'},
-    {**tagaxis_to_tags, 'script':'latin', 'noun-form':'lexical', 'person':'3'})
+    'inflection', tagaxis_from_tag, {}, {0:'adjective',1:'noun'},
+    {**tags_from_tagaxis, 'script':'latin', 'noun-form':'lexical', 'person':'3'})
 emoji_noun_verb_annotation = RowAnnotation('flag noun verb emoji'.split())
 emoji_verb_annotation = RowAnnotation('flag template verb emoji'.split())
 emoji_noun_declensions_annotation = CellAnnotation(
-    'inflection', term_to_termaxis, {}, {}, termaxis_to_terms)
+    'inflection', termaxis_from_term, {}, {}, terms_from_termaxis)
 mood_annotation = CellAnnotation(
     'inflection', {}, {0:'column'}, {0:'mood'}, {'script':'latin'})
 declension_verb_annotation = CellAnnotation(
-    'inflection', tag_to_tagaxis, {0:'language'}, {1:'verb'}, 
+    'inflection', tagaxis_from_tag, {0:'language'}, {1:'verb'}, 
     {'script':'latin', 'verb-form':'finite','gender':['masculine','feminine','neuter']})
 template_verb_annotation = CellAnnotation(
-    'verb', term_to_termaxis, {0:'template'}, {}, {})
+    'verb', termaxis_from_term, {0:'template'}, {}, {})
 template_dummy_annotation = RowAnnotation('flag subjectivity verb voice valency dummy-motion dummy-role dummy-subjectivity dummy-definiteness dummy-noun'.split())
 template_tree_annotation = RowAnnotation('flag valency subjectivity tree'.split())
 noun_template_annotation = RowAnnotation('noun template'.split())
@@ -490,8 +490,8 @@ template_tree_lookup = (
 )
 
 case_usage_dict = {
-    **case_episemaxis_to_episemes,
-    'script':tagaxis_to_tags['script'],
+    **episemes_from_case_episemaxis,
+    'script':tags_from_tagaxis['script'],
 }
 case_usage_annotation = CellAnnotation('case', 
     dict_bundles.map_from_bundle(case_usage_dict), {0:'column'}, {}, {})
@@ -506,24 +506,24 @@ case_usage_population = NestedLookupPopulation(
     KeyEvaluation('case')
 )
 
-mood_usage_annotation = CellAnnotation('mood', dict_bundles.map_from_bundle(mood_episemaxis_to_episemes), {0:'column'}, {}, {}, debug=True)
+mood_usage_annotation = CellAnnotation('mood', dict_bundles.map_from_bundle(episemes_from_mood_episemaxis), {0:'column'}, {}, {}, debug=True)
 mood_usage_population = NestedLookupPopulation(
     DefaultDictLookup('mood-usage', 
         DictTupleIndexing(
-            [key for key in mood_episemaxis_to_episemes.keys()],
-            mood_episemaxis_to_episemes,
+            [key for key in episemes_from_mood_episemaxis.keys()],
+            episemes_from_mood_episemaxis,
         ),
         lambda dictkey: DictLookup('grammatical-mood-columns',
             DictKeyIndexing('column'))),
     KeyEvaluation('mood')
 )
 
-aspect_usage_annotation = CellAnnotation('aspect', dict_bundles.map_from_bundle(aspect_episemaxis_to_episemes), {0:'column'}, {}, {})
+aspect_usage_annotation = CellAnnotation('aspect', dict_bundles.map_from_bundle(episemes_from_aspect_episemaxis), {0:'column'}, {}, {})
 aspect_usage_population = NestedLookupPopulation(
     DefaultDictLookup('aspect-usage', 
         DictTupleIndexing(
-            [key for key in aspect_episemaxis_to_episemes.keys()],
-            aspect_episemaxis_to_episemes,
+            [key for key in episemes_from_aspect_episemaxis.keys()],
+            episemes_from_aspect_episemaxis,
         ),
         lambda dictkey: DictLookup('grammatical-aspect-columns',
             DictKeyIndexing('column'))),
@@ -531,7 +531,7 @@ aspect_usage_population = NestedLookupPopulation(
     # debug=True
 )
 
-nouns_to_depictions = {
+depictions_from_nouns = {
     'animal':'cow',
     'thing':'bolt',
     'phenomenon': 'eruption',
@@ -545,7 +545,7 @@ LanguageSpecificTextDemonstration = TextDemonstration(
 )
 
 LanguageSpecificEmojiDemonstration = EmojiDemonstration(
-    nouns_to_depictions,
+    depictions_from_nouns,
     emoji_noun_adjective_population.index(
         emoji_noun_adjective_annotation.annotate(
             tsv_parsing.rows('data/inflection/emoji/noun-adjectives.tsv'))),

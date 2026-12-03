@@ -235,7 +235,7 @@ class EnglishListSubstitution:
                 aspect = 'perfective-progressive'
         else:
             aspect = 'simple'
-        aspect_to_tree = {
+        tree_from_aspect = {
             'arrested':               [['passive','simple', 'implicit', 'v', 'halt'], 'from', 'finite', ['unfinished', tree]],
             'paused':                 [['active', 'simple', 'implicit', 'v', 'pause'], 'finite', ['unfinished', tree]],
             'resumed':                [['active', 'simple', 'implicit', 'v', 'resume'], 'finite', ['unfinished', tree]],
@@ -249,7 +249,7 @@ class EnglishListSubstitution:
         }
         # if (memory['verb'], progress, tense, memory['mood']) == ('go', 'finished', 'present', 'indicative'):
         #     breakpoint()
-        return aspect_to_tree[aspect]
+        return tree_from_aspect[aspect]
         # return [*preverb, *verb, *postverb]
     def voice(self, machine, tree, memory):
         '''creates auxillary verb phrases when necessary to express voice'''
@@ -341,7 +341,7 @@ class EnglishRuleSyntax(RuleSyntax):
     def order_noun_phrase(self, treemap, phrase):
         rules = [element for element in phrase.content if isinstance(element, Rule)]
         nonrules = [element for element in phrase.content if not isinstance(element, Rule)]
-        part_to_words = {
+        words_from_part = {
             part: [rule
                 for rule in rules
                 if rule.tag == part]
@@ -349,11 +349,11 @@ class EnglishRuleSyntax(RuleSyntax):
         }
         # only one determiner may exist
         # personal possessives
-        part_to_words['det'] = (
+        words_from_part['det'] = (
             [rule
                 for rule in rules
                 if rule.tag == 'det' and rule.tags['noun-form']=='personal-possessive']
-            or part_to_words['det']
+            or words_from_part['det']
         )
         '''
         Adjectives must occur in a certain order, starting with quantities.
@@ -362,18 +362,18 @@ class EnglishRuleSyntax(RuleSyntax):
         so they are the only adjectives that must occur with others in our decks.
         '''
         quantities = {'one', 'two', 'three', 'few', 'many', 'lot of'}
-        part_to_words['adj'] = []
-        part_to_words['adj'] += [rule
+        words_from_part['adj'] = []
+        words_from_part['adj'] += [rule
             for rule in rules
             if rule.tag == 'adj' and rule.content[-1] in quantities]
-        part_to_words['adj'] += [rule
+        words_from_part['adj'] += [rule
             for rule in rules
             if rule.tag == 'adj' and rule.content[-1] not in quantities]
         return Rule(phrase.tag, 
             phrase.tags, 
             treemap.map([element
                         for part in self.noun_phrase_structure
-                        for element in part_to_words[part]
+                        for element in words_from_part[part]
             ]))
 
 

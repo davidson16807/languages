@@ -1,12 +1,12 @@
 import csv_functions
 
 def format_foreign(foreign):
-	return conjugated_to_infinitives[foreign] if foreign in conjugated_to_infinitives else foreign
+	return infinitives_from_conjugated[foreign] if foreign in infinitives_from_conjugated else foreign
 
 def format_english(english, foreign):
-	return f'{english_to_frequency(english.strip())} to {english}' if foreign in conjugated_to_infinitives else f'{english_to_frequency(english.strip())} {english}'
+	return f'{frequency_from_english(english.strip())} to {english}' if foreign in infinitives_from_conjugated else f'{frequency_from_english(english.strip())} {english}'
 
-def foreign_to_english_card(emoji, part_of_speech, english, foreign):
+def english_from_foreign_card_card(emoji, part_of_speech, english, foreign):
 	emoji_style = "font-size:3em; font-family: 'Twemoji', 'Twemoji Mozilla', 'Segoe UI Emoji', 'Noto Color Emoji', 'sans-serif'"
 	return f'''<br/>
 	<div style="font-size:5em">{english}</div>
@@ -15,7 +15,7 @@ def foreign_to_english_card(emoji, part_of_speech, english, foreign):
 	<div style="{emoji_style}">{emoji}</div>
 	<div style="font-size:large">{foreign}</div><br/>'''.replace('\n','')
 
-def english_to_foreign_card(emoji, part_of_speech, foreign, english):
+def foreign_from_english_card(emoji, part_of_speech, foreign, english):
 	emoji_style = "font-size:3em; font-family: 'Twemoji', 'Twemoji Mozilla', 'Segoe UI Emoji', 'Noto Color Emoji', 'sans-serif'"
 	return f'''<br/>
 	<div style="{emoji_style}">{emoji}</div>
@@ -25,9 +25,9 @@ def english_to_foreign_card(emoji, part_of_speech, foreign, english):
 	<div style="font-size:5em">{english}</div>'''.replace('\n','')
 
 vocabulary = csv_functions.tuples_from_csv('vocabulary-sequence.tsv')
-english_to_foreign_lookup = csv_functions.setdict_from_tuples(vocabulary, 
+foreign_from_english_lookup = csv_functions.setdict_from_tuples(vocabulary, 
 	['emoji','part-of-speech','foreign','frequency','english'], ['english','part-of-speech'],['foreign'])
-foreign_to_english_lookup = csv_functions.setdict_from_tuples(vocabulary, 
+english_from_foreign_lookup = csv_functions.setdict_from_tuples(vocabulary, 
 	['emoji','part-of-speech','foreign','frequency','english'], ['foreign','part-of-speech'],['english'])
 
 english_prompts = set()
@@ -38,7 +38,7 @@ for i, (emoji, part_of_speech, foreign, frequency, english) in enumerate(vocabul
 	# print(emoji, part_of_speech, foreign, english) 
 	if english not in english_prompts:
 		english_prompts.add(english)
-		print(english_to_foreign_card(emoji, part_of_speech, english, '; '.join(english_to_foreign_lookup[(english, part_of_speech)])))
+		print(foreign_from_english_card(emoji, part_of_speech, english, '; '.join(foreign_from_english_lookup[(english, part_of_speech)])))
 	if foreign not in foreign_prompts:
 		foreign_prompts.add(foreign)
-		print(foreign_to_english_card(emoji, part_of_speech, foreign, '; '.join(foreign_to_english_lookup[(foreign, part_of_speech)])))
+		print(english_from_foreign_card_card(emoji, part_of_speech, foreign, '; '.join(english_from_foreign_lookup[(foreign, part_of_speech)])))

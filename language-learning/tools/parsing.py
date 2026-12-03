@@ -51,9 +51,9 @@ class TokenParsing:
             return [token for token in tokens if token]
         uncommented = re.sub(self.comment_regex,'',string)
         itemtokens = [itemtoken(row) for row in uncommented.split(':')]
-        token_to_text = [[last[-1], current[:-1] if i < len(itemtokens)-2 else current]
+        text_from_token = [[last[-1], current[:-1] if i < len(itemtokens)-2 else current]
             for i, (last,current) in enumerate(zip(itemtokens[:-1],itemtokens[1:]))]
-        keys = sorted([item[0] for item in token_to_text])
+        keys = sorted([item[0] for item in text_from_token])
         dupes = list(set(keys[::2]) & set(keys[1::2]))
         assert not dupes, (
                     '\n'.join([
@@ -63,7 +63,7 @@ class TokenParsing:
                         *[str(dupe) for dupe in dupes]
                     ]))
         result = {item[0] : item[1]
-            for item in token_to_text}
+            for item in text_from_token}
         return result
     def tokenindexing(self, header):
         return DictTupleIndexing(self.tokens(header))
@@ -82,15 +82,15 @@ class TermParsing(TokenParsing):
     '''
     Parses native data structures that are populated by strings that represent terms, and termaxes.
     "Terms" are tokens that assume one of several values that are known ahead of time.
-    Each terms has a single "Termaxis" associated with it, as given by `term_to_termaxis`.
+    Each terms has a single "Termaxis" associated with it, as given by `termaxis_from_term`.
     `TermParsing` leverages the above guarantees to simplify deck construction and guarantee validity.
-    An error is generated if tokens do not match any known term name from `term_to_termaxis`.
+    An error is generated if tokens do not match any known term name from `termaxis_from_term`.
     '''
-    def __init__(self, term_to_termaxis):
+    def __init__(self, termaxis_from_term):
         super().__init__()
-        self._term_to_termaxis = term_to_termaxis
-        self._terms = set(term_to_termaxis.keys())
-        self._termaxes = set(term_to_termaxis.values())
+        self._termaxis_from_term = termaxis_from_term
+        self._terms = set(termaxis_from_term.keys())
+        self._termaxes = set(termaxis_from_term.values())
     def term(self, string):
         stripped = string.strip()
         assert stripped in self._terms, f'term is invalid: {stripped}'
@@ -121,7 +121,7 @@ class TermParsing(TokenParsing):
             if cell not in self._terms]
         assert not invalid, f'The following terms are invalid: {invalid}'
         termaxispoints = [
-            tuple([self._term_to_termaxis[cell] 
+            tuple([self._termaxis_from_term[cell] 
                    for cell in row])
             for row in tokenpoints]
         termaxis_signatures = set(termaxispoints)
@@ -158,11 +158,11 @@ class TermParsing(TokenParsing):
             return result
         else:
             '''
-            term_to_termaxis guarantees that to each term there is a known termaxis
+            termaxis_from_term guarantees that to each term there is a known termaxis
             since termaxis is completely determined by term, 
             term_from_termaxis() is uniquely determined by a list of terms
             '''
-            items = [[self._term_to_termaxis[term], term]
+            items = [[self._termaxis_from_term[term], term]
                 for term in self.terms(string)]
             keys = sorted([item[0] for item in items])
             dupes = list(set(keys[::2]) & set(keys[1::2]))
@@ -184,7 +184,7 @@ class TermParsing(TokenParsing):
             return result
         else:
             values = self.terms(string)
-            term_termaxes = [[value, self._term_to_termaxis[value]]
+            term_termaxes = [[value, self._termaxis_from_term[value]]
                 for value in values]
             termaxes = [termaxis for (term,termaxis) in term_termaxes]
             result = {}

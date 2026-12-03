@@ -47,7 +47,7 @@ def TextDemonstration(
     return LanguageSpecificTextDemonstration
 
 def EmojiDemonstration(
-            nouns_to_depictions,
+            depictions_from_nouns,
             noun_adjective_lookups,
             noun_verb_lookups,
             noun_declension_lookups,
@@ -103,8 +103,8 @@ def EmojiDemonstration(
                         noun({**tags, 'noun-form':'lexical'}, tag_templates))
                 else:
                     depiction = ('missing' if 'noun' not in tags 
-                        else tags['noun'] if tags['noun'] not in nouns_to_depictions 
-                        else nouns_to_depictions[tags['noun']])
+                        else tags['noun'] if tags['noun'] not in depictions_from_nouns 
+                        else depictions_from_nouns[tags['noun']])
                     alttags = {**tags, 'noun':depiction}
                     result = (noun_adjective_lookups[tags] if tags in noun_adjective_lookups
                         else noun_verb_lookups[tags] if tags in noun_verb_lookups

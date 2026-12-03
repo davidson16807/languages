@@ -6,27 +6,27 @@ import inflection
 
 import csv_functions
 
-english_to_emoji_tuples = csv_functions.tuples_from_csv('../emoji/vocabulary.tsv')
-english_to_emoji = csv_functions.function_from_dict(
-	csv_functions.dict_from_tuples(english_to_emoji_tuples, ['emoji','part-of-speech','english'], ['english','part-of-speech']),
+emoji_from_english_tuples = csv_functions.tuples_from_csv('../emoji/vocabulary.tsv')
+emoji_from_english = csv_functions.function_from_dict(
+	csv_functions.dict_from_tuples(emoji_from_english_tuples, ['emoji','part-of-speech','english'], ['english','part-of-speech']),
 	sentinel = '') 
-english_to_emoji_fallback = csv_functions.function_from_dict(
-	csv_functions.dict_from_tuples(english_to_emoji_tuples, ['emoji','part-of-speech','english'], ['english'],['emoji']),
+emoji_fallback_from_english = csv_functions.function_from_dict(
+	csv_functions.dict_from_tuples(emoji_from_english_tuples, ['emoji','part-of-speech','english'], ['english'],['emoji']),
 	sentinel = '')
 
 english_banned_words = set(csv_functions.lines_from_file('../english/banned-words.tsv'))
 
 english_frequency = csv_functions.tuples_from_csv('../english/vocabulary/frequency_from_subtitles.txt', delimeter=' ')
-frequency_to_english = [english for (english, frequency) in english_frequency]
-english_to_frequency = csv_functions.function_from_dict(
+english_from_frequency = [english for (english, frequency) in english_frequency]
+frequency_from_english = csv_functions.function_from_dict(
 	{english:int(frequency) for (english, frequency) in english_frequency},
 	sentinel=0)
 
 frequency_tally_tuples = csv_functions.tuples_from_csv('frequency-tallies.tsv')
-word_to_frequency_lookup = collections.defaultdict(lambda: 0)
+frequency_from_word_lookup = collections.defaultdict(lambda: 0)
 for part_of_speech, word, frequency in frequency_tally_tuples:
-	word_to_frequency_lookup[part_of_speech, word] += int(frequency)
-word_to_frequency = csv_functions.function_from_dict(word_to_frequency_lookup)
+	frequency_from_word_lookup[part_of_speech, word] += int(frequency)
+frequency_from_word = csv_functions.function_from_dict(frequency_from_word_lookup)
 
 exceptional_vocabulary_tuples = [
 	*csv_functions.tuples_from_csv('manually_translated_parts_of_speech.tsv'),
@@ -39,14 +39,14 @@ exceptional_vocabulary_set = {
 }
 
 spanish_english = csv_functions.tuples_from_csv('vocabulary-definition-source.tsv')
-spanish_to_english_by_definition_lookup = csv_functions.dict_from_tuples(spanish_english, 
+english_from_spanish_by_definition_lookup = csv_functions.dict_from_tuples(spanish_english, 
 	['spanish','part-of-speech','lemma','text'], ['spanish','part-of-speech'], ['text'])
-spanish_to_english_by_definition = csv_functions.function_from_dict(spanish_to_english_by_definition_lookup)
+english_from_spanish_by_definition = csv_functions.function_from_dict(english_from_spanish_by_definition_lookup)
 
 english_spanish = csv_functions.tuples_from_csv('vocabulary-translation-source.tsv')
-spanish_to_english_by_translation_lookup = csv_functions.setdict_from_tuples(english_spanish, [
+english_from_spanish_by_translation_lookup = csv_functions.setdict_from_tuples(english_spanish, [
 	'english','part-of-speech','spanish'], ['spanish','part-of-speech'])
-spanish_to_english_by_translation = csv_functions.function_from_dict(spanish_to_english_by_translation_lookup)
+english_from_spanish_by_translation = csv_functions.function_from_dict(english_from_spanish_by_translation_lookup)
 
 def get_common_translations(valid_translations, frequency_function, frequency_range_factor):
 	if not valid_translations:
@@ -60,30 +60,30 @@ def get_common_translations(valid_translations, frequency_function, frequency_ra
 
 exceptional_parts_of_speech = {'article', 'preposition', 'pronoun', 'conjunction', 'interjection', 'particle', 'determiner'}
 
-words = [(part_of_speech, word) for (part_of_speech, word) in word_to_frequency_lookup]
-words = sorted(words, key=lambda pair: -word_to_frequency(*pair))
+words = [(part_of_speech, word) for (part_of_speech, word) in frequency_from_word_lookup]
+words = sorted(words, key=lambda pair: -frequency_from_word(*pair))
 for part_of_speech, word in words:
 	if ((word, part_of_speech) in exceptional_vocabulary_lookup and
 		part_of_speech not in {'interjection'}):
 		key = exceptional_vocabulary_lookup[word, part_of_speech]['key']
 		translation = exceptional_vocabulary_lookup[word, part_of_speech]['text']
-		frequency = word_to_frequency_lookup[(part_of_speech, word)]
-		emoji = english_to_emoji(key, part_of_speech)
-		emoji = emoji if emoji else english_to_emoji_fallback(key)
+		frequency = frequency_from_word_lookup[(part_of_speech, word)]
+		emoji = emoji_from_english(key, part_of_speech)
+		emoji = emoji if emoji else emoji_fallback_from_english(key)
 		print(f'{word}\t{part_of_speech}\t{emoji}\t{translation}')
 	if (word not in exceptional_vocabulary_set and 
 		part_of_speech not in exceptional_parts_of_speech):
 	
-		translations = spanish_to_english_by_translation(word, part_of_speech)
+		translations = english_from_spanish_by_translation(word, part_of_speech)
 		translations = [translation for translation in translations if translation not in english_banned_words]
-		common_translations = get_common_translations(translations, english_to_frequency, 30)
+		common_translations = get_common_translations(translations, frequency_from_english, 30)
 		truncated_translations = [english 
-			for i, english in enumerate(sorted(common_translations, key=english_to_frequency)) if i < 3]
+			for i, english in enumerate(sorted(common_translations, key=frequency_from_english)) if i < 3]
 		formatted_translations = '; '.join([
 			f'to {english}' if part_of_speech == 'verb' else english 
 			for english in truncated_translations])
 
-		definition = spanish_to_english_by_definition(word, part_of_speech)
+		definition = english_from_spanish_by_definition(word, part_of_speech)
 		subdefinitions = [subdefinition for subdefinition in re.split(',|\bor\b', definition)]
 		split_subdefinitions = [subdefinition.strip() for subdefinition in subdefinitions]
 		
@@ -95,10 +95,10 @@ for part_of_speech, word in words:
 			else (formatted_translations, truncated_translations)
 		)
 		emojis = [
-			*[english_to_emoji(tag, part_of_speech) for tag in finalized_emoji_tags],
-			*[english_to_emoji(tag.lower(), part_of_speech) for tag in finalized_emoji_tags],
-			*[english_to_emoji_fallback(tag) for tag in finalized_emoji_tags],
-			*[english_to_emoji_fallback(tag.lower()) for tag in finalized_emoji_tags],
+			*[emoji_from_english(tag, part_of_speech) for tag in finalized_emoji_tags],
+			*[emoji_from_english(tag.lower(), part_of_speech) for tag in finalized_emoji_tags],
+			*[emoji_fallback_from_english(tag) for tag in finalized_emoji_tags],
+			*[emoji_fallback_from_english(tag.lower()) for tag in finalized_emoji_tags],
 		]
 		if finalized_translation:
 			emoji_text = ' '.join(emojis)

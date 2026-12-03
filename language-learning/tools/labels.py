@@ -19,18 +19,18 @@ class TermLabelEditing:
         return [self.term(term, append, strip) for term in terms]
     def termaxes(self, termaxes, append='', strip=''):
         return [self.termaxis(termaxis, append, strip) for termaxis in termaxes]
-    def term_from_termaxis(self, termaxis_to_term, append='', strip=''):
+    def term_from_termaxis(self, term_from_termaxis, append='', strip=''):
         return {self.termaxis(termaxis,append,strip):self.term(term,append,strip) 
-                for termaxis,term in termaxis_to_term.items()}
-    def terms_from_termaxis(self, termaxis_to_terms, append='', strip=''):
+                for termaxis,term in term_from_termaxis.items()}
+    def terms_from_termaxis(self, terms_from_termaxis, append='', strip=''):
         return {self.termaxis(termaxis,append,strip):self.terms(terms,append,strip) 
-                for termaxis,terms in termaxis_to_terms.items()}
+                for termaxis,terms in terms_from_termaxis.items()}
     def termpoint(self, termpoint, append='', strip=''):
         return tuple([self.term(term, append, strip) for term in termpoint])
     def termpoints(self, termpoints, append='', strip=''):
         return [self.termpoint(termpoint, append, strip) for termpoint in termpoints]
-    def token_from_terms(self, terms_to_token, append='', strip=''):
-        return {self.termpoint(termpoint, append, strip):token for termpoint,token in terms_to_token.items()}
+    def token_from_terms(self, token_from_terms, append='', strip=''):
+        return {self.termpoint(termpoint, append, strip):token for termpoint,token in token_from_terms.items()}
     def termindexing(self, indexing, append='', strip=''):
         '''NOTE: fuck polymorphism, I don't want to pollute *Indexing classes
         with design decisions that regard how *Labeling represents labels in strings'''
@@ -44,7 +44,7 @@ class TermLabelEditing:
     def termspace(self, termspace, append='', strip=''):
         return DictSpace(termspace.name, 
             self.termindexing(termspace.indexing, append, strip),
-            self.terms_from_termaxis(termspace.key_to_values, append, strip)
+            self.terms_from_termaxis(termspace.values_from_key, append, strip)
         )
     def termmask(self, termmask, append='', strip=''):
         return DictSet(termmask.name, 
@@ -56,16 +56,16 @@ class TermLabelEditing:
             self.termindexing(termpath.indexing, append, strip),
             self.termpoints(termpath.sequence, append, strip)
         )
-    def token_from_termpoint(self, termpoint_to_token, append='', strip=''):
-        return DictLookup(termpoint_to_token.name, 
-            self.termindexing(termpoint_to_token.indexing, append, strip),
-            self.token_from_terms(termpoint_to_token.content, append, strip)
+    def token_from_termpoint(self, token_from_termpoint, append='', strip=''):
+        return DictLookup(token_from_termpoint.name, 
+            self.termindexing(token_from_termpoint.indexing, append, strip),
+            self.token_from_terms(token_from_termpoint.content, append, strip)
         )
-    def termpoint_from_termpoint(self, termpoint_to_termpoint, append='', strip=''):
-        return DictLookup(termpoint_to_termpoint.name, 
-            self.termindexing(termpoint_to_termpoint.indexing, append, strip),
-            {self.termpoint(termpoint, append, strip):self.term_from_termaxis(termaxis_to_term, append, strip)
-             for termpoint,termaxis_to_term in termpoint_to_termpoint.content.items()}
+    def termpoint_from_termpoint(self, termpoint_from_termpoint, append='', strip=''):
+        return DictLookup(termpoint_from_termpoint.name, 
+            self.termindexing(termpoint_from_termpoint.indexing, append, strip),
+            {self.termpoint(termpoint, append, strip):self.term_from_termaxis(term_from_termaxis, append, strip)
+             for termpoint,term_from_termaxis in termpoint_from_termpoint.content.items()}
         )
 
 class TermLabelFiltering:
@@ -82,16 +82,16 @@ class TermLabelFiltering:
         return [term for term in terms if self.term(term, label)]
     def termaxes(self, termaxes, label):
         return [termaxis for termaxis in termaxes if self.termaxis(termaxis, label)]
-    def term_from_termaxis(self, termaxis_to_term, label):
-        return {termaxis:term for termaxis,term in termaxis_to_term.items() if self.termaxis(termaxis, label)}
-    def terms_from_termaxis(self, termaxis_to_term, label):
-        return {termaxis:terms for termaxis,terms in termaxis_to_term.items() if self.termaxis(termaxis, label)}
+    def term_from_termaxis(self, term_from_termaxis, label):
+        return {termaxis:term for termaxis,term in term_from_termaxis.items() if self.termaxis(termaxis, label)}
+    def terms_from_termaxis(self, term_from_termaxis, label):
+        return {termaxis:terms for termaxis,terms in term_from_termaxis.items() if self.termaxis(termaxis, label)}
     def termpoint(self, terms, label):
         return tuple([term for term in terms if self.term(term, label)])
     def termpoints(self, termpoints, label):
         return [termpoint for termpoint in termpoints if self.termpoint(termpoint, label)]
-    def token_from_terms(self, terms_to_token, label):
-        return {self.termpoint(termpoint, label):value for termpoint,value in terms_to_token.items()}
+    def token_from_terms(self, token_from_terms, label):
+        return {self.termpoint(termpoint, label):value for termpoint,value in token_from_terms.items()}
     def termindexing(self, indexing, label):
         #NOTE: this function only makes sense if indexing is an instance of DictTupleIndexing
         return DictTupleIndexing(
@@ -101,7 +101,7 @@ class TermLabelFiltering:
     def termspace(self, termspace, label):
         return DictSpace(termspace.name, 
             self.termindexing(termspace.indexing, label),
-            self.terms_from_termaxis(termspace.key_to_values, label)
+            self.terms_from_termaxis(termspace.values_from_key, label)
         )
     def termmask(self, termmask, label):
         return DictSet(termmask.name, 
@@ -113,8 +113,8 @@ class TermLabelFiltering:
             self.termindexing(termpath.indexing, label),
             self.termpoints(termpath.sequence, label)
         )
-    def token_from_termpoint(self, termpoint_to_token, label):
-        return DictLookup(termpoint_to_token.name, 
-            self.termindexing(termpoint_to_token.indexing, label),
-            self.token_from_terms(termpoint_to_token.content, label)
+    def token_from_termpoint(self, token_from_termpoint, label):
+        return DictLookup(token_from_termpoint.name, 
+            self.termindexing(token_from_termpoint.indexing, label),
+            self.token_from_terms(token_from_termpoint.content, label)
         )

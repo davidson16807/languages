@@ -14,8 +14,8 @@ parts_of_speech_lookup = csv_functions.setdict_from_tuples(parts_of_speech_tuple
 parts_of_speech = csv_functions.function_from_dict(parts_of_speech_lookup)
 
 word_frequency = csv_functions.tuples_from_csv('frequency-from-subtitles.tsv', delimeter=' ')
-frequency_to_word = [word for (word, frequency) in word_frequency]
-word_to_frequency = csv_functions.function_from_dict(
+word_from_frequency = [word for (word, frequency) in word_frequency]
+frequency_from_word = csv_functions.function_from_dict(
 	{word:int(frequency) for (word, frequency) in word_frequency},
 	sentinel=0)
 

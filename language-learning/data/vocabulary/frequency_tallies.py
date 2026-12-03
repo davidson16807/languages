@@ -11,8 +11,8 @@ foreign_language_config_filename = sys.argv[1]
 foreign_language = yaml.load(open(foreign_language_config_filename, 'r'))
 
 word_frequency = csv_functions.tuples_from_csv(foreign_language['frequency'], delimeter=foreign_language['frequency_delimeter'])
-frequency_to_word = [columns[0] for columns in word_frequency if len(columns) == 2]
-word_to_frequency = csv_functions.function_from_dict(
+word_from_frequency = [columns[0] for columns in word_frequency if len(columns) == 2]
+frequency_from_word = csv_functions.function_from_dict(
 	{columns[0]:int(columns[1]) for columns in word_frequency if len(columns) == 2},
 	sentinel=0)
 
