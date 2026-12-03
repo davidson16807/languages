@@ -5,7 +5,7 @@ python3 inflections_for_gaulish.py
 python3 inflections_for_italian.py 
 python3 inflections_for_middle_english.py 
 python3 inflections_for_old_english.py 
-python3 inflections_for_portugese.py 
+python3 inflections_for_portuguese.py 
 python3 inflections_for_proto_indo_european.py 
 python3 inflections_for_romanian.py 
 python3 inflections_for_russian.py 

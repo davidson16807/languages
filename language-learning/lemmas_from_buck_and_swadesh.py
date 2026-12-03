@@ -137,7 +137,7 @@ sources_for_tables = [
 	*tables(f'{D}/germanic/swedish/modern',     [from_swadesh('germanic-languages.tsv', 'Swedish'), from_buck('Swedish', join_hyphens)]),
 	*tables(f'{D}/romance/latin/classic',       [from_swadesh('romance-languages.tsv', 'Latin'), from_buck('Latin')], ['noun', 'adjective']),
 	*tables(f'{D}/romance/spanish/modern',      [from_swadesh('romance-languages.tsv', 'Spanish'), from_buck('Spanish')]),
-	*tables(f'{D}/romance/portugese/modern',    [from_swadesh('romance-languages.tsv', 'Portuguese'), from_buck('Portuguese')]),
+	*tables(f'{D}/romance/portuguese/modern',    [from_swadesh('romance-languages.tsv', 'Portuguese'), from_buck('Portuguese')]),
 	*tables(f'{D}/romance/italian/modern',      [from_swadesh('romance-languages.tsv', 'Italian'), from_buck('Italian')]),
 	*tables(f'{D}/romance/french/modern',       [from_swadesh('romance-languages.tsv', 'French'), from_buck('French')]),
 	(f'{D}/romance/french/modern/noun-ipa-lemmas.tsv', 'noun', [from_swadesh('romance-languages.tsv', 'French IPA')]),

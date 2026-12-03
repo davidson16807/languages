@@ -97,10 +97,10 @@ foreign_language = Language(
     ListSemantics(
         case_usage_population.index(
             case_usage_annotation.annotate(
-                tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/case-usage.tsv'))),
+                tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/case-usage.tsv'))),
         mood_usage_population.index(
             mood_usage_annotation.annotate(
-                tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/mood-usage.tsv'))),
+                tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/mood-usage.tsv'))),
         aspect_usage_population.index(
             aspect_usage_annotation.annotate(
                 tsv_parsing.rows('data/inflection/indo-european/aspect-usage.tsv'))),
@@ -109,13 +109,13 @@ foreign_language = Language(
         RegularInflectionFallbackLookup('verb',
             verb_lemma_population.index(
                 verb_lemma_annotation.annotate(
-                    tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/verb-lemmas.tsv'))),
+                    tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/verb-lemmas.tsv'))),
             NestedDictLookup(
                 conjugation_population.index([
                     *finite_annotation.annotate(
-                        tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/finite-conjugations.tsv')),
+                        tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/finite-conjugations.tsv')),
                     # *nonfinite_annotation.annotate(
-                    #     tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/nonfinite-conjugations.tsv')),
+                    #     tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/nonfinite-conjugations.tsv')),
                 ])),
             UniformDictLookup([
                 (r'(.+)gar',      'arrive',   'che'),       # chegar → cheguei
@@ -129,13 +129,13 @@ foreign_language = Language(
         RegularInflectionFallbackLookup('noun',
             noun_lemma_population.index(
                 noun_lemma_annotation.annotate(
-                    tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/noun-lemmas.tsv'))),
+                    tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/noun-lemmas.tsv'))),
             NestedDictLookup(
                 declension_population.index([
                     *lexical_noun_annotation.annotate(
-                        tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/lexical-noun-declensions.tsv')),
+                        tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/lexical-noun-declensions.tsv')),
                     *pronoun_annotation.annotate(
-                        tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/pronoun-declensions.tsv')),
+                        tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/pronoun-declensions.tsv')),
                 ])),
             UniformDictLookup([
                 (r'(.+)o',  'book',    'livr'),    # livro → livros
@@ -147,13 +147,13 @@ foreign_language = Language(
         RegularInflectionFallbackLookup('noun',
             noun_lemma_population.index(
                 noun_lemma_annotation.annotate(
-                    tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/adjective-lemmas.tsv'))),
+                    tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/adjective-lemmas.tsv'))),
             NestedDictLookup(
                 declension_population.index([
                     *possessive_pronoun_annotation.annotate(
-                        tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/pronoun-possessives.tsv')),
+                        tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/pronoun-possessives.tsv')),
                     *lexical_noun_annotation.annotate(
-                        tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/adjective-agreements.tsv')),
+                        tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/adjective-agreements.tsv')),
                 ])),
             UniformDictLookup([
                 (r'(.+)o',  'white',   'branc'), 
@@ -338,7 +338,7 @@ gender_agreement_traversal = parse.tokenpath(
 noun_gender_lookup = (
     noun_gender_population.index([
         *noun_gender_annotation.annotate(
-            tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/genders.tsv')),
+            tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/genders.tsv')),
         # dummies that are not nouns, given the gender that their tag templates gave them previously
         *noun_gender_annotation.annotate([
             ['∅',      'masculine'],
@@ -351,7 +351,7 @@ noun_gender_lookup = (
 noun_lemma_lookup = (
     noun_lemma_population.index(
         noun_lemma_annotation.annotate(
-            tsv_parsing.rows('data/inflection/indo-european/romance/portugese/modern/noun-lemmas.tsv')))
+            tsv_parsing.rows('data/inflection/indo-european/romance/portuguese/modern/noun-lemmas.tsv')))
 )
 
 # genders that are regularly associated with the ending of a lemma, for nouns that have no gender
@@ -461,7 +461,7 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/romance/portugese/finite-conjugation.html', 
+write('flashcards/romance/portuguese/finite-conjugation.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -477,7 +477,7 @@ write('flashcards/romance/portugese/finite-conjugation.html',
         },
     ))
 
-write('flashcards/romance/portugese/adpositions.html', 
+write('flashcards/romance/portuguese/adpositions.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -497,7 +497,7 @@ write('flashcards/romance/portugese/adpositions.html',
         },
     ))
 
-write('flashcards/romance/portugese/pronoun-declension.html', 
+write('flashcards/romance/portuguese/pronoun-declension.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -514,7 +514,7 @@ write('flashcards/romance/portugese/pronoun-declension.html',
         },
     ))
 
-write('flashcards/romance/portugese/adjective-agreement.html', 
+write('flashcards/romance/portuguese/adjective-agreement.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -535,7 +535,7 @@ write('flashcards/romance/portugese/adjective-agreement.html',
         },
     ))
 
-write('flashcards/romance/portugese/pronoun-possessives.html', 
+write('flashcards/romance/portuguese/pronoun-possessives.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
