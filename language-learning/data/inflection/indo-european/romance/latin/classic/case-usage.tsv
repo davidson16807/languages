@@ -2,7 +2,9 @@
 #	subjectivity	motion	role				#	latin			
 	subject			nominative	∅	∅	#				
 	addressee			vocative	∅	∅	#				
-	direct-object			accusative	∅	∅	#				
+intransitive	direct-object			accusative	∅	∅	#				
+transitive	direct-object			accusative	∅	∅	#				
+copulative	direct-object			nominative	∅	∅	#				
 	indirect-object			dative	∅	∅	#				
 	adnominal			genitive	∅	∅	#				
 	adverbial	departed	agent	ablative	ab	∅	#				

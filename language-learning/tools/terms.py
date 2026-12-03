@@ -73,7 +73,12 @@ episemes_from_case_episemaxis = {
     # the kind of relationship that the noun participates in
     'motion':  'departed associated acquired approached surpassed leveraged'.split(),
     # the kind of relationship that the noun participates in
-    'valency': 'impersonal intransitive transitive'.split(),
+    'valency': [
+        'impersonal',    # no subject, e.g. "It's raining"
+        'intransitive',  # one argument, e.g. "He works"
+        'copulative',    # two arguments, but they are regarded as the same, e.g. "I am king"
+        'transitive',    # two separate arguments, e.g. "He kicks the ball"
+    ],
     # whether the subject does the action voluntary, and if so, whether it was instigated
     'volition':         'proactive reactive voluntary involuntary'.split(),
 }
