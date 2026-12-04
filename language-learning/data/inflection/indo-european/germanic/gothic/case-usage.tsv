@@ -1,0 +1,88 @@
+*	*	*	*	case	preposition	postposition	#	
+#	subjectivity	motion	role				#	proto-indo-european
+	subject			nominative	∅	∅	#	
+	addressee			vocative	∅	∅	#	
+intransitive	direct-object			accusative	∅	∅	#	
+transitive	direct-object			accusative	∅	∅	#	
+copulative	direct-object			nominative	∅	∅	#	
+	indirect-object			dative	∅	∅	#	
+	adnominal			genitive	∅	∅	#	
+	adverbial	departed	location	dative	𐍆𐍂𐌰𐌼	∅	#	ablative
+	adverbial	associated	location	accusative	𐌱𐌹	∅	#	locative
+	adverbial	acquired	location	dative	𐌳𐌿	∅	#	dative
+	adverbial	approached	location	dative	𐌳𐌿	∅	#	accusative
+	adverbial	surpassed	location	genitive	𐌷𐌹𐌽𐌳𐌰𐌽𐌰	∅	#	ablative
+	adverbial	leveraged	location	accusative	❔	∅	#	instrumental
+	adverbial	departed	extent	dative	𐍆𐍂𐌰𐌼	∅	#	ablative
+	adverbial	associated	extent	accusative	❔	∅	#	locative
+	adverbial	acquired	extent	accusative	❔	∅	#	accusative
+	adverbial	approached	extent	accusative	❔	∅	#	accusative
+	adverbial	surpassed	extent	accusative	❔	∅	#	ablative
+	adverbial	leveraged	extent	accusative	❔	∅	#	instrumental
+	adverbial	departed	vicinity	dative	𐍆𐍂𐌰𐌼	∅	#	ablative
+	adverbial	associated	vicinity	accusative	𐌱𐌹	∅	#	locative
+	adverbial	acquired	vicinity	accusative	𐌰𐌽𐌰	∅	#	accusative
+	adverbial	approached	vicinity	accusative	❔	∅	#	accusative
+	adverbial	surpassed	vicinity	accusative	❔	∅	#	ablative
+	adverbial	leveraged	vicinity	accusative	❔	∅	#	instrumental
+	adverbial	departed	interior	dative	𐌿𐍃	∅	#	ablative
+	adverbial	associated	interior	dative	𐌹𐌽	∅	#	locative
+	adverbial	acquired	interior	accusative	𐌹𐌽	∅	#	dative
+	adverbial	approached	interior	accusative	𐌹𐌽	∅	#	dative
+	adverbial	surpassed	interior	accusative	❔	∅	#	ablative
+	adverbial	leveraged	interior	accusative	𐌸𐌰𐌹𐍂𐌷	∅	#	instrumental
+	adverbial	departed	side	accusative	❔	∅	#	ablative
+	adverbial	associated	side	accusative	𐍅𐌹𐌸𐍂𐌰	∅	#	locative
+	adverbial	acquired	side	accusative	❔	∅	#	dative
+	adverbial	approached	side	accusative	❔	∅	#	dative
+	adverbial	surpassed	side	accusative	❔	∅	#	ablative
+	adverbial	leveraged	side	accusative	❔	∅	#	instrumental
+	adverbial	departed	surface	accusative	❔	∅	#	ablative
+	adverbial	associated	surface	dative	𐌿𐌽𐌳𐌰𐍂𐍉	∅	#	locative
+	adverbial	acquired	surface	accusative	𐌰𐌽𐌰	∅	#	dative
+	adverbial	approached	surface	accusative	𐌰𐌽𐌰	∅	#	dative
+	adverbial	surpassed	surface	dative	𐌿𐍆𐌰𐍂	∅	#	ablative
+	adverbial	leveraged	surface	accusative	𐌿𐍆𐌰𐍂	∅	#	instrumental
+	adverbial	departed	subsurface	accusative	❔	∅	#	ablative
+	adverbial	associated	subsurface	accusative	❔	∅	#	locative
+	adverbial	acquired	subsurface	dative	𐌿𐌽𐌳𐌰𐍂	∅	#	dative
+	adverbial	approached	subsurface	accusative	𐌿𐍆	∅	#	dative
+	adverbial	surpassed	subsurface	accusative	𐌿𐍆	∅	#	ablative
+	adverbial	leveraged	subsurface	accusative	❔	∅	#	instrumental
+	adverbial	departed	presence	accusative	❔	∅	#	instrumental
+	adverbial	associated	presence	dative	𐍆𐌰𐌿𐍂𐌰	∅	#	instrumental
+	adverbial	acquired	presence	accusative	❔	∅	#	dative
+	adverbial	approached	presence	accusative	❔	∅	#	dative
+	adverbial	surpassed	presence	accusative	❔	∅	#	ablative
+	adverbial	leveraged	presence	accusative	❔	∅	#	instrumental
+	adverbial	departed	aid	dative	𐍆𐌰𐌿𐍂𐌰	∅	#	instrumental
+	adverbial	associated	aid	genitive	𐌹𐌽	∅	#	instrumental
+	adverbial	acquired	aid	accusative	❔	∅	#	dative
+	adverbial	approached	aid	accusative	❔	∅	#	dative
+	adverbial	surpassed	aid	accusative	❔	∅	#	ablative
+	adverbial	leveraged	aid	accusative	❔	∅	#	instrumental
+	adverbial	departed	lack	accusative	❔	∅	#	instrumental
+	adverbial	associated	lack	accusative	𐌹𐌽𐌿	∅	#	instrumental
+	adverbial	acquired	lack	accusative	❔	∅	#	dative
+	adverbial	approached	lack	accusative	❔	∅	#	dative
+	adverbial	surpassed	lack	accusative	❔	∅	#	ablative
+	adverbial	leveraged	lack	accusative	❔	∅	#	instrumental
+	adverbial	departed	interest	accusative	❔	∅	#	instrumental
+	adverbial	associated	interest	accusative	❔	∅	#	dative
+	adverbial	acquired	interest	accusative	❔	∅	#	dative
+	adverbial	approached	interest	accusative	❔	∅	#	dative
+	adverbial	surpassed	interest	accusative	❔	∅	#	dative
+	adverbial	leveraged	interest	accusative	❔	∅	#	instrumental
+	adverbial	departed	time	accusative	𐌰𐍆𐌰𐍂	∅	#	ablative
+	adverbial	associated	time	dative	𐌹𐌽	∅	#	instrumental
+	adverbial	acquired	time	accusative	𐌿𐌽𐌳	∅	#	dative
+	adverbial	approached	time	accusative	❔	∅	#	dative
+	adverbial	surpassed	time	accusative	❔	∅	#	dative
+	adverbial	leveraged	time	accusative	❔	∅	#	instrumental
+	adverbial	departed	topic	accusative	❔	∅	#	ablative
+	adverbial	associated	topic	accusative	𐌱𐌹	∅	#	instrumental
+	adverbial	acquired	topic	accusative	❔	∅	#	dative
+	adverbial	approached	topic	accusative	❔	∅	#	dative
+	adverbial	surpassed	topic	accusative	❔	∅	#	dative
+	adverbial	leveraged	topic	accusative	❔	∅	#	instrumental
+	adverbial	associated	company	dative	𐌼𐌹𐌸	∅	#	locative

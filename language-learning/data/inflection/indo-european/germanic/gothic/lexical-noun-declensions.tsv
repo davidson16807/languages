@@ -1,347 +1,377 @@
-*	*	singular	singular	plural	plural					
-*	*	gothic	latin	gothic	latin					
-animal	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-animal	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-animal	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-animal	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴ē	diuz					
-animal	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
-attention	nominative	𐌼𐌹𐍄𐍉𐌽𐍃ō	mitns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃ō	mitneis					
-attention	vocative	𐌼𐌹𐍄𐍉𐌽ō	mitn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃ō	mitneis					
-attention	accusative	𐌼𐌹𐍄𐍉𐌽ō	mitn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃ō	mitnins					
-attention	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃ō	mitnais	𐌼𐌹𐍄𐍉𐌽𐌴ōē	mitn					
-attention	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹ō	mitnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼ō	mitnim					
-bird	nominative	𐍆𐌿𐌲𐌻𐍃	fugls	𐍆𐌿𐌲𐌻𐍉𐍃ō	fugls					
-bird	vocative	𐍆𐌿𐌲𐌻	fugl	𐍆𐌿𐌲𐌻𐍉𐍃ō	fugls					
-bird	accusative	𐍆𐌿𐌲𐌻	fugl	𐍆𐌿𐌲𐌻𐌰𐌽𐍃	fuglans					
-bird	genitive	𐍆𐌿𐌲𐌻𐌹𐍃	fuglis	𐍆𐌿𐌲𐌻𐌴ē	fugl					
-bird	dative	𐍆𐌿𐌲𐌻𐌰	fugla	𐍆𐌿𐌲𐌻𐌰𐌼	fuglam					
-boat	nominative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa					
-boat	vocative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa					
-boat	accusative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa					
-boat	genitive	𐍃𐌺𐌹𐍀𐌹𐍃	skipis	𐍃𐌺𐌹𐍀𐌴ē	skip					
-boat	dative	𐍃𐌺𐌹𐍀𐌰	skipa	𐍃𐌺𐌹𐍀𐌰𐌼	skipam					
-clothing	nominative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃ō	wastjs					
-clothing	vocative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃ō	wastjs					
-clothing	accusative	𐍅𐌰𐍃𐍄𐌾𐌰	wastja	𐍅𐌰𐍃𐍄𐌾𐍉𐍃ō	wastjs					
-clothing	genitive	𐍅𐌰𐍃𐍄𐌾𐍉𐍃ō	wastjs	𐍅𐌰𐍃𐍄𐌾𐍉ō	wastj					
-clothing	dative	𐍅𐌰𐍃𐍄𐌾𐌰𐌹	wastjai	𐍅𐌰𐍃𐍄𐌾𐍉𐌼ō	wastjm					
-daughter	nominative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus					
-daughter	vocative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus					
-daughter	accusative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌽𐍃	dauhtruns					
-daughter	genitive	𐌳𐌰𐌿𐌷𐍄𐍂𐍃	dauhtrs	𐌳𐌰𐌿𐌷𐍄𐍂𐌴ē	dauhtr					
-daughter	dative	𐌳𐌰𐌿𐌷𐍄𐍂	dauhtr	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌼	dauhtrum					
-dog	nominative	𐌷𐌿𐌽𐌳𐍃	hunds	𐌷𐌿𐌽𐌳𐍉𐍃ō	hunds					
-dog	vocative	𐌷𐌿𐌽𐌳	hund	𐌷𐌿𐌽𐌳𐍉𐍃ō	hunds					
-dog	accusative	𐌷𐌿𐌽𐌳	hund	𐌷𐌿𐌽𐌳𐌰𐌽𐍃	hundans					
-dog	genitive	𐌷𐌿𐌽𐌳𐌹𐍃	hundis	𐌷𐌿𐌽𐌳𐌴ē	hund					
-dog	dative	𐌷𐌿𐌽𐌳𐌰	hunda	𐌷𐌿𐌽𐌳𐌰𐌼	hundam					
-door	nominative	𐌷𐌰𐌿𐍂𐌳𐍃	haurds	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis					
-door	vocative	𐌷𐌰𐌿𐍂𐌳	haurd	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis					
-door	accusative	𐌷𐌰𐌿𐍂𐌳	haurd	𐌷𐌰𐌿𐍂𐌳𐌹𐌽𐍃	haurdins					
-door	genitive	𐌷𐌰𐌿𐍂𐌳𐌰𐌹𐍃	haurdais	𐌷𐌰𐌿𐍂𐌳𐌴ē	haurd					
-door	dative	𐌷𐌰𐌿𐍂𐌳𐌰𐌹	haurdai	𐌷𐌰𐌿𐍂𐌳𐌹𐌼	haurdim					
-enemy	nominative	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
-enemy	vocative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
-enemy	accusative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
-enemy	genitive	𐍆𐌹𐌾𐌰𐌽𐌳𐌹𐍃	fijandis	𐍆𐌹𐌾𐌰𐌽𐌳𐌴ē	fijand					
-enemy	dative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐌰𐌼	fijandam					
-fire	nominative	𐍆𐍉𐌽ō	fn	—	—					
-fire	vocative	𐍆𐍉𐌽ō	fn	—	—					
-fire	accusative	𐍆𐍉𐌽ō	fn	—	—					
-fire	genitive	𐍆𐌿𐌽𐌹𐌽𐍃	funins	—	—					
-fire	dative	𐍆𐌿𐌽𐌹𐌽	funin	—	—					
-food	nominative	𐌼𐌰𐍄𐍃	mats	𐌼𐌰𐍄𐌴𐌹𐍃	mateis					
-food	vocative	𐌼𐌰𐍄	mat	𐌼𐌰𐍄𐌴𐌹𐍃	mateis					
-food	accusative	𐌼𐌰𐍄	mat	𐌼𐌰𐍄𐌹𐌽𐍃	matins					
-food	genitive	𐌼𐌰𐍄𐌹𐍃	matis	𐌼𐌰𐍄𐌴ē	mat					
-food	dative	𐌼𐌰𐍄𐌰	mata	𐌼𐌰𐍄𐌹𐌼	matim					
-gift	nominative	𐌼𐌰𐌹𐌸𐌼𐍃	maiþms	𐌼𐌰𐌹𐌸𐌼𐍉𐍃ō	maiþms					
-gift	vocative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐍉𐍃ō	maiþms					
-gift	accusative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐌰𐌽𐍃	maiþmans					
-gift	genitive	𐌼𐌰𐌹𐌸𐌼𐌹𐍃	maiþmis	𐌼𐌰𐌹𐌸𐌼𐌴ē	maiþm					
-gift	dative	𐌼𐌰𐌹𐌸𐌼𐌰	maiþma	𐌼𐌰𐌹𐌸𐌼𐌰𐌼	maiþmam					
-guard	nominative	𐍅𐌰𐍂𐌳𐌾𐌰	wardja	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
-guard	vocative	𐍅𐌰𐍂𐌳𐌾𐌰	wardja	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
-guard	accusative	𐍅𐌰𐍂𐌳𐌾𐌰𐌽	wardjan	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
-guard	genitive	𐍅𐌰𐍂𐌳𐌾𐌹𐌽𐍃	wardjins	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐌴ē	wardjan					
-guard	dative	𐍅𐌰𐍂𐌳𐌾𐌹𐌽	wardjin	𐍅𐌰𐍂𐌳𐌾𐌰𐌼	wardjam					
-house	nominative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna					
-house	vocative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna					
-house	accusative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna					
-house	genitive	𐍂𐌰𐌶𐌽𐌹𐍃	raznis	𐍂𐌰𐌶𐌽𐌴ē	razn					
-house	dative	𐍂𐌰𐌶𐌽𐌰	razna	𐍂𐌰𐌶𐌽𐌰𐌼	raznam					
-livestock	nominative	𐌰𐌿𐌷𐍃𐌰	auhsa	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus					
-livestock	vocative	𐌰𐌿𐌷𐍃𐌰	**auhsa	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus					
-livestock	accusative	𐌰𐌿𐌷𐍃𐌰𐌿	auhsau	𐌰𐌿𐌷𐍃𐌽𐌿𐌽𐍃	auhsnuns					
-livestock	genitive	𐌰𐌿𐌷𐍃𐌰𐌿𐍃??	**auhsaus	𐌰𐌿𐌷𐍃𐌽𐌴	auhsne					
-livestock	dative	𐌰𐌿𐌷𐍃𐌰𐌿	auhsau	𐌰𐌿𐌷𐍃𐌿𐌼	**auhsum					
-love	nominative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃ō	frijaþws					
-love	vocative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃ō	frijaþws					
-love	accusative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃ō	frijaþws					
-love	genitive	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃ō	frijaþws	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉ō	frijaþw					
-love	dative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰𐌹	frijaþwai	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐌼ō	frijaþwm					
-idea	nominative	𐌼𐌹𐍄𐍉𐌽𐍃ō	mitns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃ō	mitneis					
-idea	vocative	𐌼𐌹𐍄𐍉𐌽ō	mitn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃ō	mitneis					
-idea	accusative	𐌼𐌹𐍄𐍉𐌽ō	mitn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃ō	mitnins					
-idea	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃ō	mitnais	𐌼𐌹𐍄𐍉𐌽𐌴ōē	mitn					
-idea	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹ō	mitnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼ō	mitnim					
-man	nominative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃, 	mansmannans					
-man	vocative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃, 	mansmannans					
-man	accusative	𐌼𐌰𐌽𐌽𐌰𐌽	mannan	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃, 	mansmannans					
-man	genitive	𐌼𐌰𐌽𐍃	mans	𐌼𐌰𐌽𐌽𐌴ē	mann					
-man	dative	𐌼𐌰𐌽𐌽	mann	𐌼𐌰𐌽𐌽𐌰𐌼	mannam					
-money	nominative	𐍃𐌺𐌰𐍄𐍄𐍃	skatts	𐍃𐌺𐌰𐍄𐍄𐍉𐍃ō	skatts					
-money	vocative	𐍃𐌺𐌰𐍄𐍄	skatt	𐍃𐌺𐌰𐍄𐍄𐍉𐍃ō	skatts					
-money	accusative	𐍃𐌺𐌰𐍄𐍄	skatt	𐍃𐌺𐌰𐍄𐍄𐌰𐌽𐍃	skattans					
-money	genitive	𐍃𐌺𐌰𐍄𐍄𐌹𐍃	skattis	𐍃𐌺𐌰𐍄𐍄𐌴ē	skatt					
-money	dative	𐍃𐌺𐌰𐍄𐍄𐌰	skatta	𐍃𐌺𐌰𐍄𐍄𐌰𐌼	skattam					
-monster	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-monster	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-monster	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-monster	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴ē	diuz					
-monster	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
-name	nominative	𐌽𐌰𐌼𐍉ō	nam	𐌽𐌰𐌼𐌽𐌰	namna					
-name	vocative	𐌽𐌰𐌼𐍉ō	nam	𐌽𐌰𐌼𐌽𐌰	namna					
-name	accusative	𐌽𐌰𐌼𐍉ō	nam	𐌽𐌰𐌼𐌽𐌰	namna					
-name	genitive	𐌽𐌰𐌼𐌹𐌽𐍃	namins	𐌽𐌰𐌼𐌽𐌴ē	namn					
-name	dative	𐌽𐌰𐌼𐌹𐌽	namin	𐌽𐌰𐌼𐌽𐌰𐌼	namnam					
-rock	nominative	𐍃𐍄𐌰𐌹𐌽𐍃	stains	𐍃𐍄𐌰𐌹𐌽𐍉𐍃ō	stains					
-rock	vocative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐍉𐍃ō	stains					
-rock	accusative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans					
-rock	genitive	𐍃𐍄𐌰𐌹𐌽𐌹𐍃	stainis	𐍃𐍄𐌰𐌹𐌽𐌴ē	stain					
-rock	dative	𐍃𐍄𐌰𐌹𐌽𐌰	staina	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam					
-son	nominative	𐍃𐌿𐌽𐌿𐍃	sunus	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus					
-son	vocative	𐍃𐌿𐌽𐌰𐌿	sunau	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus					
-son	accusative	𐍃𐌿𐌽𐌿	sunu	𐍃𐌿𐌽𐌿𐌽𐍃	sununs					
-son	genitive	𐍃𐌿𐌽𐌰𐌿𐍃	sunaus	𐍃𐌿𐌽𐌹𐍅𐌴ē	suniw					
-son	dative	𐍃𐌿𐌽𐌰𐌿	sunau	𐍃𐌿𐌽𐌿𐌼	sunum					
-sound	nominative	𐌳𐍂𐌿𐌽𐌾𐌿𐍃	drunjus	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus					
-sound	vocative	𐌳𐍂𐌿𐌽𐌾𐌰𐌿	drunjau	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus					
-sound	accusative	𐌳𐍂𐌿𐌽𐌾𐌿	drunju	𐌳𐍂𐌿𐌽𐌾𐌿𐌽𐍃	drunjuns					
-sound	genitive	𐌳𐍂𐌿𐌽𐌾𐌰𐌿𐍃	drunjaus	𐌳𐍂𐌿𐌽𐌾𐌹𐍅𐌴ē	drunjiw					
-sound	dative	𐌳𐍂𐌿𐌽𐌾𐌰𐌿	drunjau	𐌳𐍂𐌿𐌽𐌾𐌿𐌼	drunjum					
-water	nominative	𐍅𐌰𐍄𐍉ō	wat	𐍅𐌰𐍄𐌽𐌰	**watna					
-water	vocative	𐍅𐌰𐍄𐍉ō	wat	𐍅𐌰𐍄𐌽𐌰	**watna					
-water	accusative	𐍅𐌰𐍄𐍉ō	wat	𐍅𐌰𐍄𐌽𐌰	**watna					
-water	genitive	𐍅𐌰𐍄𐌹𐌽𐍃	watins	𐍅𐌰𐍄𐌽𐌴ē	**watn					
-water	dative	𐍅𐌰𐍄𐌹𐌽	watin	𐍅𐌰𐍄𐌽𐌰𐌼	watnam					
-wind	nominative	𐍅𐌹𐌽𐌳𐍃	winds	𐍅𐌹𐌽𐌳𐍉𐍃ō	winds					
-wind	vocative	𐍅𐌹𐌽𐌳	wind	𐍅𐌹𐌽𐌳𐍉𐍃ō	winds					
-wind	accusative	𐍅𐌹𐌽𐌳	wind	𐍅𐌹𐌽𐌳𐌰𐌽𐍃	windans					
-wind	genitive	𐍅𐌹𐌽𐌳𐌹𐍃	windis	𐍅𐌹𐌽𐌳𐌴ē	wind					
-wind	dative	𐍅𐌹𐌽𐌳𐌰	winda	𐍅𐌹𐌽𐌳𐌰𐌼	windam					
-woman	nominative	𐌵𐌹𐌽𐍉ō	qin	𐌵𐌹𐌽𐍉𐌽𐍃ō	qinns					
-woman	vocative	𐌵𐌹𐌽𐍉ō	qin	𐌵𐌹𐌽𐍉𐌽𐍃ō	qinns					
-woman	accusative	𐌵𐌹𐌽𐍉𐌽ō	qinn	𐌵𐌹𐌽𐍉𐌽𐍃ō	qinns					
-woman	genitive	𐌵𐌹𐌽𐍉𐌽𐍃ō	qinns	𐌵𐌹𐌽𐍉𐌽𐍉ōō	qinn					
-woman	dative	𐌵𐌹𐌽𐍉𐌽ō	qinn	𐌵𐌹𐌽𐍉𐌼ō	qinm					
-work	nominative	𐌰𐍂𐌱𐌰𐌹𐌸𐍃	arbaiþs	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis					
-work	vocative	𐌰𐍂𐌱𐌰𐌹𐌸	arbaiþ	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis					
-work	accusative	𐌰𐍂𐌱𐌰𐌹𐌸	arbaiþ	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌽𐍃	arbaidins					
-work	genitive	𐌰𐍂𐌱𐌰𐌹𐌳𐌰𐌹𐍃	arbaidais	𐌰𐍂𐌱𐌰𐌹𐌳𐌴ē	arbaid					
-work	dative	𐌰𐍂𐌱𐌰𐌹𐌳𐌰𐌹	arbaidai	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌼	arbaidim					
-thought	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitōns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	vocative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	accusative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins					
-thought	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitōnais	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē					
-thought	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitōnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim					
-thought	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitōns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	vocative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	accusative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins					
-thought	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitōnais	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē					
-thought	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitōnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim					
-thought	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitōns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	vocative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
-thought	accusative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins					
-thought	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitōnais	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē					
-thought	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitōnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim					
-sparrow	nominative	𐍃𐍀𐌰𐍂𐍅𐌰	sparwa	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
-sparrow	vocative	𐍃𐍀𐌰𐍂𐍅𐌰	sparwa	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
-sparrow	accusative	𐍃𐍀𐌰𐍂𐍅𐌰𐌽	sparwan	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
-sparrow	genitive	𐍃𐍀𐌰𐍂𐍅𐌹𐌽𐍃	sparwins	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐌴	sparwanē					
-sparrow	dative	𐍃𐍀𐌰𐍂𐍅𐌹𐌽	sparwin	𐍃𐍀𐌰𐍂𐍅𐌰𐌼	sparwam					
-eagle	nominative	𐌰𐍂𐌰	ara	𐌰𐍂𐌰𐌽𐍃	arans					
-eagle	vocative	𐌰𐍂𐌰	ara	𐌰𐍂𐌰𐌽𐍃	arans					
-eagle	accusative	𐌰𐍂𐌰𐌽	aran	𐌰𐍂𐌰𐌽𐍃	arans					
-eagle	genitive	𐌰𐍂𐌹𐌽𐍃	arins	𐌰𐍂𐌰𐌽𐌴	aranē					
-eagle	dative	𐌰𐍂𐌹𐌽	arin	𐌰𐍂𐌰𐌼	aram					
-dove	nominative	𐌰𐌷𐌰𐌺𐍃	ahaks	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
-dove	vocative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
-dove	accusative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins					
-dove	genitive	𐌰𐌷𐌰𐌺𐌰𐌹𐍃	ahakais	𐌰𐌷𐌰𐌺𐌴	ahakē					
-dove	dative	𐌰𐌷𐌰𐌺𐌰𐌹	ahakai	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim					
-pigeon	nominative	𐌰𐌷𐌰𐌺𐍃	ahaks	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
-pigeon	vocative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
-pigeon	accusative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins					
-pigeon	genitive	𐌰𐌷𐌰𐌺𐌰𐌹𐍃	ahakais	𐌰𐌷𐌰𐌺𐌴	ahakē					
-pigeon	dative	𐌰𐌷𐌰𐌺𐌰𐌹	ahakai	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim					
-child	nominative	𐍆𐍂𐌰𐍃𐍄𐍃	frasts	𐍆𐍂𐌰𐍃𐍄𐌴𐌹𐍃	frasteis					
-child	vocative	𐍆𐍂𐌰𐍃𐍄	frast	𐍆𐍂𐌰𐍃𐍄𐌴𐌹𐍃	frasteis					
-child	accusative	𐍆𐍂𐌰𐍃𐍄	frast	𐍆𐍂𐌰𐍃𐍄𐌹𐌽𐍃	frastins					
-child	genitive	𐍆𐍂𐌰𐍃𐍄𐌹𐍃	frastis	𐍆𐍂𐌰𐍃𐍄𐌴	frastē					
-child	dative	𐍆𐍂𐌰𐍃𐍄𐌰	frasta	𐍆𐍂𐌰𐍃𐍄𐌹𐌼	frastim					
-child	nominative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna					
-child	vocative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna					
-child	accusative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna					
-child	genitive	𐌱𐌰𐍂𐌽𐌹𐍃	barnis	𐌱𐌰𐍂𐌽𐌴	barnē					
-child	dative	𐌱𐌰𐍂𐌽𐌰	barna	𐌱𐌰𐍂𐌽𐌰𐌼	barnam					
-nest	nominative	𐍃𐌹𐍄𐌻𐍃	sitls	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs					
-nest	vocative	𐍃𐌹𐍄𐌻	sitl	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs					
-nest	accusative	𐍃𐌹𐍄𐌻	sitl	𐍃𐌹𐍄𐌻𐌰𐌽𐍃	sitlans					
-nest	genitive	𐍃𐌹𐍄𐌻𐌹𐍃	sitlis	𐍃𐌹𐍄𐌻𐌴	sitlē					
-nest	dative	𐍃𐌹𐍄𐌻𐌰	sitla	𐍃𐌹𐍄𐌻𐌰𐌼	sitlam					
-tree	nominative	𐌱𐌰𐌲𐌼𐍃	bagms	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs					
-tree	vocative	𐌱𐌰𐌲𐌼	bagm	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs					
-tree	accusative	𐌱𐌰𐌲𐌼	bagm	𐌱𐌰𐌲𐌼𐌰𐌽𐍃	bagmans					
-tree	genitive	𐌱𐌰𐌲𐌼𐌹𐍃	bagmis	𐌱𐌰𐌲𐌼𐌴	bagmē					
-tree	dative	𐌱𐌰𐌲𐌼𐌰	bagma	𐌱𐌰𐌲𐌼𐌰𐌼	bagmam					
-garment	nominative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
-garment	vocative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
-garment	accusative	𐍅𐌰𐍃𐍄𐌾𐌰	wastja	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
-garment	genitive	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs	𐍅𐌰𐍃𐍄𐌾𐍉	wastjō					
-garment	dative	𐍅𐌰𐍃𐍄𐌾𐌰𐌹	wastjai	𐍅𐌰𐍃𐍄𐌾𐍉𐌼	wastjōm					
-fish	nominative	𐍆𐌹𐍃𐌺𐍃	fisks	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs					
-fish	vocative	𐍆𐌹𐍃𐌺	fisk	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs					
-fish	accusative	𐍆𐌹𐍃𐌺	fisk	𐍆𐌹𐍃𐌺𐌰𐌽𐍃	fiskans					
-fish	genitive	𐍆𐌹𐍃𐌺𐌹𐍃	fiskis	𐍆𐌹𐍃𐌺𐌴	fiskē					
-fish	dative	𐍆𐌹𐍃𐌺𐌰	fiska	𐍆𐌹𐍃𐌺𐌰𐌼	fiskam					
-wealth	nominative	𐍆𐌰𐌹𐌷𐌿	faihu	—						
-wealth	vocative	𐍆𐌰𐌹𐌷𐌿	faihu	—						
-wealth	accusative	𐍆𐌰𐌹𐌷𐌿	faihu	—						
-wealth	genitive	𐍆𐌰𐌹𐌷𐌰𐌿𐍃	faihaus	—						
-wealth	dative	𐍆𐌰𐌹𐌷𐌰𐌿	faihau	—						
-wealth	nominative	𐌲𐌰𐌱𐌴𐌹	gabei	𐌲𐌰𐌱𐌴𐌹𐌽𐍃	gabeins					
-wealth	vocative	𐌲𐌰𐌱𐌴𐌹	gabei	𐌲𐌰𐌱𐌴𐌹𐌽𐍃	gabeins					
-wealth	accusative	𐌲𐌰𐌱𐌴𐌹𐌽	gabein	𐌲𐌰𐌱𐌴𐌹𐌽𐍃	gabeins					
-wealth	genitive	𐌲𐌰𐌱𐌴𐌹𐌽𐍃	gabeins	𐌲𐌰𐌱𐌴𐌹𐌽𐍉	gabeinō					
-wealth	dative	𐌲𐌰𐌱𐌴𐌹𐌽	gabein	𐌲𐌰𐌱𐌴𐌹𐌼	gabeim					
-beast	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-beast	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-beast	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza					
-beast	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴	diuzē					
-beast	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
-stone	nominative	𐍃𐍄𐌰𐌹𐌽𐍃	stains	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs					
-stone	vocative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs					
-stone	accusative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans					
-stone	genitive	𐍃𐍄𐌰𐌹𐌽𐌹𐍃	stainis	𐍃𐍄𐌰𐌹𐌽𐌴	stainē					
-stone	dative	𐍃𐍄𐌰𐌹𐌽𐌰	staina	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam					
-treasure	nominative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda					
-treasure	vocative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda					
-treasure	accusative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda					
-treasure	genitive	𐌷𐌿𐌶𐌳𐌹𐍃	huzdis	𐌷𐌿𐌶𐌳𐌴	huzdē					
-treasure	dative	𐌷𐌿𐌶𐌳𐌰	huzda	𐌷𐌿𐌶𐌳𐌰𐌼	huzdam					
-wolf	nominative	𐍅𐌿𐌻𐍆𐍃	wulfs	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs					
-wolf	vocative	𐍅𐌿𐌻𐍆	wulf	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs					
-wolf	accusative	𐍅𐌿𐌻𐍆	wulf	𐍅𐌿𐌻𐍆𐌰𐌽𐍃	wulfans					
-wolf	genitive	𐍅𐌿𐌻𐍆𐌹𐍃	wulfis	𐍅𐌿𐌻𐍆𐌴	wulfē					
-wolf	dative	𐍅𐌿𐌻𐍆𐌰	wulfa	𐍅𐌿𐌻𐍆𐌰𐌼	wulfam					
-worker	nominative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰	waurstwa	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
-worker	vocative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰	waurstwa	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
-worker	accusative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽	waurstwan	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
-worker	genitive	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐌽𐍃	waurstwins	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐌴	waurstwanē					
-worker	dative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐌽	waurstwin	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌼	waurstwam					
-worm	nominative	𐍅𐌰𐌿𐍂𐌼𐍃	waurms	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs					
-worm	vocative	𐍅𐌰𐌿𐍂𐌼	waurm	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs					
-worm	accusative	𐍅𐌰𐌿𐍂𐌼	waurm	𐍅𐌰𐌿𐍂𐌼𐌰𐌽𐍃	waurmans					
-worm	genitive	𐍅𐌰𐌿𐍂𐌼𐌹𐍃	waurmis	𐍅𐌰𐌿𐍂𐌼𐌴	waurmē					
-worm	dative	𐍅𐌰𐌿𐍂𐌼𐌰	waurma	𐍅𐌰𐌿𐍂𐌼𐌰𐌼	waurmam					
-language	nominative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
-language	vocative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
-language	accusative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
-language	genitive	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs	𐍂𐌰𐌶𐌳𐍉	razdō					
-language	dative	𐍂𐌰𐌶𐌳𐌰𐌹	razdai	𐍂𐌰𐌶𐌳𐍉𐌼	razdōm					
-river	nominative	𐌰𐍈𐌰	aƕa	𐌰𐍈𐍉𐍃	aƕōs					
-river	vocative	𐌰𐍈𐌰	aƕa	𐌰𐍈𐍉𐍃	aƕōs					
-river	accusative	𐌰𐍈𐌰	aƕa	𐌰𐍈𐍉𐍃	aƕōs					
-river	genitive	𐌰𐍈𐍉𐍃	aƕōs	𐌰𐍈𐍉	aƕō					
-river	dative	𐌰𐍈𐌰𐌹	aƕai	𐌰𐍈𐍉𐌼	aƕōm					
-river	nominative	𐍆𐌻𐍉𐌳𐌿𐍃	flōdus	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus					
-river	vocative	𐍆𐌻𐍉𐌳𐌰𐌿	flōdau	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus					
-river	accusative	𐍆𐌻𐍉𐌳𐌿	flōdu	𐍆𐌻𐍉𐌳𐌿𐌽𐍃	flōduns					
-river	genitive	𐍆𐌻𐍉𐌳𐌰𐌿𐍃	flōdaus	𐍆𐌻𐍉𐌳𐌹𐍅𐌴	flōdiwē					
-river	dative	𐍆𐌻𐍉𐌳𐌰𐌿	flōdau	𐍆𐌻𐍉𐌳𐌿𐌼	flōdum					
-year	nominative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra					
-year	vocative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra					
-year	accusative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra					
-year	genitive	𐌾𐌴𐍂𐌹𐍃	jēris	𐌾𐌴𐍂𐌴	jērē					
-year	dative	𐌾𐌴𐍂𐌰	jēra	𐌾𐌴𐍂𐌰𐌼	jēram					
-year	nominative	𐌰𐍄𐌰𐌸𐌽𐌹	ataþni	𐌰𐍄𐌰𐌸𐌽𐌾𐌰	ataþnja					
-year	vocative	𐌰𐍄𐌰𐌸𐌽𐌹	ataþni	𐌰𐍄𐌰𐌸𐌽𐌾𐌰	ataþnja					
-year	accusative	𐌰𐍄𐌰𐌸𐌽𐌹	ataþni	𐌰𐍄𐌰𐌸𐌽𐌾𐌰	ataþnja					
-year	genitive	𐌰𐍄𐌰𐌸𐌽𐌾𐌹𐍃	ataþnjis	𐌰𐍄𐌰𐌸𐌽𐌾𐌴	ataþnjē					
-year	dative	𐌰𐍄𐌰𐌸𐌽𐌾𐌰	ataþnja	𐌰𐍄𐌰𐌸𐌽𐌾𐌰𐌼	ataþnjam					
-day	nominative	𐌳𐌰𐌲𐍃	dags	𐌳𐌰𐌲𐍉𐍃	dagōs					
-day	vocative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐍉𐍃	dagōs					
-day	accusative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐌰𐌽𐍃	dagans					
-day	genitive	𐌳𐌰𐌲𐌹𐍃	dagis	𐌳𐌰𐌲𐌴	dagē					
-day	dative	𐌳𐌰𐌲𐌰	daga	𐌳𐌰𐌲𐌰𐌼	dagam					
-day	nominative	𐌳𐌰𐌲𐍃	dags	𐌳𐌰𐌲𐍉𐍃	dagōs					
-day	vocative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐍉𐍃	dagōs					
-day	accusative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐌰𐌽𐍃	dagans					
-day	genitive	𐌳𐌰𐌲𐌹𐍃	dagis	𐌳𐌰𐌲𐌴	dagē					
-day	dative	𐌳𐌰𐌲𐌰	daga	𐌳𐌰𐌲𐌰𐌼	dagam					
-star	nominative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉	stairnō	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
-star	vocative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉	stairnō	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
-star	accusative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽	stairnōn	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
-star	genitive	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍉	stairnōnō					
-star	dative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽	stairnōn	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌼	stairnōm					
-human	nominative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	vocative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	accusative	𐌼𐌰𐌽𐌽𐌰𐌽	mannan	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	genitive	𐌼𐌰𐌽𐍃	mans	𐌼𐌰𐌽𐌽𐌴	mannē					
-human	dative	𐌼𐌰𐌽𐌽	mann	𐌼𐌰𐌽𐌽𐌰𐌼	mannam					
-human	nominative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	vocative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	accusative	𐌼𐌰𐌽𐌽𐌰𐌽	mannan	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
-human	genitive	𐌼𐌰𐌽𐍃	mans	𐌼𐌰𐌽𐌽𐌴	mannē					
-human	dative	𐌼𐌰𐌽𐌽	mann	𐌼𐌰𐌽𐌽𐌰𐌼	mannam					
-mother	nominative	𐌰𐌹𐌸𐌴𐌹	aiþei	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
-mother	vocative	𐌰𐌹𐌸𐌴𐌹	aiþei	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
-mother	accusative	𐌰𐌹𐌸𐌴𐌹𐌽	aiþein	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
-mother	genitive	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins	𐌰𐌹𐌸𐌴𐌹𐌽𐍉	aiþeinō					
-mother	dative	𐌰𐌹𐌸𐌴𐌹𐌽	aiþein	𐌰𐌹𐌸𐌴𐌹𐌼	aiþeim					
-father	nominative	𐌰𐍄𐍄𐌰	atta	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
-father	vocative	𐌰𐍄𐍄𐌰	atta	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
-father	accusative	𐌰𐍄𐍄𐌰𐌽	attan	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
-father	genitive	𐌰𐍄𐍄𐌹𐌽𐍃	attins	𐌰𐍄𐍄𐌰𐌽𐌴	attanē					
-father	dative	𐌰𐍄𐍄𐌹𐌽	attin	𐌰𐍄𐍄𐌰𐌼	attam					
-father	nominative	𐍆𐌰𐌳𐌰𐍂	fadar	𐍆𐌰𐌳𐍂𐌾𐌿𐍃	fadrjus					
-father	vocative	𐍆𐌰𐌳𐌰𐍂	fadar	𐍆𐌰𐌳𐍂𐌾𐌿𐍃	fadrjus					
-father	accusative	𐍆𐌰𐌳𐌰𐍂	fadar	𐍆𐌰𐌳𐍂𐌿𐌽𐍃	fadruns					
-father	genitive	𐍆𐌰𐌳𐍂𐍃	fadrs	𐍆𐌰𐌳𐍂𐌴	fadrē					
-father	dative	𐍆𐌰𐌳𐍂	fadr	𐍆𐌰𐌳𐍂𐌿𐌼	fadrum					
-sister	nominative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus					
-sister	vocative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus					
-sister	accusative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌽𐍃	swistruns					
-sister	genitive	𐍃𐍅𐌹𐍃𐍄𐍂𐍃	swistrs	𐍃𐍅𐌹𐍃𐍄𐍂𐌴	swistrē					
-sister	dative	𐍃𐍅𐌹𐍃𐍄𐍂	swistr	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌼	swistrum					
-city	nominative	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
-city	vocative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
-city	accusative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
-city	genitive	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐌴	baurgē					
-city	dative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐌹𐌼	baurgim					
-earth	nominative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐍃	midjungards	—	—					
-earth	vocative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳	midjungard	—	—					
-earth	accusative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳	midjungard	—	—					
-earth	genitive	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐌹𐍃	midjungardis	—	—					
-earth	dative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐌰	midjungarda	—	—					
-present	nominative	𐌼𐌰𐌹𐌸𐌼𐍃	maiþms	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs					
-present	vocative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs					
-present	accusative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐌰𐌽𐍃	maiþmans					
-present	genitive	𐌼𐌰𐌹𐌸𐌼𐌹𐍃	maiþmis	𐌼𐌰𐌹𐌸𐌼𐌴	maiþmē					
-present	dative	𐌼𐌰𐌹𐌸𐌼𐌰	maiþma	𐌼𐌰𐌹𐌸𐌼𐌰𐌼	maiþmam					
-king	nominative	𐌸𐌹𐌿𐌳𐌰𐌽𐍃	þiudans	𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐍃	þiudanōs					
-king	vocative	𐌸𐌹𐌿𐌳𐌰𐌽	þiudan	𐌸𐌹𐌿𐌳𐌰𐌽𐍉𐍃	þiudanōs					
-king	accusative	𐌸𐌹𐌿𐌳𐌰𐌽	þiudan	𐌸𐌹𐌿𐌳𐌰𐌽𐌰𐌽𐍃	þiudanans					
-king	genitive	𐌸𐌹𐌿𐌳𐌰𐌽𐌹𐍃	þiudanis	𐌸𐌹𐌿𐌳𐌰𐌽𐌴	þiudanē					
-king	dative	𐌸𐌹𐌿𐌳𐌰𐌽𐌰	þiudana	𐌸𐌹𐌿𐌳𐌰𐌽𐌰𐌼	þiudanam					
-night	nominative	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐍃	nahts					
-night	vocative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐍃	nahts					
-night	accusative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐍃	nahts					
-night	genitive	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐌴	nahtē					
-night	dative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐌰𐌼	nahtam					
-goose	nominative	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐍃*	gans					
-goose	vocative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐍃*	gans					
-goose	accusative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐍃*	gans					
-goose	genitive	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐌴*	ganē					
-goose	dative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐌿𐌼*	ganum					
+*	*	singular	singular	dual	dual	plural	plural					
+*	*	gothic	latin	gothic	latin	gothic	latin					
+animal	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+animal	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+animal	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+animal	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴	diuzē	𐌳𐌹𐌿𐌶𐌴	diuzē					
+animal	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
+attention	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitnsō	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitneisō	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitneisō					
+attention	vocative	𐌼𐌹𐍄𐍉𐌽	mitnō	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitneisō	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitneisō					
+attention	accusative	𐌼𐌹𐍄𐍉𐌽	mitnō	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitninsō	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitninsō					
+attention	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitnaisō	𐌼𐌹𐍄𐍉𐌽𐌴	mitnōē	𐌼𐌹𐍄𐍉𐌽𐌴	mitnōē					
+attention	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitnaiō	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitnimō	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitnimō					
+bird	nominative	𐍆𐌿𐌲𐌻𐍃	fugls	𐍆𐌿𐌲𐌻𐍉𐍃	fuglsō	𐍆𐌿𐌲𐌻𐍉𐍃	fuglsō					
+bird	vocative	𐍆𐌿𐌲𐌻	fugl	𐍆𐌿𐌲𐌻𐍉𐍃	fuglsō	𐍆𐌿𐌲𐌻𐍉𐍃	fuglsō					
+bird	accusative	𐍆𐌿𐌲𐌻	fugl	𐍆𐌿𐌲𐌻𐌰𐌽𐍃	fuglans	𐍆𐌿𐌲𐌻𐌰𐌽𐍃	fuglans					
+bird	genitive	𐍆𐌿𐌲𐌻𐌹𐍃	fuglis	𐍆𐌿𐌲𐌻𐌴	fuglē	𐍆𐌿𐌲𐌻𐌴	fuglē					
+bird	dative	𐍆𐌿𐌲𐌻𐌰	fugla	𐍆𐌿𐌲𐌻𐌰𐌼	fuglam	𐍆𐌿𐌲𐌻𐌰𐌼	fuglam					
+boat	nominative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa	𐍃𐌺𐌹𐍀𐌰	skipa					
+boat	vocative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa	𐍃𐌺𐌹𐍀𐌰	skipa					
+boat	accusative	𐍃𐌺𐌹𐍀	skip	𐍃𐌺𐌹𐍀𐌰	skipa	𐍃𐌺𐌹𐍀𐌰	skipa					
+boat	genitive	𐍃𐌺𐌹𐍀𐌹𐍃	skipis	𐍃𐌺𐌹𐍀𐌴	skipē	𐍃𐌺𐌹𐍀𐌴	skipē					
+boat	dative	𐍃𐌺𐌹𐍀𐌰	skipa	𐍃𐌺𐌹𐍀𐌰𐌼	skipam	𐍃𐌺𐌹𐍀𐌰𐌼	skipam					
+clothing	nominative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō					
+clothing	vocative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō					
+clothing	accusative	𐍅𐌰𐍃𐍄𐌾𐌰	wastja	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō					
+clothing	genitive	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjsō	𐍅𐌰𐍃𐍄𐌾𐍉	wastjō	𐍅𐌰𐍃𐍄𐌾𐍉	wastjō					
+clothing	dative	𐍅𐌰𐍃𐍄𐌾𐌰𐌹	wastjai	𐍅𐌰𐍃𐍄𐌾𐍉𐌼	wastjmō	𐍅𐌰𐍃𐍄𐌾𐍉𐌼	wastjmō					
+daughter	nominative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus					
+daughter	vocative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus	𐌳𐌰𐌿𐌷𐍄𐍂𐌾𐌿𐍃	dauhtrjus					
+daughter	accusative	𐌳𐌰𐌿𐌷𐍄𐌰𐍂	dauhtar	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌽𐍃	dauhtruns	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌽𐍃	dauhtruns					
+daughter	genitive	𐌳𐌰𐌿𐌷𐍄𐍂𐍃	dauhtrs	𐌳𐌰𐌿𐌷𐍄𐍂𐌴	dauhtrē	𐌳𐌰𐌿𐌷𐍄𐍂𐌴	dauhtrē					
+daughter	dative	𐌳𐌰𐌿𐌷𐍄𐍂	dauhtr	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌼	dauhtrum	𐌳𐌰𐌿𐌷𐍄𐍂𐌿𐌼	dauhtrum					
+dog	nominative	𐌷𐌿𐌽𐌳𐍃	hunds	𐌷𐌿𐌽𐌳𐍉𐍃	hundsō	𐌷𐌿𐌽𐌳𐍉𐍃	hundsō					
+dog	vocative	𐌷𐌿𐌽𐌳	hund	𐌷𐌿𐌽𐌳𐍉𐍃	hundsō	𐌷𐌿𐌽𐌳𐍉𐍃	hundsō					
+dog	accusative	𐌷𐌿𐌽𐌳	hund	𐌷𐌿𐌽𐌳𐌰𐌽𐍃	hundans	𐌷𐌿𐌽𐌳𐌰𐌽𐍃	hundans					
+dog	genitive	𐌷𐌿𐌽𐌳𐌹𐍃	hundis	𐌷𐌿𐌽𐌳𐌴	hundē	𐌷𐌿𐌽𐌳𐌴	hundē					
+dog	dative	𐌷𐌿𐌽𐌳𐌰	hunda	𐌷𐌿𐌽𐌳𐌰𐌼	hundam	𐌷𐌿𐌽𐌳𐌰𐌼	hundam					
+door	nominative	𐌷𐌰𐌿𐍂𐌳𐍃	haurds	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis					
+door	vocative	𐌷𐌰𐌿𐍂𐌳	haurd	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis	𐌷𐌰𐌿𐍂𐌳𐌴𐌹𐍃	haurdeis					
+door	accusative	𐌷𐌰𐌿𐍂𐌳	haurd	𐌷𐌰𐌿𐍂𐌳𐌹𐌽𐍃	haurdins	𐌷𐌰𐌿𐍂𐌳𐌹𐌽𐍃	haurdins					
+door	genitive	𐌷𐌰𐌿𐍂𐌳𐌰𐌹𐍃	haurdais	𐌷𐌰𐌿𐍂𐌳𐌴	haurdē	𐌷𐌰𐌿𐍂𐌳𐌴	haurdē					
+door	dative	𐌷𐌰𐌿𐍂𐌳𐌰𐌹	haurdai	𐌷𐌰𐌿𐍂𐌳𐌹𐌼	haurdim	𐌷𐌰𐌿𐍂𐌳𐌹𐌼	haurdim					
+enemy	nominative	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
+enemy	vocative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
+enemy	accusative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands	𐍆𐌹𐌾𐌰𐌽𐌳𐍃	fijands					
+enemy	genitive	𐍆𐌹𐌾𐌰𐌽𐌳𐌹𐍃	fijandis	𐍆𐌹𐌾𐌰𐌽𐌳𐌴	fijandē	𐍆𐌹𐌾𐌰𐌽𐌳𐌴	fijandē					
+enemy	dative	𐍆𐌹𐌾𐌰𐌽𐌳	fijand	𐍆𐌹𐌾𐌰𐌽𐌳𐌰𐌼	fijandam	𐍆𐌹𐌾𐌰𐌽𐌳𐌰𐌼	fijandam					
+fire	nominative	𐍆𐍉𐌽	fnō	—	—	—	—					
+fire	vocative	𐍆𐍉𐌽	fnō	—	—	—	—					
+fire	accusative	𐍆𐍉𐌽	fnō	—	—	—	—					
+fire	genitive	𐍆𐌿𐌽𐌹𐌽𐍃	funins	—	—	—	—					
+fire	dative	𐍆𐌿𐌽𐌹𐌽	funin	—	—	—	—					
+food	nominative	𐌼𐌰𐍄𐍃	mats	𐌼𐌰𐍄𐌴𐌹𐍃	mateis	𐌼𐌰𐍄𐌴𐌹𐍃	mateis					
+food	vocative	𐌼𐌰𐍄	mat	𐌼𐌰𐍄𐌴𐌹𐍃	mateis	𐌼𐌰𐍄𐌴𐌹𐍃	mateis					
+food	accusative	𐌼𐌰𐍄	mat	𐌼𐌰𐍄𐌹𐌽𐍃	matins	𐌼𐌰𐍄𐌹𐌽𐍃	matins					
+food	genitive	𐌼𐌰𐍄𐌹𐍃	matis	𐌼𐌰𐍄𐌴	matē	𐌼𐌰𐍄𐌴	matē					
+food	dative	𐌼𐌰𐍄𐌰	mata	𐌼𐌰𐍄𐌹𐌼	matim	𐌼𐌰𐍄𐌹𐌼	matim					
+gift	nominative	𐌲𐌹𐌱𐌰	giba	𐌲𐌹𐌱𐍉𐍃	gibos	𐌲𐌹𐌱𐍉𐍃	gibos					
+gift	vocative	𐌲𐌹𐌱𐌰	giba	𐌲𐌹𐌱𐍉𐍃	gibos	𐌲𐌹𐌱𐍉𐍃	gibos					
+gift	accusative	𐌲𐌹𐌱𐌰	giba	𐌲𐌹𐌱𐍉𐍃	gibos	𐌲𐌹𐌱𐍉𐍃	gibos					
+gift	genitive	𐌲𐌹𐌱𐍉𐍃	gibos	𐌲𐌹𐌱𐍉	gibo	𐌲𐌹𐌱𐍉	gibo					
+gift	dative	𐌲𐌹𐌱𐌰𐌹	gibai	𐌲𐌹𐌱𐍉𐌼	gibom	𐌲𐌹𐌱𐍉𐌼	gibom					
+guard	nominative	𐍅𐌰𐍂𐌳𐌾𐌰	wardja	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
+guard	vocative	𐍅𐌰𐍂𐌳𐌾𐌰	wardja	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
+guard	accusative	𐍅𐌰𐍂𐌳𐌾𐌰𐌽	wardjan	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐍃	wardjans					
+guard	genitive	𐍅𐌰𐍂𐌳𐌾𐌹𐌽𐍃	wardjins	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐌴	wardjanē	𐍅𐌰𐍂𐌳𐌾𐌰𐌽𐌴	wardjanē					
+guard	dative	𐍅𐌰𐍂𐌳𐌾𐌹𐌽	wardjin	𐍅𐌰𐍂𐌳𐌾𐌰𐌼	wardjam	𐍅𐌰𐍂𐌳𐌾𐌰𐌼	wardjam					
+house	nominative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna	𐍂𐌰𐌶𐌽𐌰	razna					
+house	vocative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna	𐍂𐌰𐌶𐌽𐌰	razna					
+house	accusative	𐍂𐌰𐌶𐌽	razn	𐍂𐌰𐌶𐌽𐌰	razna	𐍂𐌰𐌶𐌽𐌰	razna					
+house	genitive	𐍂𐌰𐌶𐌽𐌹𐍃	raznis	𐍂𐌰𐌶𐌽𐌴	raznē	𐍂𐌰𐌶𐌽𐌴	raznē					
+house	dative	𐍂𐌰𐌶𐌽𐌰	razna	𐍂𐌰𐌶𐌽𐌰𐌼	raznam	𐍂𐌰𐌶𐌽𐌰𐌼	raznam					
+livestock	nominative	𐌰𐌿𐌷𐍃𐌰	auhsa	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus					
+livestock	vocative	𐌰𐌿𐌷𐍃𐌰	**auhsa	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus	𐌰𐌿𐌷𐍃𐌽𐌾𐌿𐍃	**auhsnjus					
+livestock	accusative	𐌰𐌿𐌷𐍃𐌰𐌿	auhsau	𐌰𐌿𐌷𐍃𐌽𐌿𐌽𐍃	auhsnuns	𐌰𐌿𐌷𐍃𐌽𐌿𐌽𐍃	auhsnuns					
+livestock	genitive	𐌰𐌿𐌷𐍃𐌰𐌿𐍃??	**auhsaus	𐌰𐌿𐌷𐍃𐌽𐌴	auhsne	𐌰𐌿𐌷𐍃𐌽𐌴	auhsne					
+livestock	dative	𐌰𐌿𐌷𐍃𐌰𐌿	auhsau	𐌰𐌿𐌷𐍃𐌿𐌼	**auhsum	𐌰𐌿𐌷𐍃𐌿𐌼	**auhsum					
+love	nominative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō					
+love	vocative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō					
+love	accusative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰	frijaþwa	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō					
+love	genitive	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐍃	frijaþwsō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉	frijaþwō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉	frijaþwō					
+love	dative	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰𐌹	frijaþwai	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐌼	frijaþwmō	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐍉𐌼	frijaþwmō					
+man	nominative	𐌲𐌿𐌼𐌰	guma	𐌲𐌿𐌼𐌰𐌽𐍃	gumans	𐌲𐌿𐌼𐌰𐌽𐍃	gumans					
+man	vocative	𐌲𐌿𐌼𐌰	guma	𐌲𐌿𐌼𐌰𐌽𐍃	gumans	𐌲𐌿𐌼𐌰𐌽𐍃	gumans					
+man	accusative	𐌲𐌿𐌼𐌰𐌽	guman	𐌲𐌿𐌼𐌰𐌽𐍃	gumans	𐌲𐌿𐌼𐌰𐌽𐍃	gumans					
+man	genitive	𐌲𐌿𐌼𐌹𐌽𐍃	gumins	𐌲𐌿𐌼𐌰𐌽𐌴	gumanē	𐌲𐌿𐌼𐌰𐌽𐌴	gumanē					
+man	dative	𐌲𐌿𐌼𐌹𐌽	gumin 	𐌲𐌿𐌼𐌰𐌼	gumam 	𐌲𐌿𐌼𐌰𐌼	gumam 					
+money	nominative	𐍃𐌺𐌰𐍄𐍄𐍃	skatts	𐍃𐌺𐌰𐍄𐍄𐍉𐍃	skattsō	𐍃𐌺𐌰𐍄𐍄𐍉𐍃	skattsō					
+money	vocative	𐍃𐌺𐌰𐍄𐍄	skatt	𐍃𐌺𐌰𐍄𐍄𐍉𐍃	skattsō	𐍃𐌺𐌰𐍄𐍄𐍉𐍃	skattsō					
+money	accusative	𐍃𐌺𐌰𐍄𐍄	skatt	𐍃𐌺𐌰𐍄𐍄𐌰𐌽𐍃	skattans	𐍃𐌺𐌰𐍄𐍄𐌰𐌽𐍃	skattans					
+money	genitive	𐍃𐌺𐌰𐍄𐍄𐌹𐍃	skattis	𐍃𐌺𐌰𐍄𐍄𐌴	skattē	𐍃𐌺𐌰𐍄𐍄𐌴	skattē					
+money	dative	𐍃𐌺𐌰𐍄𐍄𐌰	skatta	𐍃𐌺𐌰𐍄𐍄𐌰𐌼	skattam	𐍃𐌺𐌰𐍄𐍄𐌰𐌼	skattam					
+monster	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+monster	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+monster	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+monster	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴	diuzē	𐌳𐌹𐌿𐌶𐌴	diuzē					
+monster	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
+name	nominative	𐌽𐌰𐌼𐍉	namō	𐌽𐌰𐌼𐌽𐌰	namna	𐌽𐌰𐌼𐌽𐌰	namna					
+name	vocative	𐌽𐌰𐌼𐍉	namō	𐌽𐌰𐌼𐌽𐌰	namna	𐌽𐌰𐌼𐌽𐌰	namna					
+name	accusative	𐌽𐌰𐌼𐍉	namō	𐌽𐌰𐌼𐌽𐌰	namna	𐌽𐌰𐌼𐌽𐌰	namna					
+name	genitive	𐌽𐌰𐌼𐌹𐌽𐍃	namins	𐌽𐌰𐌼𐌽𐌴	namnē	𐌽𐌰𐌼𐌽𐌴	namnē					
+name	dative	𐌽𐌰𐌼𐌹𐌽	namin	𐌽𐌰𐌼𐌽𐌰𐌼	namnam	𐌽𐌰𐌼𐌽𐌰𐌼	namnam					
+rock	nominative	𐍃𐍄𐌰𐌹𐌽𐍃	stains	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainsō	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainsō					
+rock	vocative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainsō	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainsō					
+rock	accusative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans					
+rock	genitive	𐍃𐍄𐌰𐌹𐌽𐌹𐍃	stainis	𐍃𐍄𐌰𐌹𐌽𐌴	stainē	𐍃𐍄𐌰𐌹𐌽𐌴	stainē					
+rock	dative	𐍃𐍄𐌰𐌹𐌽𐌰	staina	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam					
+son	nominative	𐍃𐌿𐌽𐌿𐍃	sunus	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus					
+son	vocative	𐍃𐌿𐌽𐌰𐌿	sunau	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus	𐍃𐌿𐌽𐌾𐌿𐍃	sunjus					
+son	accusative	𐍃𐌿𐌽𐌿	sunu	𐍃𐌿𐌽𐌿𐌽𐍃	sununs	𐍃𐌿𐌽𐌿𐌽𐍃	sununs					
+son	genitive	𐍃𐌿𐌽𐌰𐌿𐍃	sunaus	𐍃𐌿𐌽𐌹𐍅𐌴	suniwē	𐍃𐌿𐌽𐌹𐍅𐌴	suniwē					
+son	dative	𐍃𐌿𐌽𐌰𐌿	sunau	𐍃𐌿𐌽𐌿𐌼	sunum	𐍃𐌿𐌽𐌿𐌼	sunum					
+sound	nominative	𐌳𐍂𐌿𐌽𐌾𐌿𐍃	drunjus	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus					
+sound	vocative	𐌳𐍂𐌿𐌽𐌾𐌰𐌿	drunjau	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus	𐌳𐍂𐌿𐌽𐌾𐌾𐌿𐍃	drunjjus					
+sound	accusative	𐌳𐍂𐌿𐌽𐌾𐌿	drunju	𐌳𐍂𐌿𐌽𐌾𐌿𐌽𐍃	drunjuns	𐌳𐍂𐌿𐌽𐌾𐌿𐌽𐍃	drunjuns					
+sound	genitive	𐌳𐍂𐌿𐌽𐌾𐌰𐌿𐍃	drunjaus	𐌳𐍂𐌿𐌽𐌾𐌹𐍅𐌴	drunjiwē	𐌳𐍂𐌿𐌽𐌾𐌹𐍅𐌴	drunjiwē					
+sound	dative	𐌳𐍂𐌿𐌽𐌾𐌰𐌿	drunjau	𐌳𐍂𐌿𐌽𐌾𐌿𐌼	drunjum	𐌳𐍂𐌿𐌽𐌾𐌿𐌼	drunjum					
+water	nominative	𐍅𐌰𐍄𐍉	wat	𐍅𐌰𐍄𐌽𐌰	**watnaō	𐍅𐌰𐍄𐌽𐌰	**watna					
+water	vocative	𐍅𐌰𐍄𐍉	wat	𐍅𐌰𐍄𐌽𐌰	**watnaō	𐍅𐌰𐍄𐌽𐌰	**watna					
+water	accusative	𐍅𐌰𐍄𐍉	wat	𐍅𐌰𐍄𐌽𐌰	**watnaō	𐍅𐌰𐍄𐌽𐌰	**watna					
+water	genitive	𐍅𐌰𐍄𐌹𐌽𐍃	watins	𐍅𐌰𐍄𐌽𐌴	**watnē	𐍅𐌰𐍄𐌽𐌴	**watnē					
+water	dative	𐍅𐌰𐍄𐌹𐌽	watin	𐍅𐌰𐍄𐌽𐌰𐌼	watnam	𐍅𐌰𐍄𐌽𐌰𐌼	watnam					
+wind	nominative	𐍅𐌹𐌽𐌳𐍃	winds	𐍅𐌹𐌽𐌳𐍉𐍃	windsō	𐍅𐌹𐌽𐌳𐍉𐍃	windsō					
+wind	vocative	𐍅𐌹𐌽𐌳	wind	𐍅𐌹𐌽𐌳𐍉𐍃	windsō	𐍅𐌹𐌽𐌳𐍉𐍃	windsō					
+wind	accusative	𐍅𐌹𐌽𐌳	wind	𐍅𐌹𐌽𐌳𐌰𐌽𐍃	windans	𐍅𐌹𐌽𐌳𐌰𐌽𐍃	windans					
+wind	genitive	𐍅𐌹𐌽𐌳𐌹𐍃	windis	𐍅𐌹𐌽𐌳𐌴	windē	𐍅𐌹𐌽𐌳𐌴	windē					
+wind	dative	𐍅𐌹𐌽𐌳𐌰	winda	𐍅𐌹𐌽𐌳𐌰𐌼	windam	𐍅𐌹𐌽𐌳𐌰𐌼	windam					
+woman	nominative	𐌵𐌹𐌽𐍉	qinō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō					
+woman	vocative	𐌵𐌹𐌽𐍉	qinō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō					
+woman	accusative	𐌵𐌹𐌽𐍉𐌽	qinnō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō					
+woman	genitive	𐌵𐌹𐌽𐍉𐌽𐍃	qinnsō	𐌵𐌹𐌽𐍉𐌽𐍉	qinnōō	𐌵𐌹𐌽𐍉𐌽𐍉ō	qinnō					
+woman	dative	𐌵𐌹𐌽𐍉𐌽	qinnō	𐌵𐌹𐌽𐍉𐌼	qinmō	𐌵𐌹𐌽𐍉𐌼	qinmō					
+work	nominative	𐌰𐍂𐌱𐌰𐌹𐌸𐍃	arbaiþs	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis					
+work	vocative	𐌰𐍂𐌱𐌰𐌹𐌸	arbaiþ	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis	𐌰𐍂𐌱𐌰𐌹𐌳𐌴𐌹𐍃	arbaideis					
+work	accusative	𐌰𐍂𐌱𐌰𐌹𐌸	arbaiþ	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌽𐍃	arbaidins	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌽𐍃	arbaidins					
+work	genitive	𐌰𐍂𐌱𐌰𐌹𐌳𐌰𐌹𐍃	arbaidais	𐌰𐍂𐌱𐌰𐌹𐌳𐌴	arbaidē	𐌰𐍂𐌱𐌰𐌹𐌳𐌴	arbaidē					
+work	dative	𐌰𐍂𐌱𐌰𐌹𐌳𐌰𐌹	arbaidai	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌼	arbaidim	𐌰𐍂𐌱𐌰𐌹𐌳𐌹𐌼	arbaidim					
+thought	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitōns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
+thought	vocative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
+thought	accusative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins					
+thought	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitōnais	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē					
+thought	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitōnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim					
+idea	nominative	𐌼𐌹𐍄𐍉𐌽𐍃	mitōns	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
+idea	vocative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis	𐌼𐌹𐍄𐍉𐌽𐌴𐌹𐍃	mitōneis					
+idea	accusative	𐌼𐌹𐍄𐍉𐌽	mitōn	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins	𐌼𐌹𐍄𐍉𐌽𐌹𐌽𐍃	mitōnins					
+idea	genitive	𐌼𐌹𐍄𐍉𐌽𐌰𐌹𐍃	mitōnais	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē	𐌼𐌹𐍄𐍉𐌽𐌴	mitōnē					
+idea	dative	𐌼𐌹𐍄𐍉𐌽𐌰𐌹	mitōnai	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim	𐌼𐌹𐍄𐍉𐌽𐌹𐌼	mitōnim					
+sparrow	nominative	𐍃𐍀𐌰𐍂𐍅𐌰	sparwa	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
+sparrow	vocative	𐍃𐍀𐌰𐍂𐍅𐌰	sparwa	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
+sparrow	accusative	𐍃𐍀𐌰𐍂𐍅𐌰𐌽	sparwan	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐍃	sparwans					
+sparrow	genitive	𐍃𐍀𐌰𐍂𐍅𐌹𐌽𐍃	sparwins	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐌴	sparwanē	𐍃𐍀𐌰𐍂𐍅𐌰𐌽𐌴	sparwanē					
+sparrow	dative	𐍃𐍀𐌰𐍂𐍅𐌹𐌽	sparwin	𐍃𐍀𐌰𐍂𐍅𐌰𐌼	sparwam	𐍃𐍀𐌰𐍂𐍅𐌰𐌼	sparwam					
+eagle	nominative	𐌰𐍂𐌰	ara	𐌰𐍂𐌰𐌽𐍃	arans	𐌰𐍂𐌰𐌽𐍃	arans					
+eagle	vocative	𐌰𐍂𐌰	ara	𐌰𐍂𐌰𐌽𐍃	arans	𐌰𐍂𐌰𐌽𐍃	arans					
+eagle	accusative	𐌰𐍂𐌰𐌽	aran	𐌰𐍂𐌰𐌽𐍃	arans	𐌰𐍂𐌰𐌽𐍃	arans					
+eagle	genitive	𐌰𐍂𐌹𐌽𐍃	arins	𐌰𐍂𐌰𐌽𐌴	aranē	𐌰𐍂𐌰𐌽𐌴	aranē					
+eagle	dative	𐌰𐍂𐌹𐌽	arin	𐌰𐍂𐌰𐌼	aram	𐌰𐍂𐌰𐌼	aram					
+dove	nominative	𐌰𐌷𐌰𐌺𐍃	ahaks	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
+dove	vocative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
+dove	accusative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins					
+dove	genitive	𐌰𐌷𐌰𐌺𐌰𐌹𐍃	ahakais	𐌰𐌷𐌰𐌺𐌴	ahakē	𐌰𐌷𐌰𐌺𐌴	ahakē					
+dove	dative	𐌰𐌷𐌰𐌺𐌰𐌹	ahakai	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim					
+pigeon	nominative	𐌰𐌷𐌰𐌺𐍃	ahaks	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
+pigeon	vocative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis	𐌰𐌷𐌰𐌺𐌴𐌹𐍃	ahakeis					
+pigeon	accusative	𐌰𐌷𐌰𐌺	ahak	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins	𐌰𐌷𐌰𐌺𐌹𐌽𐍃	ahakins					
+pigeon	genitive	𐌰𐌷𐌰𐌺𐌰𐌹𐍃	ahakais	𐌰𐌷𐌰𐌺𐌴	ahakē	𐌰𐌷𐌰𐌺𐌴	ahakē					
+pigeon	dative	𐌰𐌷𐌰𐌺𐌰𐌹	ahakai	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim	𐌰𐌷𐌰𐌺𐌹𐌼	ahakim					
+child	nominative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna	𐌱𐌰𐍂𐌽𐌰	barna					
+child	vocative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna	𐌱𐌰𐍂𐌽𐌰	barna					
+child	accusative	𐌱𐌰𐍂𐌽	barn	𐌱𐌰𐍂𐌽𐌰	barna	𐌱𐌰𐍂𐌽𐌰	barna					
+child	genitive	𐌱𐌰𐍂𐌽𐌹𐍃	barnis	𐌱𐌰𐍂𐌽𐌴	barnē	𐌱𐌰𐍂𐌽𐌴	barnē					
+child	dative	𐌱𐌰𐍂𐌽𐌰	barna	𐌱𐌰𐍂𐌽𐌰𐌼	barnam	𐌱𐌰𐍂𐌽𐌰𐌼	barnam					
+nest	nominative	𐍃𐌹𐍄𐌻𐍃	sitls	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs					
+nest	vocative	𐍃𐌹𐍄𐌻	sitl	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs	𐍃𐌹𐍄𐌻𐍉𐍃	sitlōs					
+nest	accusative	𐍃𐌹𐍄𐌻	sitl	𐍃𐌹𐍄𐌻𐌰𐌽𐍃	sitlans	𐍃𐌹𐍄𐌻𐌰𐌽𐍃	sitlans					
+nest	genitive	𐍃𐌹𐍄𐌻𐌹𐍃	sitlis	𐍃𐌹𐍄𐌻𐌴	sitlē	𐍃𐌹𐍄𐌻𐌴	sitlē					
+nest	dative	𐍃𐌹𐍄𐌻𐌰	sitla	𐍃𐌹𐍄𐌻𐌰𐌼	sitlam	𐍃𐌹𐍄𐌻𐌰𐌼	sitlam					
+tree	nominative	𐌱𐌰𐌲𐌼𐍃	bagms	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs					
+tree	vocative	𐌱𐌰𐌲𐌼	bagm	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs	𐌱𐌰𐌲𐌼𐍉𐍃	bagmōs					
+tree	accusative	𐌱𐌰𐌲𐌼	bagm	𐌱𐌰𐌲𐌼𐌰𐌽𐍃	bagmans	𐌱𐌰𐌲𐌼𐌰𐌽𐍃	bagmans					
+tree	genitive	𐌱𐌰𐌲𐌼𐌹𐍃	bagmis	𐌱𐌰𐌲𐌼𐌴	bagmē	𐌱𐌰𐌲𐌼𐌴	bagmē					
+tree	dative	𐌱𐌰𐌲𐌼𐌰	bagma	𐌱𐌰𐌲𐌼𐌰𐌼	bagmam	𐌱𐌰𐌲𐌼𐌰𐌼	bagmam					
+garment	nominative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
+garment	vocative	𐍅𐌰𐍃𐍄𐌹	wasti	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
+garment	accusative	𐍅𐌰𐍃𐍄𐌾𐌰	wastja	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs					
+garment	genitive	𐍅𐌰𐍃𐍄𐌾𐍉𐍃	wastjōs	𐍅𐌰𐍃𐍄𐌾𐍉	wastjō	𐍅𐌰𐍃𐍄𐌾𐍉	wastjō					
+garment	dative	𐍅𐌰𐍃𐍄𐌾𐌰𐌹	wastjai	𐍅𐌰𐍃𐍄𐌾𐍉𐌼	wastjōm	𐍅𐌰𐍃𐍄𐌾𐍉𐌼	wastjōm					
+fish	nominative	𐍆𐌹𐍃𐌺𐍃	fisks	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs					
+fish	vocative	𐍆𐌹𐍃𐌺	fisk	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs	𐍆𐌹𐍃𐌺𐍉𐍃	fiskōs					
+fish	accusative	𐍆𐌹𐍃𐌺	fisk	𐍆𐌹𐍃𐌺𐌰𐌽𐍃	fiskans	𐍆𐌹𐍃𐌺𐌰𐌽𐍃	fiskans					
+fish	genitive	𐍆𐌹𐍃𐌺𐌹𐍃	fiskis	𐍆𐌹𐍃𐌺𐌴	fiskē	𐍆𐌹𐍃𐌺𐌴	fiskē					
+fish	dative	𐍆𐌹𐍃𐌺𐌰	fiska	𐍆𐌹𐍃𐌺𐌰𐌼	fiskam	𐍆𐌹𐍃𐌺𐌰𐌼	fiskam					
+wealth	nominative	𐍆𐌰𐌹𐌷𐌿	faihu	—	—	—	—					
+wealth	vocative	𐍆𐌰𐌹𐌷𐌿	faihu	—	—	—	—					
+wealth	accusative	𐍆𐌰𐌹𐌷𐌿	faihu	—	—	—	—					
+wealth	genitive	𐍆𐌰𐌹𐌷𐌰𐌿𐍃	faihaus	—	—	—	—					
+wealth	dative	𐍆𐌰𐌹𐌷𐌰𐌿	faihau	—	—	—	—					
+beast	nominative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+beast	vocative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+beast	accusative	𐌳𐌹𐌿𐍃	dius	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰	diuza					
+beast	genitive	𐌳𐌹𐌿𐌶𐌹𐍃	diuzis	𐌳𐌹𐌿𐌶𐌴	diuzē	𐌳𐌹𐌿𐌶𐌴	diuzē					
+beast	dative	𐌳𐌹𐌿𐌶𐌰	diuza	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam	𐌳𐌹𐌿𐌶𐌰𐌼	diuzam					
+stone	nominative	𐍃𐍄𐌰𐌹𐌽𐍃	stains	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs					
+stone	vocative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs	𐍃𐍄𐌰𐌹𐌽𐍉𐍃	stainōs					
+stone	accusative	𐍃𐍄𐌰𐌹𐌽	stain	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans	𐍃𐍄𐌰𐌹𐌽𐌰𐌽𐍃	stainans					
+stone	genitive	𐍃𐍄𐌰𐌹𐌽𐌹𐍃	stainis	𐍃𐍄𐌰𐌹𐌽𐌴	stainē	𐍃𐍄𐌰𐌹𐌽𐌴	stainē					
+stone	dative	𐍃𐍄𐌰𐌹𐌽𐌰	staina	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam	𐍃𐍄𐌰𐌹𐌽𐌰𐌼	stainam					
+treasure	nominative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda	𐌷𐌿𐌶𐌳𐌰	huzda					
+treasure	vocative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda	𐌷𐌿𐌶𐌳𐌰	huzda					
+treasure	accusative	𐌷𐌿𐌶𐌳	huzd	𐌷𐌿𐌶𐌳𐌰	huzda	𐌷𐌿𐌶𐌳𐌰	huzda					
+treasure	genitive	𐌷𐌿𐌶𐌳𐌹𐍃	huzdis	𐌷𐌿𐌶𐌳𐌴	huzdē	𐌷𐌿𐌶𐌳𐌴	huzdē					
+treasure	dative	𐌷𐌿𐌶𐌳𐌰	huzda	𐌷𐌿𐌶𐌳𐌰𐌼	huzdam	𐌷𐌿𐌶𐌳𐌰𐌼	huzdam					
+wolf	nominative	𐍅𐌿𐌻𐍆𐍃	wulfs	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs					
+wolf	vocative	𐍅𐌿𐌻𐍆	wulf	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs	𐍅𐌿𐌻𐍆𐍉𐍃	wulfōs					
+wolf	accusative	𐍅𐌿𐌻𐍆	wulf	𐍅𐌿𐌻𐍆𐌰𐌽𐍃	wulfans	𐍅𐌿𐌻𐍆𐌰𐌽𐍃	wulfans					
+wolf	genitive	𐍅𐌿𐌻𐍆𐌹𐍃	wulfis	𐍅𐌿𐌻𐍆𐌴	wulfē	𐍅𐌿𐌻𐍆𐌴	wulfē					
+wolf	dative	𐍅𐌿𐌻𐍆𐌰	wulfa	𐍅𐌿𐌻𐍆𐌰𐌼	wulfam	𐍅𐌿𐌻𐍆𐌰𐌼	wulfam					
+worker	nominative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰	waurstwa	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
+worker	vocative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰	waurstwa	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
+worker	accusative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽	waurstwan	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐍃	waurstwans					
+worker	genitive	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐌽𐍃	waurstwins	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐌴	waurstwanē	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌽𐌴	waurstwanē					
+worker	dative	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌹𐌽	waurstwin	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌼	waurstwam	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰𐌼	waurstwam					
+worm	nominative	𐍅𐌰𐌿𐍂𐌼𐍃	waurms	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs					
+worm	vocative	𐍅𐌰𐌿𐍂𐌼	waurm	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs	𐍅𐌰𐌿𐍂𐌼𐍉𐍃	waurmōs					
+worm	accusative	𐍅𐌰𐌿𐍂𐌼	waurm	𐍅𐌰𐌿𐍂𐌼𐌰𐌽𐍃	waurmans	𐍅𐌰𐌿𐍂𐌼𐌰𐌽𐍃	waurmans					
+worm	genitive	𐍅𐌰𐌿𐍂𐌼𐌹𐍃	waurmis	𐍅𐌰𐌿𐍂𐌼𐌴	waurmē	𐍅𐌰𐌿𐍂𐌼𐌴	waurmē					
+worm	dative	𐍅𐌰𐌿𐍂𐌼𐌰	waurma	𐍅𐌰𐌿𐍂𐌼𐌰𐌼	waurmam	𐍅𐌰𐌿𐍂𐌼𐌰𐌼	waurmam					
+language	nominative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
+language	vocative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
+language	accusative	𐍂𐌰𐌶𐌳𐌰	razda	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs					
+language	genitive	𐍂𐌰𐌶𐌳𐍉𐍃	razdōs	𐍂𐌰𐌶𐌳𐍉	razdō	𐍂𐌰𐌶𐌳𐍉	razdō					
+language	dative	𐍂𐌰𐌶𐌳𐌰𐌹	razdai	𐍂𐌰𐌶𐌳𐍉𐌼	razdōm	𐍂𐌰𐌶𐌳𐍉𐌼	razdōm					
+river	nominative	𐍆𐌻𐍉𐌳𐌿𐍃	flōdus	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus					
+river	vocative	𐍆𐌻𐍉𐌳𐌰𐌿	flōdau	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus	𐍆𐌻𐍉𐌳𐌾𐌿𐍃	flōdjus					
+river	accusative	𐍆𐌻𐍉𐌳𐌿	flōdu	𐍆𐌻𐍉𐌳𐌿𐌽𐍃	flōduns	𐍆𐌻𐍉𐌳𐌿𐌽𐍃	flōduns					
+river	genitive	𐍆𐌻𐍉𐌳𐌰𐌿𐍃	flōdaus	𐍆𐌻𐍉𐌳𐌹𐍅𐌴	flōdiwē	𐍆𐌻𐍉𐌳𐌹𐍅𐌴	flōdiwē					
+river	dative	𐍆𐌻𐍉𐌳𐌰𐌿	flōdau	𐍆𐌻𐍉𐌳𐌿𐌼	flōdum	𐍆𐌻𐍉𐌳𐌿𐌼	flōdum					
+year	nominative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra	𐌾𐌴𐍂𐌰	jēra					
+year	vocative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra	𐌾𐌴𐍂𐌰	jēra					
+year	accusative	𐌾𐌴𐍂	jēr	𐌾𐌴𐍂𐌰	jēra	𐌾𐌴𐍂𐌰	jēra					
+year	genitive	𐌾𐌴𐍂𐌹𐍃	jēris	𐌾𐌴𐍂𐌴	jērē	𐌾𐌴𐍂𐌴	jērē					
+year	dative	𐌾𐌴𐍂𐌰	jēra	𐌾𐌴𐍂𐌰𐌼	jēram	𐌾𐌴𐍂𐌰𐌼	jēram					
+day	nominative	𐌳𐌰𐌲𐍃	dags	𐌳𐌰𐌲𐍉𐍃	dagōs	𐌳𐌰𐌲𐍉𐍃	dagōs					
+day	vocative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐍉𐍃	dagōs	𐌳𐌰𐌲𐍉𐍃	dagōs					
+day	accusative	𐌳𐌰𐌲	dag	𐌳𐌰𐌲𐌰𐌽𐍃	dagans	𐌳𐌰𐌲𐌰𐌽𐍃	dagans					
+day	genitive	𐌳𐌰𐌲𐌹𐍃	dagis	𐌳𐌰𐌲𐌴	dagē	𐌳𐌰𐌲𐌴	dagē					
+day	dative	𐌳𐌰𐌲𐌰	daga	𐌳𐌰𐌲𐌰𐌼	dagam	𐌳𐌰𐌲𐌰𐌼	dagam					
+star	nominative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉	stairnō	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
+star	vocative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉	stairnō	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
+star	accusative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽	stairnōn	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns					
+star	genitive	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍃	stairnōns	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍉	stairnōnō	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽𐍉	stairnōnō					
+star	dative	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌽	stairnōn	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌼	stairnōm	𐍃𐍄𐌰𐌹𐍂𐌽𐍉𐌼	stairnōm					
+human	nominative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
+human	vocative	𐌼𐌰𐌽𐌽𐌰	manna	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
+human	accusative	𐌼𐌰𐌽𐌽𐌰𐌽	mannan	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans	𐌼𐌰𐌽𐍃, 𐌼𐌰𐌽𐌽𐌰𐌽𐍃	mans, mannans					
+human	genitive	𐌼𐌰𐌽𐍃	mans	𐌼𐌰𐌽𐌽𐌴	mannē	𐌼𐌰𐌽𐌽𐌴	mannē					
+human	dative	𐌼𐌰𐌽𐌽	mann	𐌼𐌰𐌽𐌽𐌰𐌼	mannam	𐌼𐌰𐌽𐌽𐌰𐌼	mannam					
+mother	nominative	𐌰𐌹𐌸𐌴𐌹	aiþei	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
+mother	vocative	𐌰𐌹𐌸𐌴𐌹	aiþei	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
+mother	accusative	𐌰𐌹𐌸𐌴𐌹𐌽	aiþein	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins					
+mother	genitive	𐌰𐌹𐌸𐌴𐌹𐌽𐍃	aiþeins	𐌰𐌹𐌸𐌴𐌹𐌽𐍉	aiþeinō	𐌰𐌹𐌸𐌴𐌹𐌽𐍉	aiþeinō					
+mother	dative	𐌰𐌹𐌸𐌴𐌹𐌽	aiþein	𐌰𐌹𐌸𐌴𐌹𐌼	aiþeim	𐌰𐌹𐌸𐌴𐌹𐌼	aiþeim					
+father	nominative	𐌰𐍄𐍄𐌰	atta	𐌰𐍄𐍄𐌰𐌽𐍃	attans	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
+father	vocative	𐌰𐍄𐍄𐌰	atta	𐌰𐍄𐍄𐌰𐌽𐍃	attans	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
+father	accusative	𐌰𐍄𐍄𐌰𐌽	attan	𐌰𐍄𐍄𐌰𐌽𐍃	attans	𐌰𐍄𐍄𐌰𐌽𐍃	attans					
+father	genitive	𐌰𐍄𐍄𐌹𐌽𐍃	attins	𐌰𐍄𐍄𐌰𐌽𐌴	attanē	𐌰𐍄𐍄𐌰𐌽𐌴	attanē					
+father	dative	𐌰𐍄𐍄𐌹𐌽	attin	𐌰𐍄𐍄𐌰𐌼	attam	𐌰𐍄𐍄𐌰𐌼	attam					
+sister	nominative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus					
+sister	vocative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus	𐍃𐍅𐌹𐍃𐍄𐍂𐌾𐌿𐍃	swistrjus					
+sister	accusative	𐍃𐍅𐌹𐍃𐍄𐌰𐍂	swistar	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌽𐍃	swistruns	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌽𐍃	swistruns					
+sister	genitive	𐍃𐍅𐌹𐍃𐍄𐍂𐍃	swistrs	𐍃𐍅𐌹𐍃𐍄𐍂𐌴	swistrē	𐍃𐍅𐌹𐍃𐍄𐍂𐌴	swistrē					
+sister	dative	𐍃𐍅𐌹𐍃𐍄𐍂	swistr	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌼	swistrum	𐍃𐍅𐌹𐍃𐍄𐍂𐌿𐌼	swistrum					
+city	nominative	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
+city	vocative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
+city	accusative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs					
+city	genitive	𐌱𐌰𐌿𐍂𐌲𐍃	baurgs	𐌱𐌰𐌿𐍂𐌲𐌴	baurgē	𐌱𐌰𐌿𐍂𐌲𐌴	baurgē					
+city	dative	𐌱𐌰𐌿𐍂𐌲	baurg	𐌱𐌰𐌿𐍂𐌲𐌹𐌼	baurgim	𐌱𐌰𐌿𐍂𐌲𐌹𐌼	baurgim					
+earth	nominative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐍃	midjungards	—	—	—	—					
+earth	vocative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳	midjungard	—	—	—	—					
+earth	accusative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳	midjungard	—	—	—	—					
+earth	genitive	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐌹𐍃	midjungardis	—	—	—	—					
+earth	dative	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐌰	midjungarda	—	—	—	—					
+present	nominative	𐌼𐌰𐌹𐌸𐌼𐍃	maiþms	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs					
+present	vocative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs	𐌼𐌰𐌹𐌸𐌼𐍉𐍃	maiþmōs					
+present	accusative	𐌼𐌰𐌹𐌸𐌼	maiþm	𐌼𐌰𐌹𐌸𐌼𐌰𐌽𐍃	maiþmans	𐌼𐌰𐌹𐌸𐌼𐌰𐌽𐍃	maiþmans					
+present	genitive	𐌼𐌰𐌹𐌸𐌼𐌹𐍃	maiþmis	𐌼𐌰𐌹𐌸𐌼𐌴	maiþmē	𐌼𐌰𐌹𐌸𐌼𐌴	maiþmē					
+present	dative	𐌼𐌰𐌹𐌸𐌼𐌰	maiþma	𐌼𐌰𐌹𐌸𐌼𐌰𐌼	maiþmam	𐌼𐌰𐌹𐌸𐌼𐌰𐌼	maiþmam					
+night	nominative	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐍃	nahts					
+night	vocative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐍃	nahts					
+night	accusative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐍃	nahts					
+night	genitive	𐌽𐌰𐌷𐍄𐍃	nahts	𐌽𐌰𐌷𐍄𐌴	nahtē	𐌽𐌰𐌷𐍄𐌴	nahtē					
+night	dative	𐌽𐌰𐌷𐍄	naht	𐌽𐌰𐌷𐍄𐌰𐌼	nahtam	𐌽𐌰𐌷𐍄𐌰𐌼	nahtam					
+goose	nominative	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐍃*	gans					
+goose	vocative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐍃*	gans					
+goose	accusative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐍃*	gans					
+goose	genitive	*𐌲𐌰𐌽𐍃*	gans	*𐌲𐌰𐌽𐌴*	ganē	*𐌲𐌰𐌽𐌴*	ganē					
+goose	dative	*𐌲𐌰𐌽*	gan	*𐌲𐌰𐌽𐌿𐌼*	ganum	*𐌲𐌰𐌽𐌿𐌼*	ganum					
+word	nominative	𐍅𐌰𐌿𐍂𐌳	waurd	𐍅𐌰𐌿𐍂𐌳𐌰	waurda	𐍅𐌰𐌿𐍂𐌳𐌰	waurda					
+word	vocative	𐍅𐌰𐌿𐍂𐌳	waurd	𐍅𐌰𐌿𐍂𐌳𐌰	waurda	𐍅𐌰𐌿𐍂𐌳𐌰	waurda					
+word	accusative	𐍅𐌰𐌿𐍂𐌳	waurd	𐍅𐌰𐌿𐍂𐌳𐌰	waurda	𐍅𐌰𐌿𐍂𐌳𐌰	waurda					
+word	genitive	𐍅𐌰𐌿𐍂𐌳𐌹𐍃	waurdis	𐍅𐌰𐌿𐍂𐌳𐌴	waurdē	𐍅𐌰𐌿𐍂𐌳𐌴	waurdē					
+word	dative	𐍅𐌰𐌿𐍂𐌳𐌰	waurda 	𐍅𐌰𐌿𐍂𐌳𐌰𐌼	waurdam 	𐍅𐌰𐌿𐍂𐌳𐌰𐌼	waurdam 					
+stranger	nominative	𐌲𐌰𐍃𐍄𐍃	gasts	𐌲𐌰𐍃𐍄𐌴𐌹𐍃	gasteis	𐌲𐌰𐍃𐍄𐌴𐌹𐍃	gasteis					
+stranger	vocative	𐌲𐌰𐍃𐍄	gast	𐌲𐌰𐍃𐍄𐌴𐌹𐍃	gasteis	𐌲𐌰𐍃𐍄𐌴𐌹𐍃	gasteis					
+stranger	accusative	𐌲𐌰𐍃𐍄	gast	𐌲𐌰𐍃𐍄𐌹𐌽𐍃	gastins	𐌲𐌰𐍃𐍄𐌹𐌽𐍃	gastins					
+stranger	genitive	𐌲𐌰𐍃𐍄𐌹𐍃	gastis	𐌲𐌰𐍃𐍄𐌴	gastē	𐌲𐌰𐍃𐍄𐌴	gastē					
+stranger	dative	𐌲𐌰𐍃𐍄𐌰	gasta 	𐌲𐌰𐍃𐍄𐌹𐌼	gastim 	𐌲𐌰𐍃𐍄𐌹𐌼	gastim 					
+wife	nominative	𐌵𐌴𐌽𐍃	qēns	𐌵𐌴𐌽𐌴𐌹𐍃	qēneis	𐌵𐌴𐌽𐌴𐌹𐍃	qēneis					
+wife	vocative	𐌵𐌴𐌽	qēn	𐌵𐌴𐌽𐌴𐌹𐍃	qēneis	𐌵𐌴𐌽𐌴𐌹𐍃	qēneis					
+wife	accusative	𐌵𐌴𐌽	qēn	𐌵𐌴𐌽𐌹𐌽𐍃	qēnins	𐌵𐌴𐌽𐌹𐌽𐍃	qēnins					
+wife	genitive	𐌵𐌴𐌽𐌰𐌹𐍃	qēnais	𐌵𐌴𐌽𐌴	qēnē	𐌵𐌴𐌽𐌴	qēnē					
+wife	dative	𐌵𐌴𐌽𐌰𐌹	qēnai 	𐌵𐌴𐌽𐌹𐌼	qēnim 	𐌵𐌴𐌽𐌹𐌼	qēnim 					
+bread	nominative	𐌷𐌻𐌰𐌹𐍆𐍃	hlaifs	𐌷𐌻𐌰𐌹𐌱𐍉𐍃	hlaibōs	𐌷𐌻𐌰𐌹𐌱𐍉𐍃	hlaibōs					
+bread	vocative	𐌷𐌻𐌰𐌹𐍆	hlaif	𐌷𐌻𐌰𐌹𐌱𐍉𐍃	hlaibōs	𐌷𐌻𐌰𐌹𐌱𐍉𐍃	hlaibōs					
+bread	accusative	𐌷𐌻𐌰𐌹𐍆	hlaif	𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃	hlaibans	𐌷𐌻𐌰𐌹𐌱𐌰𐌽𐍃	hlaibans					
+bread	genitive	𐌷𐌻𐌰𐌹𐌱𐌹𐍃	hlaibis	𐌷𐌻𐌰𐌹𐌱𐌴	hlaibē	𐌷𐌻𐌰𐌹𐌱𐌴	hlaibē					
+bread	dative	𐌷𐌻𐌰𐌹𐌱𐌰	hlaiba 	𐌷𐌻𐌰𐌹𐌱𐌰𐌼	hlaibam 	𐌷𐌻𐌰𐌹𐌱𐌰𐌼	hlaibam 					
+head	nominative	𐌷𐌰𐌿𐌱𐌹𐌸	haubiþ	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida					
+head	vocative	𐌷𐌰𐌿𐌱𐌹𐌸	haubiþ	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida					
+head	accusative	𐌷𐌰𐌿𐌱𐌹𐌸	haubiþ	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida					
+head	genitive	𐌷𐌰𐌿𐌱𐌹𐌳𐌹𐍃	haubidis	𐌷𐌰𐌿𐌱𐌹𐌳𐌴	haubidē	𐌷𐌰𐌿𐌱𐌹𐌳𐌴	haubidē					
+head	dative	𐌷𐌰𐌿𐌱𐌹𐌳𐌰	haubida 	𐌷𐌰𐌿𐌱𐌹𐌳𐌰𐌼	haubidam 	𐌷𐌰𐌿𐌱𐌹𐌳𐌰𐌼	haubidam 					
+army	nominative	𐌷𐌰𐍂𐌾𐌹𐍃	harjis	𐌷𐌰𐍂𐌾𐍉𐍃	harjōs	𐌷𐌰𐍂𐌾𐍉𐍃	harjōs					
+army	vocative	*𐌷𐌰𐍂𐌹	*hari	𐌷𐌰𐍂𐌾𐍉𐍃	harjōs	𐌷𐌰𐍂𐌾𐍉𐍃	harjōs					
+army	accusative	*𐌷𐌰𐍂𐌹	*hari	𐌷𐌰𐍂𐌾𐌰𐌽𐍃	harjans	𐌷𐌰𐍂𐌾𐌰𐌽𐍃	harjans					
+army	genitive	𐌷𐌰𐍂𐌾𐌹𐍃	harjis	*𐌷𐌰𐍂𐌾𐌴	*harjē	*𐌷𐌰𐍂𐌾𐌴	*harjē					
+army	dative	𐌷𐌰𐍂𐌾𐌰	harja 	𐌷𐌰𐍂𐌾𐌰𐌼	harjam 	𐌷𐌰𐍂𐌾𐌰𐌼	harjam 					
+herdsman	nominative	𐌷𐌰𐌹𐍂𐌳𐌴𐌹𐍃	hairdeis	𐌷𐌰𐌹𐍂𐌳𐌾𐍉𐍃	hairdjōs	𐌷𐌰𐌹𐍂𐌳𐌾𐍉𐍃	hairdjōs					
+herdsman	vocative	𐌷𐌰𐌹𐍂𐌳𐌹	hairdi	𐌷𐌰𐌹𐍂𐌳𐌾𐍉𐍃	hairdjōs	𐌷𐌰𐌹𐍂𐌳𐌾𐍉𐍃	hairdjōs					
+herdsman	accusative	𐌷𐌰𐌹𐍂𐌳𐌹	hairdi	𐌷𐌰𐌹𐍂𐌳𐌾𐌰𐌽𐍃	hairdjans	𐌷𐌰𐌹𐍂𐌳𐌾𐌰𐌽𐍃	hairdjans					
+herdsman	genitive	𐌷𐌰𐌹𐍂𐌳𐌴𐌹𐍃	hairdeis	𐌷𐌰𐌹𐍂𐌳𐌾𐌴	hairdjē	𐌷𐌰𐌹𐍂𐌳𐌾𐌴	hairdjē					
+herdsman	dative	𐌷𐌰𐌹𐍂𐌳𐌾𐌰	hairdja 	𐌷𐌰𐌹𐍂𐌳𐌾𐌰𐌼	hairdjam 	𐌷𐌰𐌹𐍂𐌳𐌾𐌰𐌼	hairdjam 					
+kin	nominative	𐌺𐌿𐌽𐌹	kuni	𐌺𐌿𐌽𐌾𐌰	kunja	𐌺𐌿𐌽𐌾𐌰	kunja					
+kin	vocative	𐌺𐌿𐌽𐌹	kuni	𐌺𐌿𐌽𐌾𐌰	kunja	𐌺𐌿𐌽𐌾𐌰	kunja					
+kin	accusative	𐌺𐌿𐌽𐌹	kuni	𐌺𐌿𐌽𐌾𐌰	kunja	𐌺𐌿𐌽𐌾𐌰	kunja					
+kin	genitive	𐌺𐌿𐌽𐌾𐌹𐍃	kunjis	𐌺𐌿𐌽𐌾𐌴	kunjē	𐌺𐌿𐌽𐌾𐌴	kunjē					
+kin	dative	𐌺𐌿𐌽𐌾𐌰	kunja 	𐌺𐌿𐌽𐌾𐌰𐌼	kunjam 	𐌺𐌿𐌽𐌾𐌰𐌼	kunjam 					
+fetter	nominative	𐌱𐌰𐌽𐌳𐌹	bandi	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs					
+fetter	vocative	𐌱𐌰𐌽𐌳𐌹	bandi	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs					
+fetter	accusative	𐌱𐌰𐌽𐌳𐌾𐌰	bandja	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs					
+fetter	genitive	𐌱𐌰𐌽𐌳𐌾𐍉𐍃	bandjōs	𐌱𐌰𐌽𐌳𐌾𐍉	bandjō	𐌱𐌰𐌽𐌳𐌾𐍉	bandjō					
+fetter	dative	𐌱𐌰𐌽𐌳𐌾𐌰𐌹	bandjai 	𐌱𐌰𐌽𐌳𐌾𐍉𐌼	bandjōm 	𐌱𐌰𐌽𐌳𐌾𐍉𐌼	bandjōm 					
+doctrine	nominative	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍃	laiseins	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉𐍃	laiseinōs	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉𐍃	laiseinōs					
+doctrine	vocative	𐌻𐌰𐌹𐍃𐌴𐌹𐌽	laisein	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉𐍃	laiseinōs	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉𐍃	laiseinōs					
+doctrine	accusative	𐌻𐌰𐌹𐍃𐌴𐌹𐌽	laisein	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌹𐌽𐍃	laiseinins	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌹𐌽𐍃	laiseinins					
+doctrine	genitive	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌰𐌹𐍃	laiseinais	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉	laiseinō	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍉	laiseinō					
+doctrine	dative	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌰𐌹	laiseinai 	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌹𐌼	laiseinim 	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐌹𐌼	laiseinim 					
+heart	nominative	𐌷𐌰𐌹𐍂𐍄𐍉	hairtō	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna					
+heart	vocative	𐌷𐌰𐌹𐍂𐍄𐍉	hairtō	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna					
+heart	accusative	𐌷𐌰𐌹𐍂𐍄𐍉	hairtō	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna	𐌷𐌰𐌹𐍂𐍄𐍉𐌽𐌰	hairtōna					
+heart	genitive	𐌷𐌰𐌹𐍂𐍄𐌹𐌽𐍃	hairtins	𐌷𐌰𐌹𐍂𐍄𐌰𐌽𐌴	hairtanē	𐌷𐌰𐌹𐍂𐍄𐌰𐌽𐌴	hairtanē					
+heart	dative	𐌷𐌰𐌹𐍂𐍄𐌹𐌽	hairtin 	𐌷𐌰𐌹𐍂𐍄𐌰𐌼	hairtam 	𐌷𐌰𐌹𐍂𐍄𐌰𐌼	hairtam 					
+tongue	nominative	𐍄𐌿𐌲𐌲𐍉	tuggō	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns					
+tongue	vocative	𐍄𐌿𐌲𐌲𐍉	tuggō	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns					
+tongue	accusative	𐍄𐌿𐌲𐌲𐍉𐌽	tuggōn	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns					
+tongue	genitive	𐍄𐌿𐌲𐌲𐍉𐌽𐍃	tuggōns	𐍄𐌿𐌲𐌲𐍉𐌽𐍉	tuggōnō	𐍄𐌿𐌲𐌲𐍉𐌽𐍉	tuggōnō					
+tongue	dative	𐍄𐌿𐌲𐌲𐍉𐌽	tuggōn 	𐍄𐌿𐌲𐌲𐍉𐌼	tuggōm 	𐍄𐌿𐌲𐌲𐍉𐌼	tuggōm 					
+wisdom	nominative	𐍆𐍂𐍉𐌳𐌴𐌹	frōdei	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins					
+wisdom	vocative	𐍆𐍂𐍉𐌳𐌴𐌹	frōdei	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins					
+wisdom	accusative	𐍆𐍂𐍉𐌳𐌴𐌹𐌽	frōdein	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins					
+wisdom	genitive	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍃	frōdeins	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍉	frōdeinō	𐍆𐍂𐍉𐌳𐌴𐌹𐌽𐍉	frōdeinō					
+wisdom	dative	𐍆𐍂𐍉𐌳𐌴𐌹𐌽	frōdein 	𐍆𐍂𐍉𐌳𐌴𐌹𐌼	frōdeim 	𐍆𐍂𐍉𐌳𐌴𐌹𐌼	frōdeim 					
+friend	nominative	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds					
+friend	vocative	𐍆𐍂𐌹𐌾𐍉𐌽𐌳	frijōnd	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds					
+friend	accusative	𐍆𐍂𐌹𐌾𐍉𐌽𐌳	frijōnd	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds					
+friend	genitive	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌹𐍃	frijōndis	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴	frijōndē	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌴	frijōndē					
+friend	dative	𐍆𐍂𐌹𐌾𐍉𐌽𐌳	frijōnd 	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌰𐌼	frijōndam 	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌰𐌼	frijōndam 					
+king	nominative	𐍂𐌴𐌹𐌺𐍃	reiks	𐍂𐌴𐌹𐌺𐍃	reiks	𐍂𐌴𐌹𐌺𐍃	reiks					
+king	vocative	*𐍂𐌴𐌹𐌺	*reik	*𐍂𐌴𐌹𐌺𐍃	*reiks	*𐍂𐌴𐌹𐌺𐍃	*reiks					
+king	accusative	*𐍂𐌴𐌹𐌺	*reik	*𐍂𐌴𐌹𐌺𐍃	*reiks	*𐍂𐌴𐌹𐌺𐍃	*reiks					
+king	genitive	𐍂𐌴𐌹𐌺𐌹𐍃	reikis	𐍂𐌴𐌹𐌺𐌴	reikē	𐍂𐌴𐌹𐌺𐌴	reikē					
+king	dative	𐍂𐌴𐌹𐌺	reik 	𐍂𐌴𐌹𐌺𐌰𐌼	reikam 	𐍂𐌴𐌹𐌺𐌰𐌼	reikam 					
+horse	nominative	*𐌰𐌹𐍈𐍃	*aiƕs	*𐌰𐌹𐍈𐍉𐍃	*aiƕōs	*𐌰𐌹𐍈𐍉𐍃	*aiƕōs					
+horse	vocative	*𐌰𐌹𐍈	*aiƕ	*𐌰𐌹𐍈𐍉𐍃	*aiƕōs	*𐌰𐌹𐍈𐍉𐍃	*aiƕōs					
+horse	accusative	*𐌰𐌹𐍈	*aiƕ	*𐌰𐌹𐍈𐌰𐌽𐍃	*aiƕans	*𐌰𐌹𐍈𐌰𐌽𐍃	*aiƕans					
+horse	genitive	*𐌰𐌹𐍈𐌹𐍃	*aiƕis	*𐌰𐌹𐍈𐌴	*aiƕē	*𐌰𐌹𐍈𐌴	*aiƕē					
+horse	dative	*𐌰𐌹𐍈𐌰	*aiƕa 	*𐌰𐌹𐍈𐌰𐌼	*aiƕam 	*𐌰𐌹𐍈𐌰𐌼	*aiƕam 					

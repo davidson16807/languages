@@ -1,43 +1,74 @@
-thought	feminine
-thought	feminine
-thought	feminine
-sparrow	masculine
-eagle	masculine
-dove	feminine
-pigeon	feminine
-child	masculine
-child	neuter
-nest	masculine
-tree	masculine
-garment	feminine
-fish	masculine
-hill	?
-wealth	neuter
-wealth	feminine
-beast	neuter
-stone	masculine
-treasure	neuter
-wolf	masculine
-worker	masculine
-worm	masculine
-worm	?
-language	feminine
-river	feminine
-river	masculine
-year	neuter
-year	neuter
-day	masculine
-day	masculine
-star	feminine
-human	masculine
-human	masculine
-mother	feminine
-father	masculine
-father	masculine
-sister	feminine
-city	feminine
-earth	masculine
-present	masculine
-king	masculine
-night	feminine
-goose	feminine
+animal	neuter	#	𐌳𐌹𐌿𐍃
+attention	feminine	#	𐌼𐌹𐍄𐍉𐌽𐍃
+bird	masculine	#	𐍆𐌿𐌲𐌻𐍃
+boat	neuter	#	𐍃𐌺𐌹𐍀
+clothing	feminine	#	𐍅𐌰𐍃𐍄𐌹
+daughter	feminine	#	𐌳𐌰𐌿𐌷𐍄𐌰𐍂
+dog	masculine	#	𐌷𐌿𐌽𐌳𐍃
+door	feminine	#	𐌷𐌰𐌿𐍂𐌳𐍃
+enemy	masculine	#	𐍆𐌹𐌾𐌰𐌽𐌳𐍃
+fire	neuter	#	𐍆𐍉𐌽
+food	masculine	#	𐌼𐌰𐍄𐍃
+gift	feminine	#	𐌲𐌹𐌱𐌰
+guard	masculine	#	𐍅𐌰𐍂𐌳𐌾𐌰
+house	neuter	#	𐍂𐌰𐌶𐌽
+livestock	masculine	#	𐌰𐌿𐌷𐍃𐌰
+love	feminine	#	𐍆𐍂𐌹𐌾𐌰𐌸𐍅𐌰
+man	masculine	#	𐌲𐌿𐌼𐌰
+money	masculine	#	𐍃𐌺𐌰𐍄𐍄𐍃
+monster	neuter	#	𐌳𐌹𐌿𐍃
+name	neuter	#	𐌽𐌰𐌼𐍉
+rock	masculine	#	𐍃𐍄𐌰𐌹𐌽𐍃
+son	masculine	#	𐍃𐌿𐌽𐌿𐍃
+sound	masculine	#	𐌳𐍂𐌿𐌽𐌾𐌿𐍃
+water	neuter	#	𐍅𐌰𐍄𐍉
+wind	masculine	#	𐍅𐌹𐌽𐌳𐍃
+woman	feminine	#	𐌵𐌹𐌽𐍉
+work	feminine	#	𐌰𐍂𐌱𐌰𐌹𐌸𐍃
+thought	feminine	#	𐌼𐌹𐍄𐍉𐌽𐍃
+idea	feminine	#	𐌼𐌹𐍄𐍉𐌽𐍃
+sparrow	masculine	#	𐍃𐍀𐌰𐍂𐍅𐌰
+eagle	masculine	#	𐌰𐍂𐌰
+dove	feminine	#	𐌰𐌷𐌰𐌺𐍃
+pigeon	feminine	#	𐌰𐌷𐌰𐌺𐍃
+child	neuter	#	𐌱𐌰𐍂𐌽
+nest	masculine	#	𐍃𐌹𐍄𐌻𐍃
+tree	masculine	#	𐌱𐌰𐌲𐌼𐍃
+garment	feminine	#	𐍅𐌰𐍃𐍄𐌹
+fish	masculine	#	𐍆𐌹𐍃𐌺𐍃
+wealth	neuter	#	𐍆𐌰𐌹𐌷𐌿
+beast	neuter	#	𐌳𐌹𐌿𐍃
+stone	masculine	#	𐍃𐍄𐌰𐌹𐌽𐍃
+treasure	neuter	#	𐌷𐌿𐌶𐌳
+wolf	masculine	#	𐍅𐌿𐌻𐍆𐍃
+worker	masculine	#	𐍅𐌰𐌿𐍂𐍃𐍄𐍅𐌰
+worm	masculine	#	𐍅𐌰𐌿𐍂𐌼𐍃
+language	feminine	#	𐍂𐌰𐌶𐌳𐌰
+river	masculine	#	𐍆𐌻𐍉𐌳𐌿𐍃
+year	neuter	#	𐌾𐌴𐍂
+day	masculine	#	𐌳𐌰𐌲𐍃
+star	feminine	#	𐍃𐍄𐌰𐌹𐍂𐌽𐍉
+human	masculine	#	𐌼𐌰𐌽𐌽𐌰
+mother	feminine	#	𐌰𐌹𐌸𐌴𐌹
+father	masculine	#	𐌰𐍄𐍄𐌰
+sister	feminine	#	𐍃𐍅𐌹𐍃𐍄𐌰𐍂
+city	feminine	#	𐌱𐌰𐌿𐍂𐌲𐍃
+earth	masculine	#	𐌼𐌹𐌳𐌾𐌿𐌽𐌲𐌰𐍂𐌳𐍃
+present	masculine	#	𐌼𐌰𐌹𐌸𐌼𐍃
+king	masculine	#	𐌸𐌹𐌿𐌳𐌰𐌽𐍃
+night	feminine	#	𐌽𐌰𐌷𐍄𐍃
+goose	feminine	#	*𐌲𐌰𐌽𐍃*
+word	neuter	#	𐍅𐌰𐌿𐍂𐌳
+stranger	masculine	#	𐌲𐌰𐍃𐍄𐍃
+wife	masculine	#	𐌵𐌴𐌽𐍃
+bread	masculine	#	𐌷𐌻𐌰𐌹𐍆𐍃
+head	neuter	#	𐌷𐌰𐌿𐌱𐌹𐌸
+army	masculine	#	𐌷𐌰𐍂𐌾𐌹𐍃
+herdsman	masculine	#	𐌷𐌰𐌹𐍂𐌳𐌴𐌹𐍃
+kin	neuter	#	𐌺𐌿𐌽𐌹
+fetter	feminine	#	𐌱𐌰𐌽𐌳𐌹
+doctrine	feminine	#	𐌻𐌰𐌹𐍃𐌴𐌹𐌽𐍃
+heart	neuter	#	𐌷𐌰𐌹𐍂𐍄𐍉
+tongue	feminine	#	𐍄𐌿𐌲𐌲𐍉
+wisdom	feminine	#	𐍆𐍂𐍉𐌳𐌴𐌹
+friend	masculine	#	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃
