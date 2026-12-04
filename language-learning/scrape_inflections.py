@@ -21,7 +21,7 @@ USAGE: python scrape_inflections.py <language-code> <output-directory>
 For every (part-of-speech, lemma) pair in translations.tsv,
 translations whose language code matches <language-code> are crawled in order until one is found that has an inflection table,
 and the tables of that translation are written to "scraped-<part-of-speech>s.tsv".
-Lemmas that already appear in vetted tables are skipped, unless --rescrape is given.
+Lemmas that already appear in vetted tables are skipped, unless --redo is given.
 Genders of nouns are also written to "scraped-genders.tsv", next to the headword of the translation that has them.
 '''
 
@@ -237,7 +237,7 @@ def parse_translations(text):
 				translations.append(Translation(part_of_speech, intent, lemma, gloss, language_code, *translation_url.split('#')))
 	return translations
 
-rescrape = '--rescrape' in sys.argv[1:]
+redo = '--redo' in sys.argv[1:]
 
 translations = []
 
@@ -328,7 +328,7 @@ for target_language_code, output_directory in code_directories:
 		lemma_html = [
 			(lemma, html_for_filepath(filepath))
 			for lemma in lemmas
-			if (rescrape or lemma not in done)
+			if (redo or lemma not in done)
 			and (part_of_speech, lemma) in translations_for_part_of_speech_lemma
 			for translation in translations_for_part_of_speech_lemma[(part_of_speech, lemma)]
 			if os.path.exists(filepath:=filepath_for_url(translation.url))
