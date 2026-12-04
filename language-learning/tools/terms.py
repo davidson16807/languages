@@ -72,15 +72,15 @@ episemes_from_case_episemaxis = {
     'motion':  'departed associated acquired approached surpassed leveraged'.split(),
     # the function of the word within a clause
     'subjectivity': 'addressee subject direct-object indirect-object adverbial adnominal verb polar-question-marker negative-marker'.split(),
-    # the arguments provided to a verb and their meaning
+    # "valency" indicates the arguments provided to a predicate and their role
     'valency': [
-        'impersonal',    # no subject, typically an existential clause, e.g. "It's raining"
+        'impersonal',    # no argument, typically an existential clause, e.g. "It's raining"
         'intransitive',  # one argument, e.g. "He works"
         'copulative',    # two arguments, but they are regarded as the same, e.g. "I am king"
         'transitive',    # two separate arguments, e.g. "He kicks the ball"
     ],
-    # whether the subject does the action voluntary, and if so, whether it was instigated
-    'volition':         'proactive reactive voluntary involuntary'.split(),
+    # "volition" indicates whether the subject does the action voluntary, and if so, whether it was instigated
+    'volition': 'proactive reactive voluntary involuntary'.split(),
 }
 
 episemes_from_mood_episemaxis = {
