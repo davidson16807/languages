@@ -50,16 +50,18 @@ rule_tools = RuleTools()
 foreign_terms_from_termaxis = {
     **terms_from_termaxis,
     **parse_any.terms_from_termaxis('''
+        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
+
         gender :  masculine feminine neuter
         number :  singular dual plural
         motion :  approached acquired associated departed leveraged surpassed
+        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time
+        degree :  positive comparative
+
         progress: atelic
         tense  :  present past
         voice  :  active middle
         mood   :  indicative subjunctive imperative optative
-        role   :  agent patient stimulus location possessor interior surface presence aid lack interest time
-        subjectivity: subject addressee direct-object adnominal indirect-object adverbial
-        degree :  positive comparative
     '''),
     **parse_any.tokens_from_token('''
         verb : be become carry leave work do ask stretch know set protect be-red set-down want-to-see renew say point-out

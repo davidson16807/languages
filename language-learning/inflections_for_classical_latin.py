@@ -50,16 +50,18 @@ rule_tools = RuleTools()
 foreign_terms_from_termaxis = {
     **terms_from_termaxis,
     **parse_any.terms_from_termaxis('''
+        subjectivity: subject addressee direct-object indirect-object adverbial adnominal
+
         gender :  masculine feminine neuter
         number :  singular plural
         motion :  approached acquired associated departed leveraged surpassed
+        role   :  agent patient stimulus possessor location interior surface presence aid lack interest time company
+        degree :  positive comparative superlative
+
         progress: atelic unfinished finished
         tense  :  present past future
         voice  :  active passive
         mood   :  indicative subjunctive imperative
-        role   :  agent patient stimulus possessor location interior surface presence aid lack interest time company
-        subjectivity: subject addressee direct-object indirect-object adverbial adnominal
-        degree :  positive comparative superlative
     '''),
     **parse_any.tokens_from_token('''
         adjective:tall holy poor mean old nimble swift jovial
@@ -199,7 +201,6 @@ constant = {
     tag: DictSpace(tag, DictTupleIndexing([axis]), {axis: tag})
     for (tag, axis) in foreign_termaxis_from_term.items()
 }
-
 
 # stimuli are typically only subjects or direct-objects
 subjectivity_role_blacklist = parse.termmask(

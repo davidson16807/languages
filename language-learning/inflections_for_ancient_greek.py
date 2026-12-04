@@ -155,18 +155,6 @@ foreign_language = Language(
 
 # DEMONSTRATIONS #
 
-contractions = [
-    # ἐκ becomes ἐξ before vowels, which bear a breathing when initial
-    (r'\bἐκ (?=[αεηιουωᾰᾱῐῑῠῡ\u1f00-\u1f6f\u1f80-\u1faf])', 'ἐξ '),
-]
-
-foreign_demonstration = LanguageSpecificTextDemonstration(
-    Orthography('greek', foreign_language),
-    lambda tags, text: text,
-    card_formatting.foreign_focus,
-    [('∅',''), ('-',''), *contractions]
-)
-
 transliteration = parse_any.tokenpoints('''
     αι  ae
     αυ  au
@@ -339,6 +327,18 @@ transliteration = parse_any.tokenpoints('''
     -
     ''')
 
+contractions = [
+    # ἐκ becomes ἐξ before vowels, which bear a breathing when initial
+    (r'\bἐκ (?=[αεηιουωᾰᾱῐῑῠῡ\u1f00-\u1f6f\u1f80-\u1faf])', 'ἐξ '),
+]
+
+foreign_demonstration = LanguageSpecificTextDemonstration(
+    Orthography('greek', foreign_language),
+    lambda tags, text: text,
+    card_formatting.foreign_focus,
+    [('∅',''), ('-',''), *contractions]
+)
+
 transliterated_demonstration = LanguageSpecificTextDemonstration(
     Orthography('greek', foreign_language),
     lambda tags, text: text,
@@ -369,7 +369,6 @@ constant = {
     tag: DictSpace(tag, DictTupleIndexing([axis]), {axis: tag})
     for (tag, axis) in foreign_termaxis_from_term.items()
 }
-
 
 # stimuli are typically only subjects or direct-objects
 subjectivity_role_blacklist = parse.termmask(
@@ -554,10 +553,6 @@ verb_progress_blacklist = parse.termmask(
     '''
     be       finished
     ''')
-
-#useful for debugging
-def head(store):
-    print(str(store)[:3000])
 
 tense_progress_mood_voice_verb_traversal = (
     ((((
