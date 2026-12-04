@@ -63,7 +63,7 @@
 	adverbial	associated	surface	oblique	on	∅					
 	adverbial	acquired	surface	oblique	onto	∅					
 	adverbial	approached	surface	oblique	towards [the surface of]	∅					
-	adverbial	surpassed	surface	oblique	past [the surface of]	∅					
+	adverbial	surpassed	surface	oblique	above	∅					
 	adverbial	leveraged	surface	oblique	over	∅					
 	adverbial	departed	subsurface	oblique	out from under	∅					
 	adverbial	associated	subsurface	oblique	under	∅					
@@ -72,19 +72,19 @@
 	adverbial	surpassed	subsurface	oblique	past under	∅					
 	adverbial	leveraged	subsurface	oblique	through under	∅					
 	adverbial	departed	presence	oblique	[due to the presence of]	∅					
-	adverbial	associated	presence	oblique	[in the presence of]	∅					
+	adverbial	associated	presence	oblique	before [the presence of]	∅					
 	adverbial	acquired	presence	oblique	[to draw in]	∅					
 	adverbial	approached	presence	oblique	towards [the presence of]	∅					
 	adverbial	surpassed	presence	oblique	beyond [the presence of]	∅					
 	adverbial	leveraged	presence	oblique	by using [the presence of]	∅					
 	adverbial	departed	lack	oblique	[for want of]	∅					
-	adverbial	associated	lack	oblique	[in the absence of]	∅					
+	adverbial	associated	lack	oblique	without	∅					
 	adverbial	acquired	lack	oblique	[to avoid]	∅					
 	adverbial	approached	lack	oblique	towards [a lack of]	∅					
 	adverbial	surpassed	lack	oblique	beyond [a lack of]	∅					
 	adverbial	leveraged	lack	oblique	[by taking advantage of the lack of]	∅					
-	adverbial	departed	aid	oblique	[thanks to the aid of]	∅					
-	adverbial	associated	aid	oblique	[with the aid of]	∅					
+	adverbial	departed	aid	oblique	because	∅					
+	adverbial	associated	aid	oblique	with [the aid of]	∅					
 	adverbial	acquired	aid	oblique	[to aid]	∅					
 	adverbial	approached	aid	oblique	towards [the aid of]	∅					
 	adverbial	surpassed	aid	oblique	beyond [the aid of]	∅					
