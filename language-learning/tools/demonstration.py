@@ -125,7 +125,9 @@ def EmojiDemonstration(
                     **tag_templates['dummy'], 
                     'script': 'emoji'
                 }
-                is_actor_test = dummy_tags['role'] not in {'agent', 'force'}
+                # the direct object of an intransitive statement is never stated, so only the test can act
+                is_dummy_omitted = clause_tags['valency'] == 'intransitive' and dummy_tags['subjectivity'] == 'direct-object'
+                is_actor_test = is_dummy_omitted or dummy_tags['role'] not in {'agent', 'force'}
                 dummy_tags ={
                     **({'verb':clause_tags['verb']} if 'verb' in clause_tags and not is_actor_test else {}),
                     **dummy_tags,
@@ -150,7 +152,7 @@ def EmojiDemonstration(
                     else '🚫')
                 template = (template
                     .replace('\\actor',  performance(actor_tags, tag_templates))
-                    .replace('\\argument', noun(argument_tags, tag_templates))
+                    .replace('\\argument', '' if is_dummy_omitted else noun(argument_tags, tag_templates))
                 )
                 return getattr(htmlTenseTransform, clause_tags['tense'])(
                             getattr(htmlProgressTransform, clause_tags['progress'].replace('-','_'))(template))

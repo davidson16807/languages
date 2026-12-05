@@ -8,4 +8,4 @@
 	copulative	subject	clause [test [np declined] [vp v verb]] [dummy direct-object np declined]	#
 	copulative	direct-object	clause [dummy [np n] [vp v verb]] [test np declined]	#
 	intransitive	adverbial	clause [dummy [np n] [vp v verb]] [test np [adposition] declined]	#
-	intransitive	adnominal	clause [dummy experiencer subject [np n man] [vp v verb]] [dummy np [test np [adposition] declined] n]	#
+	transitive	adnominal	clause [dummy experiencer subject [np n man] [vp v verb]] [dummy np [test np [adposition] declined] n]	#

@@ -18,7 +18,10 @@ class ModernRomanceRuleSyntax(RuleSyntax):
         super().__init__(noun_phrase_structure, sentence_structure, content_question_structure)
     def order_clause(self, treemap, clause):
         rules = clause.content
-        nouns = [phrase for phrase in rules if phrase.tag in {'np'}]
+        # the direct object of an intransitive verb is never stated, e.g. "I fall" rather than "I fall the man"
+        is_intransitive = any(phrase['valency'] == 'intransitive' for phrase in rules if phrase.tag in {'vp'})
+        nouns = [phrase for phrase in rules if phrase.tag in {'np'}
+            and not (is_intransitive and phrase.tags['subjectivity'] == 'direct-object')]
         # enclitic_subjects = [noun for noun in subjects if noun.tags['clitic'] in {'enclitic'}]
         # proclitic_subjects = [noun for noun in subjects if noun.tags['clitic'] in {'proclitic'}]
         noun_lookup = {

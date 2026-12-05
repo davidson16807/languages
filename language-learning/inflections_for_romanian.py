@@ -243,7 +243,7 @@ subjectivity_valency_whitelist = parse.termmask(
     intransitive  subject
     transitive    direct-object
     intransitive  addressee
-    intransitive  adnominal
+    transitive    adnominal
     intransitive  adverbial
     ''')
 
