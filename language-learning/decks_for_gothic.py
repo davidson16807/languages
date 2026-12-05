@@ -117,6 +117,8 @@ foreign_language = Language(
                     tsv_parsing.rows('data/inflection/indo-european/germanic/gothic/lexical-noun-declensions.tsv')),
                 *pronoun_annotation.annotate(
                     tsv_parsing.rows('data/inflection/indo-european/germanic/gothic/pronoun-declensions.tsv')),
+                *lexical_noun_annotation.annotate(
+                    tsv_parsing.rows('data/inflection/indo-european/germanic/gothic/adjective-agreements.tsv')),
             ])),
         NestedDictLookup(
             declension_population.index([
@@ -413,7 +415,9 @@ declension_noun_traversal = (
         & template_verb_whitelist))
 )
 
-write('flashcards/germanic/gothic/finite-conjugation.html', 
+foreign_folder = 'germanic/gothic'
+
+write(f'flashcards/{foreign_folder}/finite-conjugation.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -426,5 +430,41 @@ write('flashcards/germanic/gothic/finite-conjugation.html',
         tag_templates ={
             'test'    : parse.term_from_termaxis('personal associated agent subject'),
             'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
+        },
+    ))
+
+write(f'flashcards/{foreign_folder}/adpositions.html', 
+    deck_generation.generate(
+        [demonstration.generator(
+            tree_lookup = template_tree_lookup,
+            substitutions = [
+                {'declined': list_tools.replace(['n'])},
+                {'adposition': list_tools.wrap('cloze')},
+            ],
+        ) for demonstration in demonstrations],
+        defaults.override(
+            (declension_noun_traversal * constant['man'])
+            & constant['adverbial']
+            & noun_template_whitelist
+        ),
+        tag_templates ={
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal definite'),
+        },
+    ))
+
+write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
+    deck_generation.generate(
+        [demonstration.generator(
+            tree_lookup = template_tree_lookup,
+            substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
+        ) for demonstration in demonstrations],
+        defaults.override(
+            (declension_noun_traversal * axis['number'] * axis['noun'])
+                & noun_template_whitelist
+        ),
+        tag_templates ={
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))

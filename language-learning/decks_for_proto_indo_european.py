@@ -461,7 +461,9 @@ write('flashcards/proto-indo-european/participle-declension.html',
     ))
 """
 
-write('flashcards/proto-indo-european/adpositions.html', 
+foreign_folder = 'proto-indo-european'
+
+write(f'flashcards/{foreign_folder}/adpositions.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -481,7 +483,7 @@ write('flashcards/proto-indo-european/adpositions.html',
         },
     ))
 
-write('flashcards/proto-indo-european/lexical-noun-declension.html',
+write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -497,7 +499,7 @@ write('flashcards/proto-indo-european/lexical-noun-declension.html',
         },
     ))
 
-write('flashcards/proto-indo-european/pronoun-declension.html', 
+write(f'flashcards/{foreign_folder}/pronoun-declension.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -513,7 +515,7 @@ write('flashcards/proto-indo-european/pronoun-declension.html',
         },
     ))
 
-write('flashcards/proto-indo-european/adjective-agreement.html', 
+write(f'flashcards/{foreign_folder}/adjective-agreement.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -533,7 +535,7 @@ write('flashcards/proto-indo-european/adjective-agreement.html',
         },
     ))
 
-write('flashcards/proto-indo-european/pronoun-possessives.html', 
+write(f'flashcards/{foreign_folder}/pronoun-possessives.html', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

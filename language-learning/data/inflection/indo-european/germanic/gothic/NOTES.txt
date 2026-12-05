@@ -1,0 +1,5 @@
+Notes on generating inflections:
+* weak is analyzed as definite
+* strong is analyzed as indefinite
+* vocative singular is copied from weak/definite accusative singular 
+* vocative plural is copied from weak/definite nominative plural
