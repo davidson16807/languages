@@ -280,11 +280,18 @@ mood_aspect_tense_voice_whitelist = parse.termmask(
      present  atelic  passive  subjunctive
     ''')
 
-mood_person_blacklist = parse.termmask(
+person_mood_blacklist = parse.termmask(
     'mood_aspect_tense_blacklist', 
     'person   mood',
     '''
      1  imperative
+    ''')
+
+person_number_blacklist = parse.termmask(
+    'mood_aspect_tense_blacklist', 
+    'person   number',
+    '''
+     1        dual
     ''')
 
 pronoun_traversal = parse.tokenpath(
@@ -425,8 +432,9 @@ write(f'flashcards/{foreign_folder}/finite-conjugation.html',
         ) for demonstration in demonstrations],
         defaults.override((
               conjugation_subject_traversal 
-            * conjugation_traversal
-        ) - mood_person_blacklist),
+            * conjugation_traversal) 
+            - person_mood_blacklist
+            - person_number_blacklist),
         tag_templates ={
             'test'    : parse.term_from_termaxis('personal associated agent subject'),
             'dummy'   : parse.term_from_termaxis('lexical 3 singular'),
@@ -468,3 +476,43 @@ write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
             'test'       : parse.term_from_termaxis('lexical definite'),
         },
     ))
+
+write(f'flashcards/{foreign_folder}/pronoun-declension.html', 
+    deck_generation.generate(
+        [demonstration.generator(
+            tree_lookup = template_tree_lookup,
+            substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
+        ) for demonstration in demonstrations],
+        defaults.override(
+            ((pronoun_traversal * declension_noun_traversal * constant['personal'])
+            & noun_template_whitelist)
+        ),
+        tag_templates ={
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis(''),
+        },
+    ))
+
+write(f'flashcards/{foreign_folder}/adjective-agreement.html', 
+    deck_generation.generate(
+        [demonstration.generator(
+            tree_lookup = template_tree_lookup,
+            substitutions = [{'declined': list_tools.replace([['cloze','adj','adjective'], ['n']])}],
+        ) for demonstration in demonstrations], 
+        defaults.override(
+            ((  axis['number']
+             * gender_agreement_traversal
+             * declension_noun_traversal
+             * axis['degree']
+             * axis['adjective'])
+            & noun_template_whitelist) 
+        ),
+        tag_templates ={
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('lexical definite'),
+        },
+    ))
+
+end_time = time.time()
+duration = end_time-start_time
+print(f'runtime: {int(duration//60)}:{int(duration%60):02}')
