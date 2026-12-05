@@ -250,6 +250,8 @@ conjugation_subject_traversal = parse.termpath(
     1  singular neuter
     2  singular feminine
     3  singular masculine
+    1  dual     neuter
+    2  dual     feminine
     1  plural   neuter
     2  plural   feminine
     3  plural   masculine
@@ -272,6 +274,13 @@ mood_aspect_tense_whitelist = parse.termmask(
      present  atelic      imperative
      past     atelic      indicative
      past     atelic      subjunctive
+    ''')
+
+mood_person_blacklist = parse.termmask(
+    'mood_aspect_tense_whitelist', 
+    'person   mood',
+    '''
+     1  imperative
     ''')
 
 pronoun_traversal = parse.tokenpath(
@@ -408,10 +417,10 @@ write('flashcards/germanic/gothic/finite-conjugation.html',
             tree_lookup = UniformDictLookup(
                 'clause [test [np n] [vp cloze v verb]] [dummy np [adposition] n]',)
         ) for demonstration in demonstrations],
-        defaults.override(
+        defaults.override((
               conjugation_subject_traversal 
             * conjugation_traversal
-        ),
+        ) - mood_person_blacklist),
         tag_templates ={
             'test'    : parse.term_from_termaxis('personal associated agent subject'),
             'dummy'   : parse.term_from_termaxis('lexical 3 singular'),

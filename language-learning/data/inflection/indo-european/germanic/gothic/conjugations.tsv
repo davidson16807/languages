@@ -23,7 +23,7 @@ appear	imperative	3	singular	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌳𐌰𐌿	atfarjadau
 appear	imperative	2	dual	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐍄𐍃	atfarjats	—	—	—	—		
 appear	imperative	2	plural	𐌰𐍄𐍆𐌰𐍂𐌾𐌹𐌸	atfarjiþ	—	—	—	—		
 appear	imperative	3	plural	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐌰𐌿	atfarjandau	—	—	—	—		
-appear	participle			𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐍃	atfarjands	𐌰𐍄𐍆𐌰𐍂𐌹𐌸𐍃	atfariþs				
+appear	participle			𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐍃	atfarjands	𐌰𐍄𐍆𐌰𐍂𐌹𐌸𐍃	atfariþs	—	—		
 climb	infinitive			𐍃𐍄𐌴𐌹𐌲𐌰𐌽	steigan	𐍃𐍄𐌴𐌹𐌲𐌰𐌽	steigan	𐍃𐍄𐌴𐌹𐌲𐌰𐌽	steigan	#	class 1 strong
 climb	indicative	1	singular	𐍃𐍄𐌴𐌹𐌲𐌰	steiga	𐍃𐍄𐌰𐌹𐌲	staig	𐍃𐍄𐌴𐌹𐌲𐌰𐌳𐌰	steigada		
 climb	indicative	2	singular	𐍃𐍄𐌴𐌹𐌲𐌹𐍃	steigis	𐍃𐍄𐌰𐌹𐌲𐍄	staigt	𐍃𐍄𐌴𐌹𐌲𐌰𐌶𐌰	steigaza		
@@ -46,7 +46,7 @@ climb	imperative	3	singular	𐍃𐍄𐌴𐌹𐌲𐌰𐌳𐌰𐌿	steigadau	—	�
 climb	imperative	2	dual	𐍃𐍄𐌴𐌹𐌲𐌰𐍄𐍃	steigats	—	—	—	—		
 climb	imperative	2	plural	𐍃𐍄𐌴𐌹𐌲𐌹𐌸	steigiþ	—	—	—	—		
 climb	imperative	3	plural	𐍃𐍄𐌴𐌹𐌲𐌰𐌽𐌳𐌰𐌿	steigandau	—	—	—	—		
-climb	participle			𐍃𐍄𐌴𐌹𐌲𐌰𐌽𐌳𐍃	steigands	𐍃𐍄𐌹𐌲𐌰𐌽𐍃	stigans				
+climb	participle			𐍃𐍄𐌴𐌹𐌲𐌰𐌽𐌳𐍃	steigands	𐍃𐍄𐌹𐌲𐌰𐌽𐍃	stigans	—	—		
 direct	infinitive			𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan	𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan	𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan	#	class 2 strong
 direct	indicative	1	singular	𐍄𐌹𐌿𐌷𐌰	tiuha	𐍄𐌰𐌿𐌷	tauh	𐍄𐌹𐌿𐌷𐌰𐌳𐌰	tiuhada		
 direct	indicative	2	singular	𐍄𐌹𐌿𐌷𐌹𐍃	tiuhis	𐍄𐌰𐌿𐌷𐍄	tauht	𐍄𐌹𐌿𐌷𐌰𐌶𐌰	tiuhaza		
@@ -69,7 +69,7 @@ direct	imperative	3	singular	𐍄𐌹𐌿𐌷𐌰𐌳𐌰𐌿	tiuhadau	—	—	�
 direct	imperative	2	dual	𐍄𐌹𐌿𐌷𐌰𐍄𐍃	tiuhats	—	—	—	—		
 direct	imperative	2	plural	𐍄𐌹𐌿𐌷𐌹𐌸	tiuhiþ	—	—	—	—		
 direct	imperative	3	plural	𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐌰𐌿	tiuhandau	—	—	—	—		
-direct	participle			𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐍃	tiuhands	𐍄𐌰𐌿𐌷𐌰𐌽𐍃	tauhans				
+direct	participle			𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐍃	tiuhands	𐍄𐌰𐌿𐌷𐌰𐌽𐍃	tauhans	—	—		
 displease	infinitive			𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan	𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan	𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan	#	class 1 weak
 displease	indicative	1	singular	𐌳𐍂𐍉𐌱𐌾𐌰	drobja	𐌳𐍂𐍉𐌱𐌹𐌳𐌰	drobida	𐌳𐍂𐍉𐌱𐌾𐌰𐌳𐌰	drobjada		
 displease	indicative	2	singular	𐌳𐍂𐍉𐌱𐌴𐌹𐍃	drobeis	𐌳𐍂𐍉𐌱𐌹𐌳𐌴𐍃	drobidēs	𐌳𐍂𐍉𐌱𐌾𐌰𐌶𐌰	drobjaza		
@@ -92,7 +92,7 @@ displease	imperative	3	singular	𐌳𐍂𐍉𐌱𐌾𐌰𐌳𐌰𐌿	drobjadau	�
 displease	imperative	2	dual	𐌳𐍂𐍉𐌱𐌾𐌰𐍄𐍃	drobjats	—	—	—	—		
 displease	imperative	2	plural	𐌳𐍂𐍉𐌱𐌴𐌹𐌸	drobeiþ	—	—	—	—		
 displease	imperative	3	plural	𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐌰𐌿	drobjandau	—	—	—	—		
-displease	participle			𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐍃	drobjands	𐌳𐍂𐍉𐌱𐌹𐌸𐍃	drobiþs				
+displease	participle			𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐍃	drobjands	𐌳𐍂𐍉𐌱𐌹𐌸𐍃	drobiþs	—	—		
 eat	infinitive			𐌹𐍄𐌰𐌽	itan	𐌹𐍄𐌰𐌽	itan	𐌹𐍄𐌰𐌽	itan	#	class 5 strong, irregular
 eat	indicative	1	singular	𐌹𐍄𐌰	ita	𐌴𐍄ē	t	𐌹𐍄𐌰𐌳𐌰	itada		
 eat	indicative	2	singular	𐌹𐍄𐌹𐍃	itis	𐌴𐍃𐍄ē	st	𐌹𐍄𐌰𐌶𐌰	itaza		
@@ -115,7 +115,7 @@ eat	imperative	3	singular	𐌹𐍄𐌰𐌳𐌰𐌿	itadau	—	—	—	—
 eat	imperative	2	dual	𐌹𐍄𐌰𐍄𐍃	itats	—	—	—	—		
 eat	imperative	2	plural	𐌹𐍄𐌹𐌸	itiþ	—	—	—	—		
 eat	imperative	3	plural	𐌹𐍄𐌰𐌽𐌳𐌰𐌿	itandau	—	—	—	—		
-eat	participle			𐌹𐍄𐌰𐌽𐌳𐍃	itands	𐌹𐍄𐌰𐌽𐍃	itans				
+eat	participle			𐌹𐍄𐌰𐌽𐌳𐍃	itands	𐌹𐍄𐌰𐌽𐍃	itans	—	—		
 endure	infinitive			𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽	gabeidan	𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽	gabeidan	𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽	gabeidan	#	class 1 strong
 endure	indicative	1	singular	𐌲𐌰𐌱𐌴𐌹𐌳𐌰	gabeida	𐌲𐌰𐌱𐌰𐌹𐌸	gabaiþ	—	—		
 endure	indicative	2	singular	𐌲𐌰𐌱𐌴𐌹𐌳𐌹𐍃	gabeidis	𐌲𐌰𐌱𐌰𐌹𐍃𐍄	gabaist	—	—		
@@ -138,7 +138,7 @@ endure	imperative	3	singular	𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌳𐌰𐌿	gabeidadau
 endure	imperative	2	dual	𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐍄𐍃	gabeidats	—	—	—	—		
 endure	imperative	2	plural	𐌲𐌰𐌱𐌴𐌹𐌳𐌹𐌸	gabeidiþ	—	—	—	—		
 endure	imperative	3	plural	𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐌰𐌿	gabeidandau	—	—	—	—		
-endure	participle			𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐍃	gabeidands	𐌲𐌰𐌱𐌹𐌳𐌰𐌽𐍃	gabidans				
+endure	participle			𐌲𐌰𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐍃	gabeidands	𐌲𐌰𐌱𐌹𐌳𐌰𐌽𐍃	gabidans	—	—		
 fall	infinitive			𐌳𐍂𐌹𐌿𐍃𐌰𐌽	driusan	𐌳𐍂𐌹𐌿𐍃𐌰𐌽	driusan	𐌳𐍂𐌹𐌿𐍃𐌰𐌽	driusan	#	class 2 strong
 fall	indicative	1	singular	𐌳𐍂𐌹𐌿𐍃𐌰	driusa	𐌳𐍂𐌰𐌿𐍃	draus	𐌳𐍂𐌹𐌿𐍃𐌰𐌳𐌰	driusada		
 fall	indicative	2	singular	𐌳𐍂𐌹𐌿𐍃𐌹𐍃	driusis	𐌳𐍂𐌰𐌿𐍃𐍄	draust	𐌳𐍂𐌹𐌿𐍃𐌰𐌶𐌰	driusaza		
@@ -161,7 +161,7 @@ fall	imperative	3	singular	𐌳𐍂𐌹𐌿𐍃𐌰𐌳𐌰𐌿	driusadau	—	�
 fall	imperative	2	dual	𐌳𐍂𐌹𐌿𐍃𐌰𐍄𐍃	driusats	—	—	—	—		
 fall	imperative	2	plural	𐌳𐍂𐌹𐌿𐍃𐌹𐌸	driusiþ	—	—	—	—		
 fall	imperative	3	plural	𐌳𐍂𐌹𐌿𐍃𐌰𐌽𐌳𐌰𐌿	driusandau	—	—	—	—		
-fall	participle			𐌳𐍂𐌹𐌿𐍃𐌰𐌽𐌳𐍃	driusands	𐌳𐍂𐌿𐍃𐌰𐌽𐍃	drusans				
+fall	participle			𐌳𐍂𐌹𐌿𐍃𐌰𐌽𐌳𐍃	driusands	𐌳𐍂𐌿𐍃𐌰𐌽𐍃	drusans	—	—		
 hear	infinitive			𐌷𐌰𐌿𐍃𐌾𐌰𐌽	hausjan	𐌷𐌰𐌿𐍃𐌾𐌰𐌽	hausjan	𐌷𐌰𐌿𐍃𐌾𐌰𐌽	hausjan	#	class 1 weak
 hear	indicative	1	singular	𐌷𐌰𐌿𐍃𐌾𐌰	hausja	𐌷𐌰𐌿𐍃𐌹𐌳𐌰	hausida	𐌷𐌰𐌿𐍃𐌾𐌰𐌳𐌰	hausjada		
 hear	indicative	2	singular	𐌷𐌰𐌿𐍃𐌴𐌹𐍃	hauseis	𐌷𐌰𐌿𐍃𐌹𐌳𐌴𐍃	hausidēs	𐌷𐌰𐌿𐍃𐌾𐌰𐌶𐌰	hausjaza		
@@ -184,7 +184,7 @@ hear	imperative	3	singular	𐌷𐌰𐌿𐍃𐌾𐌰𐌳𐌰𐌿	hausjadau	—	�
 hear	imperative	2	dual	𐌷𐌰𐌿𐍃𐌾𐌰𐍄𐍃	hausjats	—	—	—	—		
 hear	imperative	2	plural	𐌷𐌰𐌿𐍃𐌴𐌹𐌸	hauseiþ	—	—	—	—		
 hear	imperative	3	plural	𐌷𐌰𐌿𐍃𐌾𐌰𐌽𐌳𐌰𐌿	hausjandau	—	—	—	—		
-hear	participle			𐌷𐌰𐌿𐍃𐌾𐌰𐌽𐌳𐍃	hausjands	𐌷𐌰𐌿𐍃𐌹𐌸𐍃	hausiþs				
+hear	participle			𐌷𐌰𐌿𐍃𐌾𐌰𐌽𐌳𐍃	hausjands	𐌷𐌰𐌿𐍃𐌹𐌸𐍃	hausiþs	—	—		
 rest	infinitive			𐍈𐌴𐌹𐌻𐌰𐌽ƕ	eilān	𐍈𐌴𐌹𐌻𐌰𐌽ƕ	eilān	𐍈𐌴𐌹𐌻𐌰𐌽ƕ	eilān	#	class 3 weak
 rest	indicative	1	singular	𐍈𐌴𐌹𐌻𐌰ƕ	eila	𐍈𐌴𐌹𐌻𐌰𐌹𐌳𐌰ƕ	eilaida	𐍈𐌴𐌹𐌻𐌰𐌳𐌰ƕ	eilāda		
 rest	indicative	2	singular	𐍈𐌴𐌹𐌻𐌰𐌹𐍃ƕ	eilais	𐍈𐌴𐌹𐌻𐌰𐌹𐌳𐌴𐍃ƕ	eilaidēs	𐍈𐌴𐌹𐌻𐌰𐌶𐌰ƕ	eilāza		
@@ -207,7 +207,7 @@ rest	imperative	3	singular	𐍈𐌴𐌹𐌻𐌰𐌳𐌰𐌿ƕ	eilādau	—	—	�
 rest	imperative	2	dual	𐍈𐌴𐌹𐌻𐌰𐍄𐍃ƕ	eilāts	—	—	—	—		
 rest	imperative	2	plural	𐍈𐌴𐌹𐌻𐌰𐌹𐌸ƕ	eilaiþ	—	—	—	—		
 rest	imperative	3	plural	𐍈𐌴𐌹𐌻𐌰𐌽𐌳𐌰𐌿ƕ	eilāndau	—	—	—	—		
-rest	participle			𐍈𐌴𐌹𐌻𐌰𐌽𐌳𐍃ƕ	eilānds	𐍈𐌴𐌹𐌻𐌰𐌹𐌸𐍃ƕ	eilaiþs				
+rest	participle			𐍈𐌴𐌹𐌻𐌰𐌽𐌳𐍃ƕ	eilānds	𐍈𐌴𐌹𐌻𐌰𐌹𐌸𐍃ƕ	eilaiþs	—	—		
 see	infinitive			𐍃𐌰𐌹𐍈𐌰𐌽	saiƕan	𐍃𐌰𐌹𐍈𐌰𐌽	saiƕan	𐍃𐌰𐌹𐍈𐌰𐌽	saiƕan	#	class 5 strong
 see	indicative	1	singular	𐍃𐌰𐌹𐍈𐌰	saiƕa	𐍃𐌰𐍈	saƕ	𐍃𐌰𐌹𐍈𐌰𐌳𐌰	saiƕada		
 see	indicative	2	singular	𐍃𐌰𐌹𐍈𐌹𐍃	saiƕis	𐍃𐌰𐍈𐍄	saƕt	𐍃𐌰𐌹𐍈𐌰𐌶𐌰	saiƕaza		
@@ -230,7 +230,7 @@ see	imperative	3	singular	𐍃𐌰𐌹𐍈𐌰𐌳𐌰𐌿	saiƕadau	—	—	—
 see	imperative	2	dual	𐍃𐌰𐌹𐍈𐌰𐍄𐍃	saiƕats	—	—	—	—		
 see	imperative	2	plural	𐍃𐌰𐌹𐍈𐌹𐌸	saiƕiþ	—	—	—	—		
 see	imperative	3	plural	𐍃𐌰𐌹𐍈𐌰𐌽𐌳𐌰𐌿	saiƕandau	—	—	—	—		
-see	participle			𐍃𐌰𐌹𐍈𐌰𐌽𐌳𐍃	saiƕands	𐍃𐌰𐌹𐍈𐌰𐌽𐍃	saiƕans				
+see	participle			𐍃𐌰𐌹𐍈𐌰𐌽𐌳𐍃	saiƕands	𐍃𐌰𐌹𐍈𐌰𐌽𐍃	saiƕans	—	—		
 show	infinitive			𐌰𐌿𐌲𐌾𐌰𐌽	augjan	𐌰𐌿𐌲𐌾𐌰𐌽	augjan	𐌰𐌿𐌲𐌾𐌰𐌽	augjan	#	class 1 weak
 show	indicative	1	singular	𐌰𐌿𐌲𐌾𐌰	augja	𐌰𐌿𐌲𐌹𐌳𐌰	augida	𐌰𐌿𐌲𐌾𐌰𐌳𐌰	augjada		
 show	indicative	2	singular	𐌰𐌿𐌲𐌴𐌹𐍃	augeis	𐌰𐌿𐌲𐌹𐌳𐌴𐍃	augidēs	𐌰𐌿𐌲𐌾𐌰𐌶𐌰	augjaza		
@@ -253,7 +253,7 @@ show	imperative	3	singular	𐌰𐌿𐌲𐌾𐌰𐌳𐌰𐌿	augjadau	—	—	—
 show	imperative	2	dual	𐌰𐌿𐌲𐌾𐌰𐍄𐍃	augjats	—	—	—	—		
 show	imperative	2	plural	𐌰𐌿𐌲𐌴𐌹𐌸	augeiþ	—	—	—	—		
 show	imperative	3	plural	𐌰𐌿𐌲𐌾𐌰𐌽𐌳𐌰𐌿	augjandau	—	—	—	—		
-show	participle			𐌰𐌿𐌲𐌾𐌰𐌽𐌳𐍃	augjands	𐌰𐌿𐌲𐌹𐌸𐍃	augiþs				
+show	participle			𐌰𐌿𐌲𐌾𐌰𐌽𐌳𐍃	augjands	𐌰𐌿𐌲𐌹𐌸𐍃	augiþs	—	—		
 startle	infinitive			𐍉𐌲𐌾𐌰𐌽ō	gjan	𐍉𐌲𐌾𐌰𐌽ō	gjan	𐍉𐌲𐌾𐌰𐌽ō	gjan	#	class 1 weak
 startle	indicative	1	singular	𐍉𐌲𐌾𐌰ō	gja	𐍉𐌲𐌹𐌳𐌰ō	gida	𐍉𐌲𐌾𐌰𐌳𐌰ō	gjada		
 startle	indicative	2	singular	𐍉𐌲𐌾𐌹𐍃ō	gjis	𐍉𐌲𐌹𐌳𐌴𐍃ō	gidēs	𐍉𐌲𐌾𐌰𐌶𐌰ō	gjaza		
@@ -276,7 +276,7 @@ startle	imperative	3	singular	𐍉𐌲𐌾𐌰𐌳𐌰𐌿ō	gjadau	—	—	—	
 startle	imperative	2	dual	𐍉𐌲𐌾𐌰𐍄𐍃ō	gjats	—	—	—	—		
 startle	imperative	2	plural	𐍉𐌲𐌾𐌹𐌸ō	gjiþ	—	—	—	—		
 startle	imperative	3	plural	𐍉𐌲𐌾𐌰𐌽𐌳𐌰𐌿ō	gjandau	—	—	—	—		
-startle	participle			𐍉𐌲𐌾𐌰𐌽𐌳𐍃ō	gjands	𐍉𐌲𐌹𐌸𐍃ō	giþs				
+startle	participle			𐍉𐌲𐌾𐌰𐌽𐌳𐍃ō	gjands	𐍉𐌲𐌹𐌸𐍃ō	giþs	—	—		
 work	infinitive			𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽	waurkjan	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽	waurkjan	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽	waurkjan	#	class 1 weak irregular
 work	indicative	1	singular	𐍅𐌰𐌿𐍂𐌺𐌾𐌰	waurkja	𐍅𐌰𐌿𐍂𐌷𐍄𐌰	waurhta	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌳𐌰	waurkjada		
 work	indicative	2	singular	𐍅𐌰𐌿𐍂𐌺𐌴𐌹𐍃	waurkeis	𐍅𐌰𐌿𐍂𐌷𐍄𐌴𐍃	waurhtēs	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌶𐌰	waurkjaza		
@@ -299,7 +299,7 @@ work	imperative	3	singular	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌳𐌰𐌿	waurkjadau	�
 work	imperative	2	dual	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐍄𐍃	waurkjats	—	—	—	—		
 work	imperative	2	plural	𐍅𐌰𐌿𐍂𐌺𐌴𐌹𐌸	waurkeiþ	—	—	—	—		
 work	imperative	3	plural	𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽𐌳𐌰𐌿	waurkjandau	—	—	—	—		
-work	participle			𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽𐌳𐍃	waurkjands	𐍅𐌰𐌿𐍂𐌷𐍄𐍃	waurhts				
+work	participle			𐍅𐌰𐌿𐍂𐌺𐌾𐌰𐌽𐌳𐍃	waurkjands	𐍅𐌰𐌿𐍂𐌷𐍄𐍃	waurhts	—	—		
 make	infinitive	infinitive		𐍄𐌰𐌿𐌾𐌰𐌽	taujan	𐍄𐌰𐌿𐌾𐌰𐌽	taujan	𐍄𐌰𐌿𐌾𐌰𐌽	taujan		
 make	indicative	1	singular	𐍄𐌰𐌿𐌾𐌰	tauja	𐍄𐌰𐍅𐌹𐌳𐌰	tawida	𐍄𐌰𐌿𐌾𐌰𐌳𐌰	taujada		
 make	indicative	2	singular	𐍄𐌰𐌿𐌾𐌹𐍃	taujis	𐍄𐌰𐍅𐌹𐌳𐌴𐍃	tawidēs	𐍄𐌰𐌿𐌾𐌰𐌶𐌰	taujaza		
@@ -322,7 +322,7 @@ make	imperative	3	singular	𐍄𐌰𐌿𐌾𐌰𐌳𐌰𐌿	taujadau	—	—	—
 make	imperative	2	dual	𐍄𐌰𐌿𐌾𐌰𐍄𐍃	taujats	—	—	—	—		
 make	imperative	2	plural	𐍄𐌰𐌿𐌾𐌹𐌸	taujiþ	—	—	—	—		
 make	imperative	3	plural	𐍄𐌰𐌿𐌾𐌰𐌽𐌳𐌰𐌿	taujandau	—	—	—	—		
-make	participle			𐍄𐌰𐌿𐌾𐌰𐌽𐌳𐍃	taujands	𐍄𐌰𐍅𐌹𐌸𐍃	tawiþs				
+make	participle			𐍄𐌰𐌿𐌾𐌰𐌽𐌳𐍃	taujands	𐍄𐌰𐍅𐌹𐌸𐍃	tawiþs	—	—		
 speak	infinitive			𐍂𐍉𐌳𐌾𐌰𐌽	rōdjan	𐍂𐍉𐌳𐌾𐌰𐌽	rōdjan	𐍂𐍉𐌳𐌾𐌰𐌽	rōdjan		
 speak	indicative	1	singular	𐍂𐍉𐌳𐌾𐌰	rōdja	𐍂𐍉𐌳𐌹𐌳𐌰	rōdida	𐍂𐍉𐌳𐌾𐌰𐌳𐌰	rōdjada		
 speak	indicative	2	singular	𐍂𐍉𐌳𐌴𐌹𐍃	rōdeis	𐍂𐍉𐌳𐌹𐌳𐌴𐍃	rōdidēs	𐍂𐍉𐌳𐌾𐌰𐌶𐌰	rōdjaza		
@@ -345,7 +345,7 @@ speak	imperative	3	singular	𐍂𐍉𐌳𐌾𐌰𐌳𐌰𐌿	rōdjadau	—	—	�
 speak	imperative	2	dual	𐍂𐍉𐌳𐌾𐌰𐍄𐍃	rōdjats	—	—	—	—		
 speak	imperative	2	plural	𐍂𐍉𐌳𐌴𐌹𐌸	rōdeiþ	—	—	—	—		
 speak	imperative	3	plural	𐍂𐍉𐌳𐌾𐌰𐌽𐌳𐌰𐌿	rōdjandau	—	—	—	—		
-speak	participle			𐍂𐍉𐌳𐌾𐌰𐌽𐌳𐍃	rōdjands	𐍂𐍉𐌳𐌹𐌸𐍃	rōdiþs				
+speak	participle			𐍂𐍉𐌳𐌾𐌰𐌽𐌳𐍃	rōdjands	𐍂𐍉𐌳𐌹𐌸𐍃	rōdiþs	—	—		
 give	infinitive			𐌲𐌹𐌱𐌰𐌽	giban	𐌲𐌹𐌱𐌰𐌽	giban	𐌲𐌹𐌱𐌰𐌽	giban		
 give	indicative	1	singular	𐌲𐌹𐌱𐌰	giba	𐌲𐌰𐍆	gaf	𐌲𐌹𐌱𐌰𐌳𐌰	gibada		
 give	indicative	2	singular	𐌲𐌹𐌱𐌹𐍃	gibis	𐌲𐌰𐍆𐍄	gaft	𐌲𐌹𐌱𐌰𐌶𐌰	gibaza		
@@ -368,7 +368,7 @@ give	imperative	3	singular	𐌲𐌹𐌱𐌰𐌳𐌰𐌿	gibadau	—	—	—	—
 give	imperative	2	dual	𐌲𐌹𐌱𐌰𐍄𐍃	gibats	—	—	—	—		
 give	imperative	2	plural	𐌲𐌹𐌱𐌹𐌸	gibiþ	—	—	—	—		
 give	imperative	3	plural	𐌲𐌹𐌱𐌰𐌽𐌳𐌰𐌿	gibandau	—	—	—	—		
-give	participle			𐌲𐌹𐌱𐌰𐌽𐌳𐍃	gibands	𐌲𐌹𐌱𐌰𐌽𐍃	gibans				
+give	participle			𐌲𐌹𐌱𐌰𐌽𐌳𐍃	gibands	𐌲𐌹𐌱𐌰𐌽𐍃	gibans	—	—		
 help	infinitive			𐌷𐌹𐌻𐍀𐌰𐌽	hilpan	𐌷𐌹𐌻𐍀𐌰𐌽	hilpan	𐌷𐌹𐌻𐍀𐌰𐌽	hilpan		
 help	indicative	1	singular	𐌷𐌹𐌻𐍀𐌰	hilpa	𐌷𐌰𐌻𐍀	halp	𐌷𐌹𐌻𐍀𐌰𐌳𐌰	hilpada		
 help	indicative	2	singular	𐌷𐌹𐌻𐍀𐌹𐍃	hilpis	𐌷𐌰𐌻𐍆𐍄	halft	𐌷𐌹𐌻𐍀𐌰𐌶𐌰	hilpaza		
@@ -391,7 +391,7 @@ help	imperative	3	singular	𐌷𐌹𐌻𐍀𐌰𐌳𐌰𐌿	hilpadau	—	—	—
 help	imperative	2	dual	𐌷𐌹𐌻𐍀𐌰𐍄𐍃	hilpats	—	—	—	—		
 help	imperative	2	plural	𐌷𐌹𐌻𐍀𐌹𐌸	hilpiþ	—	—	—	—		
 help	imperative	3	plural	𐌷𐌹𐌻𐍀𐌰𐌽𐌳𐌰𐌿	hilpandau	—	—	—	—		
-help	participle			𐌷𐌹𐌻𐍀𐌰𐌽𐌳𐍃	hilpands	𐌷𐌿𐌻𐍀𐌰𐌽𐍃	hulpans				
+help	participle			𐌷𐌹𐌻𐍀𐌰𐌽𐌳𐍃	hilpands	𐌷𐌿𐌻𐍀𐌰𐌽𐍃	hulpans	—	—		
 be-able	infinitive			𐌺𐌿𐌽𐌽𐌰𐌽	kunnan	𐌺𐌿𐌽𐌽𐌰𐌽	kunnan	𐌺𐌿𐌽𐌽𐌰𐌽	kunnan		
 be-able	indicative	1	singular	𐌺𐌰𐌽𐌽	kann	𐌺𐌿𐌽𐌸𐌰	kunþa	—	—		
 be-able	indicative	2	singular	𐌺𐌰𐌽𐍄	kant	𐌺𐌿𐌽𐌸𐌴𐍃	kunþēs	—	—		
@@ -414,21 +414,21 @@ be-able	imperative	3	singular	—	—	—	—	—	—
 be-able	imperative	2	dual	—	—	—	—	—	—		
 be-able	imperative	2	plural	—	—	—	—	—	—		
 be-able	imperative	3	plural	—	—	—	—	—	—		
-be-able	participle			𐌺𐌿𐌽𐌽𐌰𐌽𐌳𐍃	kunnands	𐌺𐌿𐌽𐌸𐍃	kunþs				
+be-able	participle			𐌺𐌿𐌽𐌽𐌰𐌽𐌳𐍃	kunnands	𐌺𐌿𐌽𐌸𐍃	kunþs	—	—		
 ask	infinitive			𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽	fraihnan	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽	fraihnan	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽	fraihnan		
 ask	indicative	1	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌰	fraihna	𐍆𐍂𐌰𐌷	frah	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌳𐌰	fraihnada		
 ask	indicative	2	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌹𐍃	fraihnis	𐍆𐍂𐌰𐌷𐍄	fraht	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌶𐌰	fraihnaza		
 ask	indicative	3	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌹𐌸	fraihniþ	𐍆𐍂𐌰𐌷	frah	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌳𐌰	fraihnada		
-ask	indicative	1	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐍉𐍃	fraihnōs	𐍆𐍂𐌴𐌷𐌿	frēhu	—			
-ask	indicative	2	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐍄𐍃	fraihnats	𐍆𐍂𐌴𐌷𐌿𐍄𐍃	frēhuts	—			
+ask	indicative	1	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐍉𐍃	fraihnōs	𐍆𐍂𐌴𐌷𐌿	frēhu	—	—		
+ask	indicative	2	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐍄𐍃	fraihnats	𐍆𐍂𐌴𐌷𐌿𐍄𐍃	frēhuts	—	—		
 ask	indicative	1	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌼	fraihnam	𐍆𐍂𐌴𐌷𐌿𐌼	frēhum	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐌰	fraihnanda		
 ask	indicative	2	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌹𐌸	fraihniþ	𐍆𐍂𐌴𐌷𐌿𐌸	frēhuþ	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐌰	fraihnanda		
 ask	indicative	3	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳	fraihnand	𐍆𐍂𐌴𐌷𐌿𐌽	frēhun	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐌰	fraihnanda		
 ask	subjunctive	1	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌿	fraihnau	𐍆𐍂𐌴𐌷𐌾𐌰𐌿	frēhjau	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌳𐌰𐌿	fraihnaidau		
 ask	subjunctive	2	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐍃	fraihnais	𐍆𐍂𐌴𐌷𐌴𐌹𐍃	frēheis	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌶𐌰𐌿	fraihnaizau		
 ask	subjunctive	3	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹	fraihnai	𐍆𐍂𐌴𐌷𐌹	frēhi	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌳𐌰𐌿	fraihnaidau		
-ask	subjunctive	1	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐍅𐌰	fraihnaiwa	𐍆𐍂𐌴𐌷𐌴𐌹𐍅𐌰	frēheiwa	—			
-ask	subjunctive	2	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐍄𐍃	fraihnaits	𐍆𐍂𐌴𐌷𐌴𐌹𐍄𐍃	frēheits	—			
+ask	subjunctive	1	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐍅𐌰	fraihnaiwa	𐍆𐍂𐌴𐌷𐌴𐌹𐍅𐌰	frēheiwa	—	—		
+ask	subjunctive	2	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐍄𐍃	fraihnaits	𐍆𐍂𐌴𐌷𐌴𐌹𐍄𐍃	frēheits	—	—		
 ask	subjunctive	1	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌼𐌰	fraihnaima	𐍆𐍂𐌴𐌷𐌴𐌹𐌼𐌰	frēheima	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌽𐌳𐌰𐌿	fraihnaindau		
 ask	subjunctive	2	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌸	fraihnaiþ	𐍆𐍂𐌴𐌷𐌴𐌹𐌸	frēheiþ	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌽𐌳𐌰𐌿	fraihnaindau		
 ask	subjunctive	3	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌽𐌰	fraihnaina	𐍆𐍂𐌴𐌷𐌴𐌹𐌽𐌰	frēheina	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌹𐌽𐌳𐌰𐌿	fraihnaindau		
@@ -437,7 +437,7 @@ ask	imperative	3	singular	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌳𐌰𐌿	fraihnadau	�
 ask	imperative	2	dual	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐍄𐍃	fraihnats	—	—	—	—		
 ask	imperative	2	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌹𐌸	fraihniþ	—	—	—	—		
 ask	imperative	3	plural	𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐌰𐌿	fraihnandau	—	—	—	—		
-ask	participle			𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐍃	fraihnands	𐍆𐍂𐌰𐌹𐌷𐌰𐌽𐍃	fraihans				
+ask	participle			𐍆𐍂𐌰𐌹𐌷𐌽𐌰𐌽𐌳𐍃	fraihnands	𐍆𐍂𐌰𐌹𐌷𐌰𐌽𐍃	fraihans	—	—		
 be	infinitive			𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan		
 be	indicative	1	singular	𐌹𐌼	im	𐍅𐌰𐍃	was	—	—		
 be	indicative	2	singular	𐌹𐍃	is	𐍅𐌰𐍃𐍄	wast	—	—		
@@ -460,7 +460,7 @@ be	imperative	3	singular	—	—	—	—	—	—
 be	imperative	2	dual	—	—	—	—	—	—		
 be	imperative	2	plural	—	—	—	—	—	—		
 be	imperative	3	plural	—	—	—	—	—	—		
-be	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans				
+be	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans	—	—		
 be-inherently	infinitive			𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan		
 be-inherently	indicative	1	singular	𐌹𐌼	im	𐍅𐌰𐍃	was	—	—		
 be-inherently	indicative	2	singular	𐌹𐍃	is	𐍅𐌰𐍃𐍄	wast	—	—		
@@ -483,7 +483,7 @@ be-inherently	imperative	3	singular	—	—	—	—	—	—
 be-inherently	imperative	2	dual	—	—	—	—	—	—		
 be-inherently	imperative	2	plural	—	—	—	—	—	—		
 be-inherently	imperative	3	plural	—	—	—	—	—	—		
-be-inherently	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans				
+be-inherently	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans	—	—		
 be-momentarily	infinitive			𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan	𐍅𐌹𐍃𐌰𐌽	wisan		
 be-momentarily	indicative	1	singular	𐌹𐌼	im	𐍅𐌰𐍃	was	—	—		
 be-momentarily	indicative	2	singular	𐌹𐍃	is	𐍅𐌰𐍃𐍄	wast	—	—		
@@ -506,7 +506,7 @@ be-momentarily	imperative	3	singular	—	—	—	—	—	—
 be-momentarily	imperative	2	dual	—	—	—	—	—	—		
 be-momentarily	imperative	2	plural	—	—	—	—	—	—		
 be-momentarily	imperative	3	plural	—	—	—	—	—	—		
-be-momentarily	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans				
+be-momentarily	participle			𐍅𐌹𐍃𐌰𐌽𐌳𐍃	wisands	𐍅𐌹𐍃𐌰𐌽𐍃	wisans	—	—		
 crawl	infinitive			𐍃𐌻𐌹𐌿𐍀𐌰𐌽	sliupan	𐍃𐌻𐌹𐌿𐍀𐌰𐌽	sliupan	𐍃𐌻𐌹𐌿𐍀𐌰𐌽	sliupan		
 crawl	indicative	1	singular	𐍃𐌻𐌹𐌿𐍀𐌰	sliupa	𐍃𐌻𐌰𐌿𐍀	slaup	𐍃𐌻𐌹𐌿𐍀𐌰𐌳𐌰	sliupada		
 crawl	indicative	2	singular	𐍃𐌻𐌹𐌿𐍀𐌹𐍃	sliupis	𐍃𐌻𐌰𐌿𐍆𐍄	slauft	𐍃𐌻𐌹𐌿𐍀𐌰𐌶𐌰	sliupaza		
@@ -529,7 +529,7 @@ crawl	imperative	3	singular	𐍃𐌻𐌹𐌿𐍀𐌰𐌳𐌰𐌿	sliupadau	—	�
 crawl	imperative	2	dual	𐍃𐌻𐌹𐌿𐍀𐌰𐍄𐍃	sliupats	—	—	—	—		
 crawl	imperative	2	plural	𐍃𐌻𐌹𐌿𐍀𐌹𐌸	sliupiþ	—	—	—	—		
 crawl	imperative	3	plural	𐍃𐌻𐌹𐌿𐍀𐌰𐌽𐌳𐌰𐌿	sliupandau	—	—	—	—		
-crawl	participle			𐍃𐌻𐌹𐌿𐍀𐌰𐌽𐌳𐍃	sliupands	𐍃𐌻𐌿𐍀𐌰𐌽𐍃	slupans				
+crawl	participle			𐍃𐌻𐌹𐌿𐍀𐌰𐌽𐌳𐍃	sliupands	𐍃𐌻𐌿𐍀𐌰𐌽𐍃	slupans	—	—		
 lead	infinitive			𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan	𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan	𐍄𐌹𐌿𐌷𐌰𐌽	tiuhan		
 lead	indicative	1	singular	𐍄𐌹𐌿𐌷𐌰	tiuha	𐍄𐌰𐌿𐌷	tauh	𐍄𐌹𐌿𐌷𐌰𐌳𐌰	tiuhada		
 lead	indicative	2	singular	𐍄𐌹𐌿𐌷𐌹𐍃	tiuhis	𐍄𐌰𐌿𐌷𐍄	tauht	𐍄𐌹𐌿𐌷𐌰𐌶𐌰	tiuhaza		
@@ -552,7 +552,7 @@ lead	imperative	3	singular	𐍄𐌹𐌿𐌷𐌰𐌳𐌰𐌿	tiuhadau	—	—	—
 lead	imperative	2	dual	𐍄𐌹𐌿𐌷𐌰𐍄𐍃	tiuhats	—	—	—	—		
 lead	imperative	2	plural	𐍄𐌹𐌿𐌷𐌹𐌸	tiuhiþ	—	—	—	—		
 lead	imperative	3	plural	𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐌰𐌿	tiuhandau	—	—	—	—		
-lead	participle			𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐍃	tiuhands	𐍄𐌰𐌿𐌷𐌰𐌽𐍃	tauhans				
+lead	participle			𐍄𐌹𐌿𐌷𐌰𐌽𐌳𐍃	tiuhands	𐍄𐌰𐌿𐌷𐌰𐌽𐍃	tauhans	—	—		
 upset	infinitive			𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan	𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan	𐌳𐍂𐍉𐌱𐌾𐌰𐌽	drobjan		
 upset	indicative	1	singular	𐌳𐍂𐍉𐌱𐌾𐌰	drobja	𐌳𐍂𐍉𐌱𐌹𐌳𐌰	drobida	𐌳𐍂𐍉𐌱𐌾𐌰𐌳𐌰	drobjada		
 upset	indicative	2	singular	𐌳𐍂𐍉𐌱𐌴𐌹𐍃	drobeis	𐌳𐍂𐍉𐌱𐌹𐌳𐌴𐍃	drobidēs	𐌳𐍂𐍉𐌱𐌾𐌰𐌶𐌰	drobjaza		
@@ -575,7 +575,7 @@ upset	imperative	3	singular	𐌳𐍂𐍉𐌱𐌾𐌰𐌳𐌰𐌿	drobjadau	—	�
 upset	imperative	2	dual	𐌳𐍂𐍉𐌱𐌾𐌰𐍄𐍃	drobjats	—	—	—	—		
 upset	imperative	2	plural	𐌳𐍂𐍉𐌱𐌴𐌹𐌸	drobeiþ	—	—	—	—		
 upset	imperative	3	plural	𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐌰𐌿	drobjandau	—	—	—	—		
-upset	participle			𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐍃	drobjands	𐌳𐍂𐍉𐌱𐌹𐌸𐍃	drobiþs				
+upset	participle			𐌳𐍂𐍉𐌱𐌾𐌰𐌽𐌳𐍃	drobjands	𐌳𐍂𐍉𐌱𐌹𐌸𐍃	drobiþs	—	—		
 arrive	infinitive			𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽	atfarjan	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽	atfarjan	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽	atfarjan		
 arrive	indicative	1	singular	𐌰𐍄𐍆𐌰𐍂𐌾𐌰	atfarja	𐌰𐍄𐍆𐌰𐍂𐌹𐌳𐌰	atfarida	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌳𐌰	atfarjada		
 arrive	indicative	2	singular	𐌰𐍄𐍆𐌰𐍂𐌾𐌹𐍃	atfarjis	𐌰𐍄𐍆𐌰𐍂𐌹𐌳𐌴𐍃	atfaridēs	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌶𐌰	atfarjaza		
@@ -598,7 +598,7 @@ arrive	imperative	3	singular	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌳𐌰𐌿	atfarjadau
 arrive	imperative	2	dual	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐍄𐍃	atfarjats	—	—	—	—		
 arrive	imperative	2	plural	𐌰𐍄𐍆𐌰𐍂𐌾𐌹𐌸	atfarjiþ	—	—	—	—		
 arrive	imperative	3	plural	𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐌰𐌿	atfarjandau	—	—	—	—		
-arrive	participle			𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐍃	atfarjands	𐌰𐍄𐍆𐌰𐍂𐌹𐌸𐍃	atfariþs				
+arrive	participle			𐌰𐍄𐍆𐌰𐍂𐌾𐌰𐌽𐌳𐍃	atfarjands	𐌰𐍄𐍆𐌰𐍂𐌹𐌸𐍃	atfariþs	—	—		
 come	infinitive			𐌵𐌹𐌼𐌰𐌽	qiman	𐌵𐌹𐌼𐌰𐌽	qiman	𐌵𐌹𐌼𐌰𐌽	qiman		
 come	indicative	1	singular	𐌵𐌹𐌼𐌰	qima	𐌵𐌰𐌼	qam	𐌵𐌹𐌼𐌰𐌳𐌰	qimada		
 come	indicative	2	singular	𐌵𐌹𐌼𐌹𐍃	qimis	𐌵𐌰𐌼𐍄	qamt	𐌵𐌹𐌼𐌰𐌶𐌰	qimaza		
@@ -621,7 +621,7 @@ come	imperative	3	singular	𐌵𐌹𐌼𐌰𐌳𐌰𐌿	qimadau	—	—	—	—
 come	imperative	2	dual	𐌵𐌹𐌼𐌰𐍄𐍃	qimats	—	—	—	—		
 come	imperative	2	plural	𐌵𐌹𐌼𐌹𐌸	qimiþ	—	—	—	—		
 come	imperative	3	plural	𐌵𐌹𐌼𐌰𐌽𐌳𐌰𐌿	qimandau	—	—	—	—		
-come	participle			𐌵𐌹𐌼𐌰𐌽𐌳𐍃	qimands	𐌵𐌿𐌼𐌰𐌽𐍃	qumans				
+come	participle			𐌵𐌹𐌼𐌰𐌽𐌳𐍃	qimands	𐌵𐌿𐌼𐌰𐌽𐍃	qumans	—	—		
 suffer	infinitive			𐌸𐌿𐌻𐌰𐌽	þulān	𐌸𐌿𐌻𐌰𐌽	þulān	𐌸𐌿𐌻𐌰𐌽	þulān		
 suffer	indicative	1	singular	𐌸𐌿𐌻𐌰	þula	𐌸𐌿𐌻𐌰𐌹𐌳𐌰	þulaida	𐌸𐌿𐌻𐌰𐌳𐌰	þulāda		
 suffer	indicative	2	singular	𐌸𐌿𐌻𐌰𐌹𐍃	þulais	𐌸𐌿𐌻𐌰𐌹𐌳𐌴𐍃	þulaidēs	𐌸𐌿𐌻𐌰𐌶𐌰	þulāza		
@@ -644,7 +644,7 @@ suffer	imperative	3	singular	𐌸𐌿𐌻𐌰𐌳𐌰𐌿	þulādau	—	—	—	
 suffer	imperative	2	dual	𐌸𐌿𐌻𐌰𐍄𐍃	þulāts	—	—	—	—		
 suffer	imperative	2	plural	𐌸𐌿𐌻𐌰𐌹𐌸	þulaiþ	—	—	—	—		
 suffer	imperative	3	plural	𐌸𐌿𐌻𐌰𐌽𐌳𐌰𐌿	þulāndau	—	—	—	—		
-suffer	participle			𐌸𐌿𐌻𐌰𐌽𐌳𐍃	þulānds	𐌸𐌿𐌻𐌰𐌹𐌸𐍃	þulaiþs				
+suffer	participle			𐌸𐌿𐌻𐌰𐌽𐌳𐍃	þulānds	𐌸𐌿𐌻𐌰𐌹𐌸𐍃	þulaiþs	—	—		
 fight	infinitive			𐍅𐌴𐌹𐌷𐌰𐌽	weihan	𐍅𐌴𐌹𐌷𐌰𐌽	weihan	𐍅𐌴𐌹𐌷𐌰𐌽	weihan		
 fight	indicative	1	singular	𐍅𐌴𐌹𐌷𐌰	weiha	𐍅𐌰𐌹𐌷	waih	—	—		
 fight	indicative	2	singular	𐍅𐌴𐌹𐌷𐌹𐍃	weihis	𐍅𐌰𐌹𐌷𐍄	waiht	—	—		
@@ -667,7 +667,7 @@ fight	imperative	3	singular	𐍅𐌴𐌹𐌷𐌰𐌳𐌰𐌿	weihadau	—	—	�
 fight	imperative	2	dual	𐍅𐌴𐌹𐌷𐌰𐍄𐍃	weihats	—	—	—	—		
 fight	imperative	2	plural	𐍅𐌴𐌹𐌷𐌹𐌸	weihiþ	—	—	—	—		
 fight	imperative	3	plural	𐍅𐌴𐌹𐌷𐌰𐌽𐌳𐌰𐌿	weihandau	—	—	—	—		
-fight	participle			𐍅𐌴𐌹𐌷𐌰𐌽𐌳𐍃	weihands	𐍅𐌰𐌹𐌷𐌰𐌽𐍃	waihans				
+fight	participle			𐍅𐌴𐌹𐌷𐌰𐌽𐌳𐍃	weihands	𐍅𐌰𐌹𐌷𐌰𐌽𐍃	waihans	—	—		
 greet	infinitive			𐌲𐍉𐌻𐌾𐌰𐌽	gōljan	𐌲𐍉𐌻𐌾𐌰𐌽	gōljan	𐌲𐍉𐌻𐌾𐌰𐌽	gōljan		
 greet	indicative	1	singular	𐌲𐍉𐌻𐌾𐌰	gōlja	𐌲𐍉𐌻𐌹𐌳𐌰	gōlida	𐌲𐍉𐌻𐌾𐌰𐌳𐌰	gōljada		
 greet	indicative	2	singular	𐌲𐍉𐌻𐌴𐌹𐍃	gōleis	𐌲𐍉𐌻𐌹𐌳𐌴𐍃	gōlidēs	𐌲𐍉𐌻𐌾𐌰𐌶𐌰	gōljaza		
@@ -690,7 +690,7 @@ greet	imperative	3	singular	𐌲𐍉𐌻𐌾𐌰𐌳𐌰𐌿	gōljadau	—	—	�
 greet	imperative	2	dual	𐌲𐍉𐌻𐌾𐌰𐍄𐍃	gōljats	—	—	—	—		
 greet	imperative	2	plural	𐌲𐍉𐌻𐌴𐌹𐌸	gōleiþ	—	—	—	—		
 greet	imperative	3	plural	𐌲𐍉𐌻𐌾𐌰𐌽𐌳𐌰𐌿	gōljandau	—	—	—	—		
-greet	participle			𐌲𐍉𐌻𐌾𐌰𐌽𐌳𐍃	gōljands	𐌲𐍉𐌻𐌹𐌸𐍃	gōliþs				
+greet	participle			𐌲𐍉𐌻𐌾𐌰𐌽𐌳𐍃	gōljands	𐌲𐍉𐌻𐌹𐌸𐍃	gōliþs	—	—		
 heal	infinitive			𐌷𐌰𐌹𐌻𐌾𐌰𐌽	hailjan	𐌷𐌰𐌹𐌻𐌾𐌰𐌽	hailjan	𐌷𐌰𐌹𐌻𐌾𐌰𐌽	hailjan		
 heal	indicative	1	singular	𐌷𐌰𐌹𐌻𐌾𐌰	hailja	𐌷𐌰𐌹𐌻𐌹𐌳𐌰	hailida	𐌷𐌰𐌹𐌻𐌾𐌰𐌳𐌰	hailjada		
 heal	indicative	2	singular	𐌷𐌰𐌹𐌻𐌴𐌹𐍃	haileis	𐌷𐌰𐌹𐌻𐌹𐌳𐌴𐍃	hailidēs	𐌷𐌰𐌹𐌻𐌾𐌰𐌶𐌰	hailjaza		
@@ -713,7 +713,7 @@ heal	imperative	3	singular	𐌷𐌰𐌹𐌻𐌾𐌰𐌳𐌰𐌿	hailjadau	—	�
 heal	imperative	2	dual	𐌷𐌰𐌹𐌻𐌾𐌰𐍄𐍃	hailjats	—	—	—	—		
 heal	imperative	2	plural	𐌷𐌰𐌹𐌻𐌴𐌹𐌸	haileiþ	—	—	—	—		
 heal	imperative	3	plural	𐌷𐌰𐌹𐌻𐌾𐌰𐌽𐌳𐌰𐌿	hailjandau	—	—	—	—		
-heal	participle			𐌷𐌰𐌹𐌻𐌾𐌰𐌽𐌳𐍃	hailjands	𐌷𐌰𐌹𐌻𐌹𐌸𐍃	hailiþs				
+heal	participle			𐌷𐌰𐌹𐌻𐌾𐌰𐌽𐌳𐍃	hailjands	𐌷𐌰𐌹𐌻𐌹𐌸𐍃	hailiþs	—	—		
 inhabit	infinitive			𐌱𐌰𐌿𐌰𐌽	bauan	𐌱𐌰𐌿𐌰𐌽	bauan	𐌱𐌰𐌿𐌰𐌽	bauan		
 inhabit	indicative	1	singular	𐌱𐌰𐌿𐌰	baua	𐌱𐌰𐌿𐌰𐌹𐌳𐌰	bauaida	𐌱𐌰𐌿𐌰𐌳𐌰	bauada		
 inhabit	indicative	2	singular	𐌱𐌰𐌿𐌹𐍃	bauis	𐌱𐌰𐌿𐌰𐌹𐌳𐌴𐍃	bauaidēs	𐌱𐌰𐌿𐌰𐌶𐌰	bauaza		
@@ -736,7 +736,7 @@ inhabit	imperative	3	singular	𐌱𐌰𐌿𐌰𐌳𐌰𐌿	bauadau	—	—	—	�
 inhabit	imperative	2	dual	𐌱𐌰𐌿𐌰𐍄𐍃	bauats	—	—	—	—		
 inhabit	imperative	2	plural	𐌱𐌰𐌿𐌹𐌸	bauiþ	—	—	—	—		
 inhabit	imperative	3	plural	𐌱𐌰𐌿𐌰𐌽𐌳𐌰𐌿	bauandau	—	—	—	—		
-inhabit	participle			𐌱𐌰𐌿𐌰𐌽𐌳𐍃	bauands	𐌱𐌰𐌿𐌰𐌹𐌸𐍃	bauaiþs				
+inhabit	participle			𐌱𐌰𐌿𐌰𐌽𐌳𐍃	bauands	𐌱𐌰𐌿𐌰𐌹𐌸𐍃	bauaiþs	—	—		
 love	infinitive			𐍆𐍂𐌹𐌾𐍉𐌽	frijōn	𐍆𐍂𐌹𐌾𐍉𐌽	frijōn	𐍆𐍂𐌹𐌾𐍉𐌽	frijōn		
 love	indicative	1	singular	𐍆𐍂𐌹𐌾𐍉	frijō	𐍆𐍂𐌹𐌾𐍉𐌳𐌰	frijōda	𐍆𐍂𐌹𐌾𐍉𐌳𐌰	frijōda		
 love	indicative	2	singular	𐍆𐍂𐌹𐌾𐍉𐍃	frijōs	𐍆𐍂𐌹𐌾𐍉𐌳𐌴𐍃	frijōdēs	𐍆𐍂𐌹𐌾𐍉𐌶𐌰	frijōza		
@@ -759,7 +759,7 @@ love	imperative	3	singular	𐍆𐍂𐌹𐌾𐍉𐌳𐌰𐌿	frijōdau	—	—	�
 love	imperative	2	dual	𐍆𐍂𐌹𐌾𐍉𐍄𐍃	frijōts	—	—	—	—		
 love	imperative	2	plural	𐍆𐍂𐌹𐌾𐍉𐌸	frijōþ	—	—	—	—		
 love	imperative	3	plural	𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐌰𐌿	frijōndau	—	—	—	—		
-love	participle			𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌸𐍃	frijōþs				
+love	participle			𐍆𐍂𐌹𐌾𐍉𐌽𐌳𐍃	frijōnds	𐍆𐍂𐌹𐌾𐍉𐌸𐍃	frijōþs	—	—		
 read	infinitive			𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽	anakunnān	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽	anakunnān	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽	anakunnān		
 read	indicative	1	singular	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰	anakunna	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐌳𐌰	anakunnaida	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌳𐌰	anakunnāda		
 read	indicative	2	singular	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐍃	anakunnais	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐌳𐌴𐍃	anakunnaidēs	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌶𐌰	anakunnāza		
@@ -782,7 +782,7 @@ read	imperative	3	singular	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌳𐌰𐌿	anakunn�
 read	imperative	2	dual	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐍄𐍃	anakunnāts	—	—	—	—		
 read	imperative	2	plural	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐌸	anakunnaiþ	—	—	—	—		
 read	imperative	3	plural	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽𐌳𐌰𐌿	anakunnāndau	—	—	—	—		
-read	participle			𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽𐌳𐍃	anakunnānds	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐌸𐍃	anakunnaiþs				
+read	participle			𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌽𐌳𐍃	anakunnānds	𐌰𐌽𐌰𐌺𐌿𐌽𐌽𐌰𐌹𐌸𐍃	anakunnaiþs	—	—		
 frighten	infinitive			𐍉𐌲𐌾𐌰𐌽	ōgjan	𐍉𐌲𐌾𐌰𐌽	ōgjan	𐍉𐌲𐌾𐌰𐌽	ōgjan		
 frighten	indicative	1	singular	𐍉𐌲𐌾𐌰	ōgja	𐍉𐌲𐌹𐌳𐌰	ōgida	𐍉𐌲𐌾𐌰𐌳𐌰	ōgjada		
 frighten	indicative	2	singular	𐍉𐌲𐌾𐌹𐍃	ōgjis	𐍉𐌲𐌹𐌳𐌴𐍃	ōgidēs	𐍉𐌲𐌾𐌰𐌶𐌰	ōgjaza		
@@ -805,7 +805,7 @@ frighten	imperative	3	singular	𐍉𐌲𐌾𐌰𐌳𐌰𐌿	ōgjadau	—	—	—
 frighten	imperative	2	dual	𐍉𐌲𐌾𐌰𐍄𐍃	ōgjats	—	—	—	—		
 frighten	imperative	2	plural	𐍉𐌲𐌾𐌹𐌸	ōgjiþ	—	—	—	—		
 frighten	imperative	3	plural	𐍉𐌲𐌾𐌰𐌽𐌳𐌰𐌿	ōgjandau	—	—	—	—		
-frighten	participle			𐍉𐌲𐌾𐌰𐌽𐌳𐍃	ōgjands	𐍉𐌲𐌹𐌸𐍃	ōgiþs				
+frighten	participle			𐍉𐌲𐌾𐌰𐌽𐌳𐍃	ōgjands	𐍉𐌲𐌹𐌸𐍃	ōgiþs	—	—		
 throw	infinitive			𐍅𐌰𐌹𐍂𐍀𐌰𐌽	wairpan	𐍅𐌰𐌹𐍂𐍀𐌰𐌽	wairpan	𐍅𐌰𐌹𐍂𐍀𐌰𐌽	wairpan		
 throw	indicative	1	singular	𐍅𐌰𐌹𐍂𐍀𐌰	wairpa	𐍅𐌰𐍂𐍀	warp	𐍅𐌰𐌹𐍂𐍀𐌰𐌳𐌰	wairpada		
 throw	indicative	2	singular	𐍅𐌰𐌹𐍂𐍀𐌹𐍃	wairpis	𐍅𐌰𐍂𐍆𐍄	warft	𐍅𐌰𐌹𐍂𐍀𐌰𐌶𐌰	wairpaza		
@@ -828,7 +828,7 @@ throw	imperative	3	singular	𐍅𐌰𐌹𐍂𐍀𐌰𐌳𐌰𐌿	wairpadau	—	�
 throw	imperative	2	dual	𐍅𐌰𐌹𐍂𐍀𐌰𐍄𐍃	wairpats	—	—	—	—		
 throw	imperative	2	plural	𐍅𐌰𐌹𐍂𐍀𐌹𐌸	wairpiþ	—	—	—	—		
 throw	imperative	3	plural	𐍅𐌰𐌹𐍂𐍀𐌰𐌽𐌳𐌰𐌿	wairpandau	—	—	—	—		
-throw	participle			𐍅𐌰𐌹𐍂𐍀𐌰𐌽𐌳𐍃	wairpands	𐍅𐌰𐌿𐍂𐍀𐌰𐌽𐍃	waurpans				
+throw	participle			𐍅𐌰𐌹𐍂𐍀𐌰𐌽𐌳𐍃	wairpands	𐍅𐌰𐌿𐍂𐍀𐌰𐌽𐍃	waurpans	—	—		
 wait	infinitive			𐌱𐌴𐌹𐌳𐌰𐌽	beidan	𐌱𐌴𐌹𐌳𐌰𐌽	beidan	𐌱𐌴𐌹𐌳𐌰𐌽	beidan		
 wait	indicative	1	singular	𐌱𐌴𐌹𐌳𐌰	beida	𐌱𐌰𐌹𐌸	baiþ	—	—		
 wait	indicative	2	singular	𐌱𐌴𐌹𐌳𐌹𐍃	beidis	𐌱𐌰𐌹𐍃𐍄	baist	—	—		
@@ -851,7 +851,7 @@ wait	imperative	3	singular	𐌱𐌴𐌹𐌳𐌰𐌳𐌰𐌿	beidadau	—	—	—
 wait	imperative	2	dual	𐌱𐌴𐌹𐌳𐌰𐍄𐍃	beidats	—	—	—	—		
 wait	imperative	2	plural	𐌱𐌴𐌹𐌳𐌹𐌸	beidiþ	—	—	—	—		
 wait	imperative	3	plural	𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐌰𐌿	beidandau 	—	—	—	—		
-wait	participle			𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐍃	beidands 	𐌱𐌹𐌳𐌰𐌽𐍃	bidans 				
+wait	participle			𐌱𐌴𐌹𐌳𐌰𐌽𐌳𐍃	beidands 	𐌱𐌹𐌳𐌰𐌽𐍃	bidans 	—	—		
 shut	infinitive			𐌲𐌰𐌻𐌿𐌺𐌰𐌽	galūkan 	𐌲𐌰𐌻𐌿𐌺𐌰𐌽	galūkan 	𐌲𐌰𐌻𐌿𐌺𐌰𐌽	galūkan 		
 shut	indicative	1	singular	𐌲𐌰𐌻𐌿𐌺𐌰	galūka	𐌲𐌰𐌻𐌰𐌿𐌺	galauk	𐌲𐌰𐌻𐌿𐌺𐌰𐌳𐌰	galūkada		
 shut	indicative	2	singular	𐌲𐌰𐌻𐌿𐌺𐌹𐍃	galūkis	𐌲𐌰𐌻𐌰𐌿𐌷𐍄	galauht	𐌲𐌰𐌻𐌿𐌺𐌰𐌶𐌰	galūkaza		
@@ -874,7 +874,7 @@ shut	imperative	3	singular	𐌲𐌰𐌻𐌿𐌺𐌰𐌳𐌰𐌿	galūkadau	—	�
 shut	imperative	2	dual	𐌲𐌰𐌻𐌿𐌺𐌰𐍄𐍃	galūkats	—	—	—	—		
 shut	imperative	2	plural	𐌲𐌰𐌻𐌿𐌺𐌹𐌸	galūkiþ	—	—	—	—		
 shut	imperative	3	plural	𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐌳𐌰𐌿	galūkandau 	—	—	—	—		
-shut	participle			𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐌳𐍃	galūkands 	𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐍃	galukans 				
+shut	participle			𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐌳𐍃	galūkands 	𐌲𐌰𐌻𐌿𐌺𐌰𐌽𐍃	galukans 	—	—		
 hide	infinitive			𐍆𐌹𐌻𐌷𐌰𐌽	filhan 	𐍆𐌹𐌻𐌷𐌰𐌽	filhan 	𐍆𐌹𐌻𐌷𐌰𐌽	filhan 		
 hide	indicative	1	singular	𐍆𐌹𐌻𐌷𐌰	filha	𐍆𐌰𐌻𐌷	falh	𐍆𐌹𐌻𐌷𐌰𐌳𐌰	filhada		
 hide	indicative	2	singular	𐍆𐌹𐌻𐌷𐌹𐍃	filhis	𐍆𐌰𐌻𐌷𐍄	falht	𐍆𐌹𐌻𐌷𐌰𐌶𐌰	filhaza		
@@ -897,7 +897,7 @@ hide	imperative	3	singular	𐍆𐌹𐌻𐌷𐌰𐌳𐌰𐌿	filhadau	—	—	—
 hide	imperative	2	dual	𐍆𐌹𐌻𐌷𐌰𐍄𐍃	filhats	—	—	—	—		
 hide	imperative	2	plural	𐍆𐌹𐌻𐌷𐌹𐌸	filhiþ	—	—	—	—		
 hide	imperative	3	plural	𐍆𐌹𐌻𐌷𐌰𐌽𐌳𐌰𐌿	filhandau 	—	—	—	—		
-hide	participle			𐍆𐌹𐌻𐌷𐌰𐌽𐌳𐍃	filhands 	𐍆𐌿𐌻𐌷𐌰𐌽𐍃	fulhans 				
+hide	participle			𐍆𐌹𐌻𐌷𐌰𐌽𐌳𐍃	filhands 	𐍆𐌿𐌻𐌷𐌰𐌽𐍃	fulhans 	—	—		
 run	infinitive			𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 	𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 	𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 		
 run	indicative	1	singular	𐍂𐌹𐌽𐌽𐌰	rinna	𐍂𐌰𐌽𐌽	rann	𐍂𐌹𐌽𐌽𐌰𐌳𐌰	rinnada		
 run	indicative	2	singular	𐍂𐌹𐌽𐌽𐌹𐍃	rinnis	𐍂𐌰𐌽𐌽𐍄	rannt	𐍂𐌹𐌽𐌽𐌰𐌶𐌰	rinnaza		
@@ -920,7 +920,7 @@ run	imperative	3	singular	𐍂𐌹𐌽𐌽𐌰𐌳𐌰𐌿	rinnadau	—	—	—	
 run	imperative	2	dual	𐍂𐌹𐌽𐌽𐌰𐍄𐍃	rinnats	—	—	—	—		
 run	imperative	2	plural	𐍂𐌹𐌽𐌽𐌹𐌸	rinniþ	—	—	—	—		
 run	imperative	3	plural	𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐌰𐌿	rinnandau 	—	—	—	—		
-run	participle			𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐍃	rinnands 	𐍂𐌿𐌽𐌽𐌰𐌽𐍃	runnans 				
+run	participle			𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐍃	rinnands 	𐍂𐌿𐌽𐌽𐌰𐌽𐍃	runnans 	—	—		
 flow	infinitive			𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 	𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 	𐍂𐌹𐌽𐌽𐌰𐌽	rinnan 		
 flow	indicative	1	singular	𐍂𐌹𐌽𐌽𐌰	rinna	𐍂𐌰𐌽𐌽	rann	𐍂𐌹𐌽𐌽𐌰𐌳𐌰	rinnada		
 flow	indicative	2	singular	𐍂𐌹𐌽𐌽𐌹𐍃	rinnis	𐍂𐌰𐌽𐌽𐍄	rannt	𐍂𐌹𐌽𐌽𐌰𐌶𐌰	rinnaza		
@@ -943,7 +943,7 @@ flow	imperative	3	singular	𐍂𐌹𐌽𐌽𐌰𐌳𐌰𐌿	rinnadau	—	—	—
 flow	imperative	2	dual	𐍂𐌹𐌽𐌽𐌰𐍄𐍃	rinnats	—	—	—	—		
 flow	imperative	2	plural	𐍂𐌹𐌽𐌽𐌹𐌸	rinniþ	—	—	—	—		
 flow	imperative	3	plural	𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐌰𐌿	rinnandau 	—	—	—	—		
-flow	participle			𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐍃	rinnands 	𐍂𐌿𐌽𐌽𐌰𐌽𐍃	runnans 				
+flow	participle			𐍂𐌹𐌽𐌽𐌰𐌽𐌳𐍃	rinnands 	𐍂𐌿𐌽𐌽𐌰𐌽𐍃	runnans 	—	—		
 walk	infinitive			𐍈𐌰𐌹𐍂𐌱𐌰𐌽	ƕairban 	𐍈𐌰𐌹𐍂𐌱𐌰𐌽	ƕairban 	𐍈𐌰𐌹𐍂𐌱𐌰𐌽	ƕairban 		
 walk	indicative	1	singular	𐍈𐌰𐌹𐍂𐌱𐌰	ƕairba	𐍈𐌰𐍂𐌱	ƕarb	𐍈𐌰𐌹𐍂𐌱𐌰𐌳𐌰	ƕairbada		
 walk	indicative	2	singular	𐍈𐌰𐌹𐍂𐌱𐌹𐍃	ƕairbis	𐍈𐌰𐍂𐍆𐍄	ƕarft	𐍈𐌰𐌹𐍂𐌱𐌰𐌶𐌰	ƕairbaza		
@@ -966,7 +966,7 @@ walk	imperative	3	singular	𐍈𐌰𐌹𐍂𐌱𐌰𐌳𐌰𐌿	ƕairbadau	—	�
 walk	imperative	2	dual	𐍈𐌰𐌹𐍂𐌱𐌰𐍄𐍃	ƕairbats	—	—	—	—		
 walk	imperative	2	plural	𐍈𐌰𐌹𐍂𐌱𐌹𐌸	ƕairbiþ	—	—	—	—		
 walk	imperative	3	plural	𐍈𐌰𐌹𐍂𐌱𐌰𐌽𐌳𐌰𐌿	ƕairbandau 	—	—	—	—		
-walk	participle			𐍈𐌰𐌹𐍂𐌱𐌰𐌽𐌳𐍃	ƕairbands 	𐍈𐌰𐌿𐍂𐌱𐌰𐌽𐍃	ƕaurbans 				
+walk	participle			𐍈𐌰𐌹𐍂𐌱𐌰𐌽𐌳𐍃	ƕairbands 	𐍈𐌰𐌿𐍂𐌱𐌰𐌽𐍃	ƕaurbans 	—	—		
 break	infinitive			𐌱𐍂𐌹𐌺𐌰𐌽	brikan 	𐌱𐍂𐌹𐌺𐌰𐌽	brikan 	𐌱𐍂𐌹𐌺𐌰𐌽	brikan 		
 break	indicative	1	singular	𐌱𐍂𐌹𐌺𐌰	brika	𐌱𐍂𐌰𐌺	brak	𐌱𐍂𐌹𐌺𐌰𐌳𐌰	brikada		
 break	indicative	2	singular	𐌱𐍂𐌹𐌺𐌹𐍃	brikis	𐌱𐍂𐌰𐌺𐍄	brakt	𐌱𐍂𐌹𐌺𐌰𐌶𐌰	brikaza		
@@ -989,7 +989,7 @@ break	imperative	3	singular	𐌱𐍂𐌹𐌺𐌰𐌳𐌰𐌿	brikadau	—	—	�
 break	imperative	2	dual	𐌱𐍂𐌹𐌺𐌰𐍄𐍃	brikats	—	—	—	—		
 break	imperative	2	plural	𐌱𐍂𐌹𐌺𐌹𐌸	brikiþ	—	—	—	—		
 break	imperative	3	plural	𐌱𐍂𐌹𐌺𐌰𐌽𐌳𐌰𐌿	brikandau 	—	—	—	—		
-break	participle			𐌱𐍂𐌹𐌺𐌰𐌽𐌳𐍃	brikands 	𐌱𐍂𐌿𐌺𐌰𐌽𐍃	brukans 				
+break	participle			𐌱𐍂𐌹𐌺𐌰𐌽𐌳𐍃	brikands 	𐌱𐍂𐌿𐌺𐌰𐌽𐍃	brukans 	—	—		
 carry	infinitive			𐌱𐌰𐌹𐍂𐌰𐌽	bairan 	𐌱𐌰𐌹𐍂𐌰𐌽	bairan 	𐌱𐌰𐌹𐍂𐌰𐌽	bairan 		
 carry	indicative	1	singular	𐌱𐌰𐌹𐍂𐌰	baira	𐌱𐌰𐍂	bar	𐌱𐌰𐌹𐍂𐌰𐌳𐌰	bairada		
 carry	indicative	2	singular	𐌱𐌰𐌹𐍂𐌹𐍃	bairis	𐌱𐌰𐍂𐍄	bart	𐌱𐌰𐌹𐍂𐌰𐌶𐌰	bairaza		
@@ -1012,7 +1012,7 @@ carry	imperative	3	singular	𐌱𐌰𐌹𐍂𐌰𐌳𐌰𐌿	bairadau	—	—	�
 carry	imperative	2	dual	𐌱𐌰𐌹𐍂𐌰𐍄𐍃	bairats	—	—	—	—		
 carry	imperative	2	plural	𐌱𐌰𐌹𐍂𐌹𐌸	bairiþ	—	—	—	—		
 carry	imperative	3	plural	𐌱𐌰𐌹𐍂𐌰𐌽𐌳𐌰𐌿	bairandau 	—	—	—	—		
-carry	participle			𐌱𐌰𐌹𐍂𐌰𐌽𐌳𐍃	bairands 	𐌱𐌰𐌿𐍂𐌰𐌽𐍃	baurans 				
+carry	participle			𐌱𐌰𐌹𐍂𐌰𐌽𐌳𐍃	bairands 	𐌱𐌰𐌿𐍂𐌰𐌽𐍃	baurans 	—	—		
 step	infinitive			𐍄𐍂𐌿𐌳𐌰𐌽	trudan 	𐍄𐍂𐌿𐌳𐌰𐌽	trudan 	𐍄𐍂𐌿𐌳𐌰𐌽	trudan 		
 step	indicative	1	singular	𐍄𐍂𐌿𐌳𐌰	truda	𐍄𐍂𐌰𐌸	traþ	𐍄𐍂𐌿𐌳𐌰𐌳𐌰	trudada		
 step	indicative	2	singular	𐍄𐍂𐌿𐌳𐌹𐍃	trudis	𐍄𐍂𐌰𐍃𐍄	trast	𐍄𐍂𐌿𐌳𐌰𐌶𐌰	trudaza		
@@ -1035,7 +1035,7 @@ step	imperative	3	singular	𐍄𐍂𐌿𐌳𐌰𐌳𐌰𐌿	trudadau	—	—	—
 step	imperative	2	dual	𐍄𐍂𐌿𐌳𐌰𐍄𐍃	trudats	—	—	—	—		
 step	imperative	2	plural	𐍄𐍂𐌿𐌳𐌹𐌸	trudiþ	—	—	—	—		
 step	imperative	3	plural	𐍄𐍂𐌿𐌳𐌰𐌽𐌳𐌰𐌿	trudandau 	—	—	—	—		
-step	participle			𐍄𐍂𐌿𐌳𐌰𐌽𐌳𐍃	trudands 	𐍄𐍂𐌿𐌳𐌰𐌽𐍃	trudans 				
+step	participle			𐍄𐍂𐌿𐌳𐌰𐌽𐌳𐍃	trudands 	𐍄𐍂𐌿𐌳𐌰𐌽𐍃	trudans 	—	—		
 find	infinitive			𐌱𐌹𐌲𐌹𐍄𐌰𐌽	bigitan 	𐌱𐌹𐌲𐌹𐍄𐌰𐌽	bigitan 	𐌱𐌹𐌲𐌹𐍄𐌰𐌽	bigitan 		
 find	indicative	1	singular	𐌱𐌹𐌲𐌹𐍄𐌰	bigita	𐌱𐌹𐌲𐌰𐍄	bigat	𐌱𐌹𐌲𐌹𐍄𐌰𐌳𐌰	bigitada		
 find	indicative	2	singular	𐌱𐌹𐌲𐌹𐍄𐌹𐍃	bigitis	𐌱𐌹𐌲𐌰𐍃𐍄	bigast	𐌱𐌹𐌲𐌹𐍄𐌰𐌶𐌰	bigitaza		
@@ -1058,7 +1058,7 @@ find	imperative	3	singular	𐌱𐌹𐌲𐌹𐍄𐌰𐌳𐌰𐌿	bigitadau	—	�
 find	imperative	2	dual	𐌱𐌹𐌲𐌹𐍄𐌰𐍄𐍃	bigitats	—	—	—	—		
 find	imperative	2	plural	𐌱𐌹𐌲𐌹𐍄𐌹𐌸	bigitiþ	—	—	—	—		
 find	imperative	3	plural	𐌱𐌹𐌲𐌹𐍄𐌰𐌽𐌳𐌰𐌿	bigitandau 	—	—	—	—		
-find	participle			𐌱𐌹𐌲𐌹𐍄𐌰𐌽𐌳𐍃	bigitands 	𐌱𐌹𐌲𐌹𐍄𐌰𐌽𐍃	bigitans 				
+find	participle			𐌱𐌹𐌲𐌹𐍄𐌰𐌽𐌳𐍃	bigitands 	𐌱𐌹𐌲𐌹𐍄𐌰𐌽𐍃	bigitans 	—	—		
 request	infinitive			𐌱𐌹𐌳𐌾𐌰𐌽	bidjan 	𐌱𐌹𐌳𐌾𐌰𐌽	bidjan 	𐌱𐌹𐌳𐌾𐌰𐌽	bidjan 		
 request	indicative	1	singular	𐌱𐌹𐌳𐌾𐌰	bidja	𐌱𐌰𐌸	baþ	𐌱𐌹𐌳𐌾𐌰𐌳𐌰	bidjada		
 request	indicative	2	singular	𐌱𐌹𐌳𐌾𐌹𐍃	bidjis	𐌱𐌰𐍃𐍄	bast	𐌱𐌹𐌳𐌾𐌰𐌶𐌰	bidjaza		
@@ -1081,7 +1081,7 @@ request	imperative	3	singular	𐌱𐌹𐌳𐌾𐌰𐌳𐌰𐌿	bidjadau	—	—	
 request	imperative	2	dual	𐌱𐌹𐌳𐌾𐌰𐍄𐍃	bidjats	—	—	—	—		
 request	imperative	2	plural	𐌱𐌹𐌳𐌾𐌹𐌸	bidjiþ	—	—	—	—		
 request	imperative	3	plural	𐌱𐌹𐌳𐌾𐌰𐌽𐌳𐌰𐌿	bidjandau 	—	—	—	—		
-request	participle			𐌱𐌹𐌳𐌾𐌰𐌽𐌳𐍃	bidjands 	𐌱𐌹𐌳𐌰𐌽𐍃	bidans 				
+request	participle			𐌱𐌹𐌳𐌾𐌰𐌽𐌳𐍃	bidjands 	𐌱𐌹𐌳𐌰𐌽𐍃	bidans 	—	—		
 grow	infinitive			𐍅𐌰𐌷𐍃𐌾𐌰𐌽	wahsjan 	𐍅𐌰𐌷𐍃𐌾𐌰𐌽	wahsjan 	𐍅𐌰𐌷𐍃𐌾𐌰𐌽	wahsjan 		
 grow	indicative	1	singular	𐍅𐌰𐌷𐍃𐌾𐌰	wahsja	𐍅𐍉𐌷𐍃	wōhs	𐍅𐌰𐌷𐍃𐌾𐌰𐌳𐌰	wahsjada		
 grow	indicative	2	singular	𐍅𐌰𐌷𐍃𐌴𐌹𐍃	wahseis	𐍅𐍉𐌷𐍃𐍄	wōhst	𐍅𐌰𐌷𐍃𐌾𐌰𐌶𐌰	wahsjaza		
@@ -1104,7 +1104,7 @@ grow	imperative	3	singular	𐍅𐌰𐌷𐍃𐌾𐌰𐌳𐌰𐌿	wahsjadau	—	�
 grow	imperative	2	dual	𐍅𐌰𐌷𐍃𐌾𐌰𐍄𐍃	wahsjats	—	—	—	—		
 grow	imperative	2	plural	𐍅𐌰𐌷𐍃𐌴𐌹𐌸	wahseiþ	—	—	—	—		
 grow	imperative	3	plural	𐍅𐌰𐌷𐍃𐌾𐌰𐌽𐌳𐌰𐌿	wahsjandau	—	—	—	—		
-grow	participle			𐍅𐌰𐌷𐍃𐌾𐌰𐌽𐌳𐍃	wahsjands 	𐍅𐌰𐌷𐍃𐌰𐌽𐍃	wahsans 				
+grow	participle			𐍅𐌰𐌷𐍃𐌾𐌰𐌽𐌳𐍃	wahsjands 	𐍅𐌰𐌷𐍃𐌰𐌽𐍃	wahsans 	—	—		
 stand	infinitive			𐍃𐍄𐌰𐌽𐌳𐌰𐌽	standan	𐍃𐍄𐌰𐌽𐌳𐌰𐌽	standan	𐍃𐍄𐌰𐌽𐌳𐌰𐌽	standan		
 stand	indicative	1	singular	𐍃𐍄𐌰𐌽𐌳𐌰	standa	𐍃𐍄𐍉𐌸	stōþ	𐍃𐍄𐌰𐌽𐌳𐌰𐌳𐌰	standada		
 stand	indicative	2	singular	𐍃𐍄𐌰𐌽𐌳𐌹𐍃	standis	𐍃𐍄𐍉𐍃𐍄	stōst	𐍃𐍄𐌰𐌽𐌳𐌰𐌶𐌰	standaza		
@@ -1127,13 +1127,13 @@ stand	imperative	3	singular	𐍃𐍄𐌰𐌽𐌳𐌰𐌳𐌰𐌿	standadau	—	�
 stand	imperative	2	dual	𐍃𐍄𐌰𐌽𐌳𐌰𐍄𐍃	standats	—	—	—	—		
 stand	imperative	2	plural	𐍃𐍄𐌰𐌽𐌳𐌹𐌸	standiþ	—	—	—	—		
 stand	imperative	3	plural	𐍃𐍄𐌰𐌽𐌳𐌰𐌽𐌳𐌰𐌿	standandau	—	—	—	—		
-stand	participle			𐍃𐍄𐌰𐌽𐌳𐌰𐌽𐌳𐍃	standands 	*𐍃𐍄𐌰𐌸𐌰𐌽𐍃	*staþans 				
+stand	participle			𐍃𐍄𐌰𐌽𐌳𐌰𐌽𐌳𐍃	standands 	*𐍃𐍄𐌰𐌸𐌰𐌽𐍃	*staþans 	—	—		
 rule	infinitive			𐍅𐌰𐌻𐌳𐌰𐌽	waldan	𐍅𐌰𐌻𐌳𐌰𐌽	waldan	𐍅𐌰𐌻𐌳𐌰𐌽	waldan		
 rule	indicative	1	singular	𐍅𐌰𐌻𐌳𐌰	walda	𐍅𐌰𐌹𐍅𐌰𐌻𐌳	waiwald	𐍅𐌰𐌻𐌳𐌰𐌳𐌰	waldada		
 rule	indicative	2	singular	𐍅𐌰𐌻𐌳𐌹𐍃	waldis	𐍅𐌰𐌹𐍅𐌰𐌻𐍃𐍄	waiwalst	𐍅𐌰𐌻𐌳𐌰𐌶𐌰	waldaza		
 rule	indicative	3	singular	𐍅𐌰𐌻𐌳𐌹𐌸	waldiþ	𐍅𐌰𐌹𐍅𐌰𐌻𐌳	waiwald	𐍅𐌰𐌻𐌳𐌰𐌳𐌰	waldada		
 rule	indicative	1	dual	𐍅𐌰𐌻𐌳𐍉𐍃	waldōs	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿	waiwaldu	—	—		
-rule	indicative	2	dual	𐍅𐌰𐌻𐌳𐌰𐍄𐍃	waldats	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿𐍄𐍃	waiwalduts				
+rule	indicative	2	dual	𐍅𐌰𐌻𐌳𐌰𐍄𐍃	waldats	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿𐍄𐍃	waiwalduts	—	—		
 rule	indicative	1	plural	𐍅𐌰𐌻𐌳𐌰𐌼	waldam	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿𐌼	waiwaldum	𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐌰	waldanda		
 rule	indicative	2	plural	𐍅𐌰𐌻𐌳𐌹𐌸	waldiþ	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿𐌸	waiwalduþ	𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐌰	waldanda		
 rule	indicative	3	plural	𐍅𐌰𐌻𐌳𐌰𐌽𐌳	waldand	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌿𐌽	waiwaldun	𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐌰	waldanda		
@@ -1141,7 +1141,7 @@ rule	subjunctive	1	singular	𐍅𐌰𐌻𐌳𐌰𐌿	waldau	𐍅𐌰𐌹𐍅𐌰
 rule	subjunctive	2	singular	𐍅𐌰𐌻𐌳𐌰𐌹𐍃	waldais	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐍃	waiwaldeis	𐍅𐌰𐌻𐌳𐌰𐌹𐌶𐌰𐌿	waldaizau		
 rule	subjunctive	3	singular	𐍅𐌰𐌻𐌳𐌰𐌹	waldai	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌹	waiwaldi	𐍅𐌰𐌻𐌳𐌰𐌹𐌳𐌰𐌿	waldaidau		
 rule	subjunctive	1	dual	𐍅𐌰𐌻𐌳𐌰𐌹𐍅𐌰	waldaiwa	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐍅𐌰	waiwaldeiwa	—	—		
-rule	subjunctive	2	dual	𐍅𐌰𐌻𐌳𐌰𐌹𐍄𐍃	waldaits	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐍄𐍃	waiwaldeits				
+rule	subjunctive	2	dual	𐍅𐌰𐌻𐌳𐌰𐌹𐍄𐍃	waldaits	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐍄𐍃	waiwaldeits	—	—		
 rule	subjunctive	1	plural	𐍅𐌰𐌻𐌳𐌰𐌹𐌼𐌰	waldaima	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐌼𐌰	waiwaldeima	𐍅𐌰𐌻𐌳𐌰𐌹𐌽𐌳𐌰𐌿	waldaindau		
 rule	subjunctive	2	plural	𐍅𐌰𐌻𐌳𐌰𐌹𐌸	waldaiþ	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐌸	waiwaldeiþ	𐍅𐌰𐌻𐌳𐌰𐌹𐌽𐌳𐌰𐌿	waldaindau		
 rule	subjunctive	3	plural	𐍅𐌰𐌻𐌳𐌰𐌹𐌽𐌰	waldaina	𐍅𐌰𐌹𐍅𐌰𐌻𐌳𐌴𐌹𐌽𐌰	waiwaldeina 	𐍅𐌰𐌻𐌳𐌰𐌹𐌽𐌳𐌰𐌿	waldaindau 		
@@ -1150,7 +1150,7 @@ rule	imperative	3	singular	𐍅𐌰𐌻𐌳𐌰𐌳𐌰𐌿	waldadau	—	—	—
 rule	imperative	2	dual	𐍅𐌰𐌻𐌳𐌰𐍄𐍃	waldats	—	—	—	—		
 rule	imperative	2	plural	𐍅𐌰𐌻𐌳𐌹𐌸	waldiþ	—	—	—	—		
 rule	imperative	3	plural	𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐌰𐌿	waldandau	—	—	—	—		
-rule	participle			𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐍃	waldands 	𐍅𐌰𐌻𐌳𐌰𐌽𐍃	waldans 				
+rule	participle			𐍅𐌰𐌻𐌳𐌰𐌽𐌳𐍃	waldands 	𐍅𐌰𐌻𐌳𐌰𐌽𐍃	waldans 	—	—		
 hang	infinitive			𐌷𐌰𐌷𐌰𐌽	hāhan	𐌷𐌰𐌷𐌰𐌽	hāhan	𐌷𐌰𐌷𐌰𐌽	hāhan		
 hang	indicative	1	singular	𐌷𐌰𐌷𐌰	hāha	𐌷𐌰𐌹𐌷𐌰𐌷	haihāh	𐌷𐌰𐌷𐌰𐌳𐌰	hāhada		
 hang	indicative	2	singular	𐌷𐌰𐌷𐌹𐍃	hāhis	𐌷𐌰𐌹𐌷𐌰𐌷𐍄	haihāht	𐌷𐌰𐌷𐌰𐌶𐌰	hāhaza		
@@ -1173,7 +1173,7 @@ hang	imperative	3	singular	𐌷𐌰𐌷𐌰𐌳𐌰𐌿	hāhadau	—	—	—	—
 hang	imperative	2	dual	𐌷𐌰𐌷𐌰𐍄𐍃	hāhats	—	—	—	—		
 hang	imperative	2	plural	𐌷𐌰𐌷𐌹𐌸	hāhiþ	—	—	—	—		
 hang	imperative	3	plural	𐌷𐌰𐌷𐌰𐌽𐌳𐌰𐌿	hāhandau	—	—	—	—		
-hang	participle			𐌷𐌰𐌷𐌰𐌽𐌳𐍃	hāhands 	𐌷𐌰𐌷𐌰𐌽𐍃	hāhans 				
+hang	participle			𐌷𐌰𐌷𐌰𐌽𐌳𐍃	hāhands 	𐌷𐌰𐌷𐌰𐌽𐍃	hāhans 	—	—		
 dance	infinitive			𐌻𐌰𐌹𐌺𐌰𐌽	laikan	𐌻𐌰𐌹𐌺𐌰𐌽	laikan	𐌻𐌰𐌹𐌺𐌰𐌽	laikan		
 dance	indicative	1	singular	𐌻𐌰𐌹𐌺𐌰	laika	𐌻𐌰𐌹𐌻𐌰𐌹𐌺	lailaik	𐌻𐌰𐌹𐌺𐌰𐌳𐌰	laikada		
 dance	indicative	2	singular	𐌻𐌰𐌹𐌺𐌹𐍃	laikis	𐌻𐌰𐌹𐌻𐌰𐌹𐌷𐍄	lailaiht	𐌻𐌰𐌹𐌺𐌰𐌶𐌰	laikaza		
@@ -1196,7 +1196,7 @@ dance	imperative	3	singular	𐌻𐌰𐌹𐌺𐌰𐌳𐌰𐌿	laikadau	—	—	�
 dance	imperative	2	dual	𐌻𐌰𐌹𐌺𐌰𐍄𐍃	laikats	—	—	—	—		
 dance	imperative	2	plural	𐌻𐌰𐌹𐌺𐌹𐌸	laikiþ	—	—	—	—		
 dance	imperative	3	plural	𐌻𐌰𐌹𐌺𐌰𐌽𐌳𐌰𐌿	laikandau	—	—	—	—		
-dance	participle			𐌻𐌰𐌹𐌺𐌰𐌽𐌳𐍃	laikands 	𐌻𐌰𐌹𐌺𐌰𐌽𐍃	laikans 				
+dance	participle			𐌻𐌰𐌹𐌺𐌰𐌽𐌳𐍃	laikands 	𐌻𐌰𐌹𐌺𐌰𐌽𐍃	laikans 	—	—		
 sleep	infinitive			𐍃𐌻𐌴𐍀𐌰𐌽	slēpan	𐍃𐌻𐌴𐍀𐌰𐌽	slēpan 	𐍃𐌻𐌴𐍀𐌰𐌽	slēpan 		
 sleep	indicative	1	singular	𐍃𐌻𐌴𐍀𐌰	slēpa	𐍃𐌰𐌹𐍃𐌻𐌴𐍀	saislēp	𐍃𐌻𐌴𐍀𐌰𐌳𐌰	slēpada		
 sleep	indicative	2	singular	𐍃𐌻𐌴𐍀𐌹𐍃	slēpis	𐍃𐌰𐌹𐍃𐌻𐌴𐍆𐍄	saislēft	𐍃𐌻𐌴𐍀𐌰𐌶𐌰	slēpaza		
@@ -1219,13 +1219,13 @@ sleep	imperative	3	singular	𐍃𐌻𐌴𐍀𐌰𐌳𐌰𐌿	slēpadau	—	—	�
 sleep	imperative	2	dual	𐍃𐌻𐌴𐍀𐌰𐍄𐍃	slēpats	—	—	—	—		
 sleep	imperative	2	plural	𐍃𐌻𐌴𐍀𐌹𐌸	slēpiþ	—	—	—	—		
 sleep	imperative	3	plural	𐍃𐌻𐌴𐍀𐌰𐌽𐌳𐌰𐌿	slēpandau	—	—	—	—		
-sleep	participle			𐍃𐌻𐌴𐍀𐌰𐌽𐌳𐍃	slēpands 	𐍃𐌻𐌴𐍀𐌰𐌽𐍃	slēpans 				
+sleep	participle			𐍃𐌻𐌴𐍀𐌰𐌽𐌳𐍃	slēpands 	𐍃𐌻𐌴𐍀𐌰𐌽𐍃	slēpans 	—	—		
 boast	infinitive			𐍈𐍉𐍀𐌰𐌽	ƕōpan	𐍈𐍉𐍀𐌰𐌽	ƕōpan	𐍈𐍉𐍀𐌰𐌽	ƕōpan		
 boast	indicative	1	singular	𐍈𐍉𐍀𐌰	ƕōpa	𐍈𐌰𐌹𐍈𐍉𐍀	ƕaiƕōp	𐍈𐍉𐍀𐌰𐌳𐌰	ƕōpada		
 boast	indicative	2	singular	𐍈𐍉𐍀𐌹𐍃	ƕōpis	𐍈𐌰𐌹𐍈𐍉𐍆𐍄	ƕaiƕōft	𐍈𐍉𐍀𐌰𐌶𐌰	ƕōpaza		
 boast	indicative	3	singular	𐍈𐍉𐍀𐌹𐌸	ƕōpiþ	𐍈𐌰𐌹𐍈𐍉𐍀	ƕaiƕōp	𐍈𐍉𐍀𐌰𐌳𐌰	ƕōpada		
 boast	indicative	1	dual	𐍈𐍉𐍀𐍉𐍃	ƕōpōs	𐍈𐌰𐌹𐍈𐍉𐍀𐌿	ƕaiƕōpu	—	—		
-boast	indicative	2	dual	𐍈𐍉𐍀𐌰𐍄𐍃	ƕōpats	𐍈𐌰𐌹𐍈𐍉𐍀𐌿𐍄𐍃	ƕaiƕōputs				
+boast	indicative	2	dual	𐍈𐍉𐍀𐌰𐍄𐍃	ƕōpats	𐍈𐌰𐌹𐍈𐍉𐍀𐌿𐍄𐍃	ƕaiƕōputs	—	—		
 boast	indicative	1	plural	𐍈𐍉𐍀𐌰𐌼	ƕōpam	𐍈𐌰𐌹𐍈𐍉𐍀𐌿𐌼	ƕaiƕōpum	𐍈𐍉𐍀𐌰𐌽𐌳𐌰	ƕōpanda		
 boast	indicative	2	plural	𐍈𐍉𐍀𐌹𐌸	ƕōpiþ	𐍈𐌰𐌹𐍈𐍉𐍀𐌿𐌸	ƕaiƕōpuþ	𐍈𐍉𐍀𐌰𐌽𐌳𐌰	ƕōpanda		
 boast	indicative	3	plural	𐍈𐍉𐍀𐌰𐌽𐌳	ƕōpand	𐍈𐌰𐌹𐍈𐍉𐍀𐌿𐌽	ƕaiƕōpun	𐍈𐍉𐍀𐌰𐌽𐌳𐌰	ƕōpanda		
@@ -1233,7 +1233,7 @@ boast	subjunctive	1	singular	𐍈𐍉𐍀𐌰𐌿	ƕōpau	𐍈𐌰𐌹𐍈𐍉�
 boast	subjunctive	2	singular	𐍈𐍉𐍀𐌰𐌹𐍃	ƕōpais	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐍃	ƕaiƕōpeis	𐍈𐍉𐍀𐌰𐌹𐌶𐌰𐌿	ƕōpaizau		
 boast	subjunctive	3	singular	𐍈𐍉𐍀𐌰𐌹	ƕōpai	𐍈𐌰𐌹𐍈𐍉𐍀𐌹	ƕaiƕōpi	𐍈𐍉𐍀𐌰𐌹𐌳𐌰𐌿	ƕōpaidau		
 boast	subjunctive	1	dual	𐍈𐍉𐍀𐌰𐌹𐍅𐌰	ƕōpaiwa	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐍅𐌰	ƕaiƕōpeiwa	—	—		
-boast	subjunctive	2	dual	𐍈𐍉𐍀𐌰𐌹𐍄𐍃	ƕōpaits	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐍄𐍃	ƕaiƕōpeits				
+boast	subjunctive	2	dual	𐍈𐍉𐍀𐌰𐌹𐍄𐍃	ƕōpaits	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐍄𐍃	ƕaiƕōpeits	—	—		
 boast	subjunctive	1	plural	𐍈𐍉𐍀𐌰𐌹𐌼𐌰	ƕōpaima	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐌼𐌰	ƕaiƕōpeima	𐍈𐍉𐍀𐌰𐌹𐌽𐌳𐌰𐌿	ƕōpaindau		
 boast	subjunctive	2	plural	𐍈𐍉𐍀𐌰𐌹𐌸	ƕōpaiþ	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐌸	ƕaiƕōpeiþ	𐍈𐍉𐍀𐌰𐌹𐌽𐌳𐌰𐌿	ƕōpaindau		
 boast	subjunctive	3	plural	𐍈𐍉𐍀𐌰𐌹𐌽𐌰	ƕōpaina	𐍈𐌰𐌹𐍈𐍉𐍀𐌴𐌹𐌽𐌰	ƕaiƕōpeina 	𐍈𐍉𐍀𐌰𐌹𐌽𐌳𐌰𐌿	ƕōpaindau 		
@@ -1242,7 +1242,7 @@ boast	imperative	3	singular	𐍈𐍉𐍀𐌰𐌳𐌰𐌿	ƕōpadau	—	—	—	�
 boast	imperative	2	dual	𐍈𐍉𐍀𐌰𐍄𐍃	ƕōpats	—	—	—	—		
 boast	imperative	2	plural	𐍈𐍉𐍀𐌹𐌸	ƕōpiþ	—	—	—	—		
 boast	imperative	3	plural	𐍈𐍉𐍀𐌰𐌽𐌳𐌰𐌿	ƕōpandau	—	—	—	—		
-boast	participle			𐍈𐍉𐍀𐌰𐌽𐌳𐍃	ƕōpands 	𐍈𐍉𐍀𐌰𐌽𐍃	ƕōpans 				
+boast	participle			𐍈𐍉𐍀𐌰𐌽𐌳𐍃	ƕōpands 	𐍈𐍉𐍀𐌰𐌽𐍃	ƕōpans 	—	—		
 cry	infinitive			𐌲𐍂𐌴𐍄𐌰𐌽	grētan	𐌲𐍂𐌴𐍄𐌰𐌽	grētan	𐌲𐍂𐌴𐍄𐌰𐌽	grētan		
 cry	indicative	1	singular	𐌲𐍂𐌴𐍄𐌰	grēta	𐌲𐌰𐌹𐌲𐍂𐍉𐍄	gaigrōt	𐌲𐍂𐌴𐍄𐌰𐌳𐌰	grētada		
 cry	indicative	2	singular	𐌲𐍂𐌴𐍄𐌹𐍃	grētis	𐌲𐌰𐌹𐌲𐍂𐍉𐍃𐍄	gaigrōst	𐌲𐍂𐌴𐍄𐌰𐌶𐌰	grētaza		
@@ -1265,13 +1265,13 @@ cry	imperative	3	singular	𐌲𐍂𐌴𐍄𐌰𐌳𐌰𐌿	grētadau	—	—	—
 cry	imperative	2	dual	𐌲𐍂𐌴𐍄𐌰𐍄𐍃	grētats	—	—	—	—		
 cry	imperative	2	plural	𐌲𐍂𐌴𐍄𐌹𐌸	grētiþ	—	—	—	—		
 cry	imperative	3	plural	𐌲𐍂𐌴𐍄𐌰𐌽𐌳𐌰𐌿	grētandau	—	—	—	—		
-cry	participle			𐌲𐍂𐌴𐍄𐌰𐌽𐌳𐍃	grētands 	𐌲𐍂𐌴𐍄𐌰𐌽𐍃	grētans 				
+cry	participle			𐌲𐍂𐌴𐍄𐌰𐌽𐌳𐍃	grētands 	𐌲𐍂𐌴𐍄𐌰𐌽𐍃	grētans 	—	—		
 blow	infinitive			𐍅𐌰𐌹𐌰𐌽	waian	𐍅𐌰𐌹𐌰𐌽	waian	𐍅𐌰𐌹𐌰𐌽	waian		
 blow	indicative	1	singular	𐍅𐌰𐌹𐌰	waia	𐍅𐌰𐌹𐍅𐍉	waiwō	𐍅𐌰𐌹𐌰𐌳𐌰	waiada		
 blow	indicative	2	singular	𐍅𐌰𐌹𐌹𐍃	waiis	𐍅𐌰𐌹𐍅𐍉𐍄	waiwōt	𐍅𐌰𐌹𐌰𐌶𐌰	waiaza		
 blow	indicative	3	singular	𐍅𐌰𐌹𐌹𐌸	waiiþ	𐍅𐌰𐌹𐍅𐍉	waiwō	𐍅𐌰𐌹𐌰𐌳𐌰	waiada		
 blow	indicative	1	dual	𐍅𐌰𐌹𐍉𐍃	waiōs	𐍅𐌰𐌹𐍅𐍉𐌿	waiwōu	—	—		
-blow	indicative	2	dual	𐍅𐌰𐌹𐌰𐍄𐍃	waiats	𐍅𐌰𐌹𐍅𐍉𐌿𐍄𐍃	waiwōuts				
+blow	indicative	2	dual	𐍅𐌰𐌹𐌰𐍄𐍃	waiats	𐍅𐌰𐌹𐍅𐍉𐌿𐍄𐍃	waiwōuts	—	—		
 blow	indicative	1	plural	𐍅𐌰𐌹𐌰𐌼	waiam	𐍅𐌰𐌹𐍅𐍉𐌿𐌼	waiwōum	𐍅𐌰𐌹𐌰𐌽𐌳𐌰	waianda		
 blow	indicative	2	plural	𐍅𐌰𐌹𐌹𐌸	waiiþ	𐍅𐌰𐌹𐍅𐍉𐌿𐌸	waiwōuþ	𐍅𐌰𐌹𐌰𐌽𐌳𐌰	waianda		
 blow	indicative	3	plural	𐍅𐌰𐌹𐌰𐌽𐌳	waiand	𐍅𐌰𐌹𐍅𐍉𐌿𐌽	waiwōun	𐍅𐌰𐌹𐌰𐌽𐌳𐌰	waianda		
@@ -1279,7 +1279,7 @@ blow	subjunctive	1	singular	𐍅𐌰𐌹𐌰𐌿	waiau	𐍅𐌰𐌹𐍅𐍉𐌾�
 blow	subjunctive	2	singular	𐍅𐌰𐌹𐌰𐌹𐍃	waiais	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐍃	waiwōeis	𐍅𐌰𐌹𐌰𐌹𐌶𐌰𐌿	waiaizau		
 blow	subjunctive	3	singular	𐍅𐌰𐌹𐌰𐌹	waiai	𐍅𐌰𐌹𐍅𐍉𐌹	waiwōi	𐍅𐌰𐌹𐌰𐌹𐌳𐌰𐌿	waiaidau		
 blow	subjunctive	1	dual	𐍅𐌰𐌹𐌰𐌹𐍅𐌰	waiaiwa	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐍅𐌰	waiwōeiwa	—	—		
-blow	subjunctive	2	dual	𐍅𐌰𐌹𐌰𐌹𐍄𐍃	waiaits	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐍄𐍃	waiwōeits				
+blow	subjunctive	2	dual	𐍅𐌰𐌹𐌰𐌹𐍄𐍃	waiaits	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐍄𐍃	waiwōeits	—	—		
 blow	subjunctive	1	plural	𐍅𐌰𐌹𐌰𐌹𐌼𐌰	waiaima	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐌼𐌰	waiwōeima	𐍅𐌰𐌹𐌰𐌹𐌽𐌳𐌰𐌿	waiaindau		
 blow	subjunctive	2	plural	𐍅𐌰𐌹𐌰𐌹𐌸	waiaiþ	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐌸	waiwōeiþ	𐍅𐌰𐌹𐌰𐌹𐌽𐌳𐌰𐌿	waiaindau		
 blow	subjunctive	3	plural	𐍅𐌰𐌹𐌰𐌹𐌽𐌰	waiaina	𐍅𐌰𐌹𐍅𐍉𐌴𐌹𐌽𐌰	waiwōeina 	𐍅𐌰𐌹𐌰𐌹𐌽𐌳𐌰𐌿	waiaindau 		
@@ -1288,4 +1288,4 @@ blow	imperative	3	singular	𐍅𐌰𐌹𐌰𐌳𐌰𐌿	waiadau	—	—	—	—
 blow	imperative	2	dual	𐍅𐌰𐌹𐌰𐍄𐍃	waiats	—	—	—	—		
 blow	imperative	2	plural	𐍅𐌰𐌹𐌹𐌸	waiiþ	—	—	—	—		
 blow	imperative	3	plural	𐍅𐌰𐌹𐌰𐌽𐌳𐌰𐌿	waiandau	—	—	—	—		
-blow	participle			𐍅𐌰𐌹𐌰𐌽𐌳𐍃	waiands 	𐍅𐌰𐌹𐌰𐌽𐍃	waians 				
+blow	participle			𐍅𐌰𐌹𐌰𐌽𐌳𐍃	waiands 	𐍅𐌰𐌹𐌰𐌽𐍃	waians 	—	—		
