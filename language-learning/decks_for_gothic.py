@@ -265,19 +265,21 @@ finite_tense_progress_traversal = parse.termpath(
     past     atelic
     ''')
 
-mood_aspect_tense_whitelist = parse.termmask(
-    'mood_aspect_tense_whitelist', 
-    'tense   progress        mood',
+mood_aspect_tense_voice_whitelist = parse.termmask(
+    'mood_aspect_tense_voice_whitelist', 
+    'tense   progress  voice  mood',
     '''
-     present  atelic      indicative
-     present  atelic      subjunctive
-     present  atelic      imperative
-     past     atelic      indicative
-     past     atelic      subjunctive
+     present  atelic  active   indicative
+     past     atelic  active   indicative
+     present  atelic  active   imperative
+     present  atelic  active   subjunctive
+     past     atelic  active   subjunctive
+     present  atelic  passive  indicative
+     present  atelic  passive  subjunctive
     ''')
 
 mood_person_blacklist = parse.termmask(
-    'mood_aspect_tense_whitelist', 
+    'mood_aspect_tense_blacklist', 
     'person   mood',
     '''
      1  imperative
@@ -376,9 +378,9 @@ tense_progress_mood_voice_verb_traversal = (
     ((((
           axis['valency']
         * finite_tense_progress_traversal
-        * axis['mood'])
-        & mood_aspect_tense_whitelist)
+        * axis['mood']
         * axis['voice'])
+        & mood_aspect_tense_voice_whitelist))
         * axis['verb'])
 ) * constant['subject'] 
 
