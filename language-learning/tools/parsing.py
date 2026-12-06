@@ -76,6 +76,12 @@ class TokenParsing:
     def token_from_tokenpoint(self, name, header, body=''):
         assert not body, "support for `body` parameter is not currently implemented"
         return DictLookup(name, self.tokenindexing(header), self.text_from_token(body))
+    def tokenpoint_from_tokenpoint(self, name, header, body):
+        (keyheader, valueheader) = header.split(':')
+        keycount = len(self.tokens(keyheader))
+        return DictLookup(name, self.tokenindexing(keyheader),
+            {tokenpoint[:keycount]: dict(zip(self.tokens(valueheader), tokenpoint[keycount:]))
+             for tokenpoint in self.tokenpoints(body)})
 
 
 class TermParsing(TokenParsing):
@@ -203,6 +209,12 @@ class TermParsing(TokenParsing):
     def token_from_termpoint(self, name, header, body=''):
         assert not body, "support for `body` parameter is not currently implemented"
         return DictLookup(name, self.termindexing(header), {})
+    def termpoint_from_termpoint(self, name, header, body):
+        (keyheader, valueheader) = header.split(':')
+        keycount = len(self.termaxes(keyheader))
+        return DictLookup(name, self.termindexing(keyheader),
+            {termpoint[:keycount]: dict(zip(self.termaxes(valueheader), termpoint[keycount:]))
+             for termpoint in self.termpoints(body)})
 
 class ListParsing:
     '''

@@ -321,6 +321,16 @@ correlative_traversal = parse.tokenpath(
     demonstrative distal   thing  3 plural   neuter    nonhuman
     ''')
 
+# adjectives take the weak declension when definite and the strong declension otherwise
+# (adefinite has no entry, so it is dropped from anything that this lookup is composed with)
+definiteness_strength_lookup = parse.termpoint_from_termpoint(
+    'definiteness_strength_lookup', 
+    'definiteness : strength',
+    '''
+    definite    weak
+    indefinite  strong
+    ''')
+
 gender_agreement_traversal = parse.tokenpath(
     'gender_agreement_traversal', 
     'gender noun',
@@ -592,13 +602,13 @@ write('flashcards/germanic/old-english/adjective-agreement.html',
             ((  axis['number']
              * gender_agreement_traversal
              * declension_noun_traversal
-             * axis['strength']
+             * definiteness_strength_lookup(axis['definiteness'])
              * axis['adjective'])
             & noun_template_whitelist)
         ),
         tag_templates ={
             'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
-            'test'       : parse.term_from_termaxis('lexical definite'),
+            'test'       : parse.term_from_termaxis('lexical'),
         },
     ))
 
