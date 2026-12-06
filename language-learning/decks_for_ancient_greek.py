@@ -149,7 +149,9 @@ foreign_language = Language(
     rule_tools,
     RuleFormatting(),
     substitutions = [
-        {'n': definiteness}, # Greek needs annotations to simplify the definition of articles
+        # {'n': definiteness}, 
+        # sources stress that the language had no definite articles,
+        # though Gothic had a demonstrative that could function as one
     ]
 )
 

@@ -17,11 +17,12 @@ class InflectionFormatting:
 
 class ListSemantics:
     """
-    `ListSemantics` is a library of functions that all relevant aspects of semantics in the application,
-    where semantics is defined as the language specific grammatical decisions 
-    that are made by a speaker to convey their intended language-agnostic meaning.
-    In this library, the grammatical decisions made by a speaker are expressed in terms of a single grammatical tag, 
-    such as "subjunctive", "ablative", or "perfective".
+    `ListSemantics` is a library of functions that represent maps 
+    from a larger language-agnostic meaning space to language-specific grammatical tags.
+    To illustrate, meanings such as "moving away from a noun's location", 
+    or "action dependant on a condition", or "action that has finished"
+    can be mapped in certain languages to grammatical tags such as 
+    "ablative", or "subjunctive", or "perfective", respectively.
     The intended meaning of the speaker is expressed in terms of a seme,
     which can indicate many things such as the probability of a event, 
     the motion of a subject with respect to an object, or whether an event has finished.

@@ -1,380 +1,509 @@
-*	*	*	*	masculine	masculine	feminine	feminine	neuter	neuter
-*	*	*	*	gothic	latin	gothic	latin	gothic	latin
-first		singular	nominative	𐍆𐍂𐌿𐌼𐌰	fruma	𐍆𐍂𐌿𐌼𐌴𐌹	frumei	𐍆𐍂𐌿𐌼𐍉	frumō
-first		singular	accusative	𐍆𐍂𐌿𐌼𐌰𐌽	fruman	𐍆𐍂𐌿𐌼𐌴𐌹𐌽	frumein	𐍆𐍂𐌿𐌼𐍉	frumō
-first		singular	genitive	𐍆𐍂𐌿𐌼𐌹𐌽𐍃	frumins	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐌹𐌽𐍃	frumins
-first		singular	dative	𐍆𐍂𐌿𐌼𐌹𐌽	frumin	𐍆𐍂𐌿𐌼𐌴𐌹𐌽	frumein	𐍆𐍂𐌿𐌼𐌹𐌽	frumin
-first		dual	nominative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna
-first		dual	accusative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna
-first		dual	genitive	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍉	frumeinō	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē
-first		dual	dative	𐍆𐍂𐌿𐌼𐌰𐌼	frumam	𐍆𐍂𐌿𐌼𐌴𐌹𐌼	frumeim	𐍆𐍂𐌿𐌼𐌰𐌼	frumam
-first		plural	nominative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna
-first		plural	accusative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna
-first		plural	genitive	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍉	frumeinō	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē
-first		plural	dative	𐍆𐍂𐌿𐌼𐌰𐌼	frumam	𐍆𐍂𐌿𐌼𐌴𐌹𐌼	frumeim	𐍆𐍂𐌿𐌼𐌰𐌼	frumam
-third		singular	nominative	𐌸𐍂𐌹𐌳𐌾𐌰	þridja	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō
-third		singular	accusative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽	þridjan	𐌸𐍂𐌹𐌳𐌾𐍉𐌽	þridjōn	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō
-third		singular	genitive	𐌸𐍂𐌹𐌳𐌾𐌹𐌽𐍃	þridjins	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐌹𐌽𐍃	þridjins
-third		singular	dative	𐌸𐍂𐌹𐌳𐌾𐌹𐌽	þridjin	𐌸𐍂𐌹𐌳𐌾𐍉𐌽	þridjōn	𐌸𐍂𐌹𐌳𐌾𐌹𐌽	þridjin
-third		dual	nominative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna
-third		dual	accusative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna
-third		dual	genitive	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍉	þridjōnō	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē
-third		dual	dative	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam	𐌸𐍂𐌹𐌳𐌾𐍉𐌼	þridjōm	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam
-third		plural	nominative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna
-third		plural	accusative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna
-third		plural	genitive	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍉	þridjōnō	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē
-third		plural	dative	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam	𐌸𐍂𐌹𐌳𐌾𐍉𐌼	þridjōm	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam
-big	indefinite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐍃	mikils	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata
-big	indefinite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌰	mikilana	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata
-big	indefinite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉𐍃	mikilaizōs	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis
-big	indefinite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma
-big	indefinite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-big	indefinite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-big	indefinite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē
-big	indefinite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim
-big	indefinite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-big	indefinite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-big	indefinite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē
-big	indefinite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim
-big	definite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-big	definite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-big	definite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins
-big	definite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin
-big	definite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-big	definite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-big	definite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē
-big	definite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam
-big	definite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-big	definite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-big	definite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē
-big	definite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam
-big		singular	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-big		dual	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-big		plural	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large	indefinite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐍃	mikils	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata
-large	indefinite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌰	mikilana	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata
-large	indefinite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉𐍃	mikilaizōs	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis
-large	indefinite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma
-large	indefinite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-large	indefinite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-large	indefinite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē
-large	indefinite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim
-large	indefinite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-large	indefinite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila
-large	indefinite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē
-large	indefinite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim
-large	definite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-large	definite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-large	definite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins
-large	definite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin
-large	definite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large	definite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large	definite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē
-large	definite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam
-large	definite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large	definite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large	definite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē
-large	definite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam
-large		singular	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō
-large		dual	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-large		plural	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna
-small	indefinite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐍃	leitils	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata
-small	indefinite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌰	leitilana	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata
-small	indefinite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉𐍃	leitilaizōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis
-small	indefinite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma
-small	indefinite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-small	indefinite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-small	indefinite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē
-small	indefinite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim
-small	indefinite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-small	indefinite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-small	indefinite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē
-small	indefinite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim
-small	definite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-small	definite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-small	definite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins
-small	definite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin
-small	definite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-small	definite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-small	definite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē
-small	definite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam
-small	definite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-small	definite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-small	definite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē
-small	definite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam
-small		singular	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-small		dual	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-small		plural	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little	indefinite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐍃	leitils	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata
-little	indefinite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌰	leitilana	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata
-little	indefinite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉𐍃	leitilaizōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis
-little	indefinite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma
-little	indefinite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-little	indefinite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-little	indefinite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē
-little	indefinite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim
-little	indefinite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-little	indefinite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila
-little	indefinite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē
-little	indefinite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim
-little	definite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-little	definite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-little	definite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins
-little	definite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin
-little	definite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little	definite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little	definite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē
-little	definite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam
-little	definite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little	definite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little	definite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē
-little	definite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam
-little		singular	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō
-little		dual	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-little		plural	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna
-strong	indefinite	singular	nominative	𐍃𐍅𐌹𐌽𐌸𐍃	swinþs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸, 𐍃𐍅𐌹𐌽𐌸𐌰𐍄𐌰	swinþ, swinþata
-strong	indefinite	singular	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌰	swinþana	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸, 𐍃𐍅𐌹𐌽𐌸𐌰𐍄𐌰	swinþ, swinþata
-strong	indefinite	singular	genitive	𐍃𐍅𐌹𐌽𐌸𐌹𐍃	swinþis	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉𐍃	swinþaizōs	𐍃𐍅𐌹𐌽𐌸𐌹𐍃	swinþis
-strong	indefinite	singular	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼𐌼𐌰	swinþamma	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐌰𐌼𐌼𐌰	swinþamma
-strong	indefinite	dual	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa
-strong	indefinite	dual	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa
-strong	indefinite	dual	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉	swinþaizō	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē
-strong	indefinite	dual	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim
-strong	indefinite	plural	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa
-strong	indefinite	plural	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa
-strong	indefinite	plural	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉	swinþaizō	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē
-strong	indefinite	plural	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim
-strong	definite	singular	nominative	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō
-strong	definite	singular	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽	swinþan	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō
-strong	definite	singular	genitive	𐍃𐍅𐌹𐌽𐌸𐌹𐌽𐍃	swinþins	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐌹𐌽𐍃	swinþins
-strong	definite	singular	dative	𐍃𐍅𐌹𐌽𐌸𐌹𐌽	swinþin	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐌹𐌽	swinþin
-strong	definite	dual	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-strong	definite	dual	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-strong	definite	dual	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍉	swinþōnō	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē
-strong	definite	dual	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam	𐍃𐍅𐌹𐌽𐌸𐍉𐌼	swinþōm	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam
-strong	definite	plural	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-strong	definite	plural	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-strong	definite	plural	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍉	swinþōnō	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē
-strong	definite	plural	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam	𐍃𐍅𐌹𐌽𐌸𐍉𐌼	swinþōm	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam
-strong		singular	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽	swinþan	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō
-strong		dual	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-strong		plural	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna
-good	indefinite	singular	nominative	𐌲𐍉𐌸𐍃	gōþs	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌸, 𐌲𐍉𐌳𐌰𐍄𐌰	gōþ, gōdata
-good	indefinite	singular	accusative	𐌲𐍉𐌳𐌰𐌽𐌰	gōdana	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌸, 𐌲𐍉𐌳𐌰𐍄𐌰	gōþ, gōdata
-good	indefinite	singular	genitive	𐌲𐍉𐌳𐌹𐍃	gōdis	𐌲𐍉𐌳𐌰𐌹𐌶𐍉𐍃	gōdaizōs	𐌲𐍉𐌳𐌹𐍃	gōdis
-good	indefinite	singular	dative	𐌲𐍉𐌳𐌰𐌼𐌼𐌰	gōdamma	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐌰𐌼𐌼𐌰	gōdamma
-good	indefinite	dual	nominative	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda
-good	indefinite	dual	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda
-good	indefinite	dual	genitive	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē	𐌲𐍉𐌳𐌰𐌹𐌶𐍉	gōdaizō	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē
-good	indefinite	dual	dative	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim
-good	indefinite	plural	nominative	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda
-good	indefinite	plural	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda
-good	indefinite	plural	genitive	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē	𐌲𐍉𐌳𐌰𐌹𐌶𐍉	gōdaizō	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē
-good	indefinite	plural	dative	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim
-good	definite	singular	nominative	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌳𐍉	gōdō	𐌲𐍉𐌳𐍉	gōdō
-good	definite	singular	accusative	𐌲𐍉𐌳𐌰𐌽	gōdan	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐍉	gōdō
-good	definite	singular	genitive	𐌲𐍉𐌳𐌹𐌽𐍃	gōdins	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐌹𐌽𐍃	gōdins
-good	definite	singular	dative	𐌲𐍉𐌳𐌹𐌽	gōdin	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐌹𐌽	gōdin
-good	definite	dual	nominative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-good	definite	dual	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-good	definite	dual	genitive	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē	𐌲𐍉𐌳𐍉𐌽𐍉	gōdōnō	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē
-good	definite	dual	dative	𐌲𐍉𐌳𐌰𐌼	gōdam	𐌲𐍉𐌳𐍉𐌼	gōdōm	𐌲𐍉𐌳𐌰𐌼	gōdam
-good	definite	plural	nominative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-good	definite	plural	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-good	definite	plural	genitive	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē	𐌲𐍉𐌳𐍉𐌽𐍉	gōdōnō	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē
-good	definite	plural	dative	𐌲𐍉𐌳𐌰𐌼	gōdam	𐌲𐍉𐌳𐍉𐌼	gōdōm	𐌲𐍉𐌳𐌰𐌼	gōdam
-good		singular	vocative	𐌲𐍉𐌳𐌰𐌽	gōdan	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐍉	gōdō
-good		dual	vocative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-good		plural	vocative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna
-bad	indefinite	singular	nominative	𐌿𐌱𐌹𐌻𐍃	ubils	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻, 𐌿𐌱𐌹𐌻𐌰𐍄𐌰	ubil, ubilata
-bad	indefinite	singular	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐌰	ubilana	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻, 𐌿𐌱𐌹𐌻𐌰𐍄𐌰	ubil, ubilata
-bad	indefinite	singular	genitive	𐌿𐌱𐌹𐌻𐌹𐍃	ubilis	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉𐍃	ubilaizōs	𐌿𐌱𐌹𐌻𐌹𐍃	ubilis
-bad	indefinite	singular	dative	𐌿𐌱𐌹𐌻𐌰𐌼𐌼𐌰	ubilamma	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐌰𐌼𐌼𐌰	ubilamma
-bad	indefinite	dual	nominative	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila
-bad	indefinite	dual	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila
-bad	indefinite	dual	genitive	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉	ubilaizō	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē
-bad	indefinite	dual	dative	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim
-bad	indefinite	plural	nominative	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila
-bad	indefinite	plural	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila
-bad	indefinite	plural	genitive	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉	ubilaizō	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē
-bad	indefinite	plural	dative	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim
-bad	definite	singular	nominative	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻𐍉	ubilō	𐌿𐌱𐌹𐌻𐍉	ubilō
-bad	definite	singular	accusative	𐌿𐌱𐌹𐌻𐌰𐌽	ubilan	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐍉	ubilō
-bad	definite	singular	genitive	𐌿𐌱𐌹𐌻𐌹𐌽𐍃	ubilins	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐌹𐌽𐍃	ubilins
-bad	definite	singular	dative	𐌿𐌱𐌹𐌻𐌹𐌽	ubilin	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐌹𐌽	ubilin
-bad	definite	dual	nominative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-bad	definite	dual	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-bad	definite	dual	genitive	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē	𐌿𐌱𐌹𐌻𐍉𐌽𐍉	ubilōnō	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē
-bad	definite	dual	dative	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam	𐌿𐌱𐌹𐌻𐍉𐌼	ubilōm	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam
-bad	definite	plural	nominative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-bad	definite	plural	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-bad	definite	plural	genitive	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē	𐌿𐌱𐌹𐌻𐍉𐌽𐍉	ubilōnō	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē
-bad	definite	plural	dative	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam	𐌿𐌱𐌹𐌻𐍉𐌼	ubilōm	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam
-bad		singular	vocative	𐌿𐌱𐌹𐌻𐌰𐌽	ubilan	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐍉	ubilō
-bad		dual	vocative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-bad		plural	vocative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna
-angry	indefinite	singular	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐍃	þwairhs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷, 𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐍄𐌰	þwairh, þwairhata
-angry	indefinite	singular	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌰	þwairhana	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷, 𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐍄𐌰	þwairh, þwairhata
-angry	indefinite	singular	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐍃	þwairhis	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉𐍃	þwairhaizōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐍃	þwairhis
-angry	indefinite	singular	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼𐌼𐌰	þwairhamma	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼𐌼𐌰	þwairhamma
-angry	indefinite	dual	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha
-angry	indefinite	dual	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha
-angry	indefinite	dual	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉	þwairhaizō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē
-angry	indefinite	dual	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim
-angry	indefinite	plural	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha
-angry	indefinite	plural	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha
-angry	indefinite	plural	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉	þwairhaizō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē
-angry	indefinite	plural	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim
-angry	definite	singular	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō
-angry	definite	singular	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽	þwairhan	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō
-angry	definite	singular	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽𐍃	þwairhins	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽𐍃	þwairhins
-angry	definite	singular	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽	þwairhin	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽	þwairhin
-angry	definite	dual	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-angry	definite	dual	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-angry	definite	dual	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍉	þwairhōnō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē
-angry	definite	dual	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌼	þwairhōm	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham
-angry	definite	plural	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-angry	definite	plural	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-angry	definite	plural	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍉	þwairhōnō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē
-angry	definite	plural	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌼	þwairhōm	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham
-angry		singular	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽	þwairhan	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō
-angry		dual	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-angry		plural	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna
-sad	indefinite	singular	nominative	𐌲𐌰𐌿𐍂𐍃	gaurs	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂, 𐌲𐌰𐌿𐍂𐌰𐍄𐌰	gaur, gaurata
-sad	indefinite	singular	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐌰	gaurana	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂, 𐌲𐌰𐌿𐍂𐌰𐍄𐌰	gaur, gaurata
-sad	indefinite	singular	genitive	𐌲𐌰𐌿𐍂𐌹𐍃	gauris	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉𐍃	gauraizōs	𐌲𐌰𐌿𐍂𐌹𐍃	gauris
-sad	indefinite	singular	dative	𐌲𐌰𐌿𐍂𐌰𐌼𐌼𐌰	gauramma	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐌰𐌼𐌼𐌰	gauramma
-sad	indefinite	dual	nominative	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura
-sad	indefinite	dual	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura
-sad	indefinite	dual	genitive	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉	gauraizō	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē
-sad	indefinite	dual	dative	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim
-sad	indefinite	plural	nominative	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura
-sad	indefinite	plural	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura
-sad	indefinite	plural	genitive	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉	gauraizō	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē
-sad	indefinite	plural	dative	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim
-sad	definite	singular	nominative	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂𐍉	gaurō	𐌲𐌰𐌿𐍂𐍉	gaurō
-sad	definite	singular	accusative	𐌲𐌰𐌿𐍂𐌰𐌽	gauran	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐍉	gaurō
-sad	definite	singular	genitive	𐌲𐌰𐌿𐍂𐌹𐌽𐍃	gaurins	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐌹𐌽𐍃	gaurins
-sad	definite	singular	dative	𐌲𐌰𐌿𐍂𐌹𐌽	gaurin	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐌹𐌽	gaurin
-sad	definite	dual	nominative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-sad	definite	dual	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-sad	definite	dual	genitive	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē	𐌲𐌰𐌿𐍂𐍉𐌽𐍉	gaurōnō	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē
-sad	definite	dual	dative	𐌲𐌰𐌿𐍂𐌰𐌼	gauram	𐌲𐌰𐌿𐍂𐍉𐌼	gaurōm	𐌲𐌰𐌿𐍂𐌰𐌼	gauram
-sad	definite	plural	nominative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-sad	definite	plural	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-sad	definite	plural	genitive	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē	𐌲𐌰𐌿𐍂𐍉𐌽𐍉	gaurōnō	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē
-sad	definite	plural	dative	𐌲𐌰𐌿𐍂𐌰𐌼	gauram	𐌲𐌰𐌿𐍂𐍉𐌼	gaurōm	𐌲𐌰𐌿𐍂𐌰𐌼	gauram
-sad		singular	vocative	𐌲𐌰𐌿𐍂𐌰𐌽	gauran	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐍉	gaurō
-sad		dual	vocative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-sad		plural	vocative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna
-bright	indefinite	singular	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐍃	bairhts	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄, 𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐍄𐌰	bairht, bairhtata
-bright	indefinite	singular	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌰	bairhtana	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄, 𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐍄𐌰	bairht, bairhtata
-bright	indefinite	singular	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐍃	bairhtis	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉𐍃	bairhtaizōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐍃	bairhtis
-bright	indefinite	singular	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼𐌼𐌰	bairhtamma	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼𐌼𐌰	bairhtamma
-bright	indefinite	dual	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta
-bright	indefinite	dual	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta
-bright	indefinite	dual	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉	bairhtaizō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē
-bright	indefinite	dual	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim
-bright	indefinite	plural	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta
-bright	indefinite	plural	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta
-bright	indefinite	plural	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉	bairhtaizō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē
-bright	indefinite	plural	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim
-bright	definite	singular	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō
-bright	definite	singular	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽	bairhtan	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō
-bright	definite	singular	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽𐍃	bairhtins	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽𐍃	bairhtins
-bright	definite	singular	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽	bairhtin	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽	bairhtin
-bright	definite	dual	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-bright	definite	dual	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-bright	definite	dual	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍉	bairhtōnō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē
-bright	definite	dual	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌼	bairhtōm	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam
-bright	definite	plural	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-bright	definite	plural	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-bright	definite	plural	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍉	bairhtōnō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē
-bright	definite	plural	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌼	bairhtōm	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam
-bright		singular	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽	bairhtan	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō
-bright		dual	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-bright		plural	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna
-many	indefinite	singular	nominative	𐌼𐌰𐌽𐌰𐌲𐍃	manags	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲, 𐌼𐌰𐌽𐌰𐌲𐌰𐍄𐌰	manag, managata
-many	indefinite	singular	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌰	managana	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲, 𐌼𐌰𐌽𐌰𐌲𐌰𐍄𐌰	manag, managata
-many	indefinite	singular	genitive	𐌼𐌰𐌽𐌰𐌲𐌹𐍃	managis	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉𐍃	managaizōs	𐌼𐌰𐌽𐌰𐌲𐌹𐍃	managis
-many	indefinite	singular	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼𐌼𐌰	managamma	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐌰𐌼𐌼𐌰	managamma
-many	indefinite	dual	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa
-many	indefinite	dual	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa
-many	indefinite	dual	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉	managaizō	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē
-many	indefinite	dual	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim
-many	indefinite	plural	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa
-many	indefinite	plural	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa
-many	indefinite	plural	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉	managaizō	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē
-many	indefinite	plural	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim
-many	definite	singular	nominative	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲𐍉	managō	𐌼𐌰𐌽𐌰𐌲𐍉	managō
-many	definite	singular	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽	managan	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐍉	managō
-many	definite	singular	genitive	𐌼𐌰𐌽𐌰𐌲𐌹𐌽𐍃	managins	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐌹𐌽𐍃	managins
-many	definite	singular	dative	𐌼𐌰𐌽𐌰𐌲𐌹𐌽	managin	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐌹𐌽	managin
-many	definite	dual	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-many	definite	dual	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-many	definite	dual	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍉	managōnō	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē
-many	definite	dual	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam	𐌼𐌰𐌽𐌰𐌲𐍉𐌼	managōm	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam
-many	definite	plural	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-many	definite	plural	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-many	definite	plural	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍉	managōnō	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē
-many	definite	plural	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam	𐌼𐌰𐌽𐌰𐌲𐍉𐌼	managōm	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam
-many		singular	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽	managan	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐍉	managō
-many		dual	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-many		plural	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna
-red	indefinite	singular	nominative	𐍂𐌰𐌿𐌸𐍃	rauþs	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌸, 𐍂𐌰𐌿𐌳𐌰𐍄𐌰	rauþ, raudata
-red	indefinite	singular	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐌰	raudana	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌸, 𐍂𐌰𐌿𐌳𐌰𐍄𐌰	rauþ, raudata
-red	indefinite	singular	genitive	𐍂𐌰𐌿𐌳𐌹𐍃	raudis	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉𐍃	raudaizōs	𐍂𐌰𐌿𐌳𐌹𐍃	raudis
-red	indefinite	singular	dative	𐍂𐌰𐌿𐌳𐌰𐌼𐌼𐌰	raudamma	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐌰𐌼𐌼𐌰	raudamma
-red	indefinite	dual	nominative	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda
-red	indefinite	dual	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda
-red	indefinite	dual	genitive	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉	raudaizō	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē
-red	indefinite	dual	dative	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim
-red	indefinite	plural	nominative	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda
-red	indefinite	plural	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda
-red	indefinite	plural	genitive	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉	raudaizō	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē
-red	indefinite	plural	dative	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim
-red	definite	singular	nominative	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌳𐍉	raudō	𐍂𐌰𐌿𐌳𐍉	raudō
-red	definite	singular	accusative	𐍂𐌰𐌿𐌳𐌰𐌽	raudan	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐍉	raudō
-red	definite	singular	genitive	𐍂𐌰𐌿𐌳𐌹𐌽𐍃	raudins	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐌹𐌽𐍃	raudins
-red	definite	singular	dative	𐍂𐌰𐌿𐌳𐌹𐌽	raudin	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐌹𐌽	raudin
-red	definite	dual	nominative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-red	definite	dual	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-red	definite	dual	genitive	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē	𐍂𐌰𐌿𐌳𐍉𐌽𐍉	raudōnō	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē
-red	definite	dual	dative	𐍂𐌰𐌿𐌳𐌰𐌼	raudam	𐍂𐌰𐌿𐌳𐍉𐌼	raudōm	𐍂𐌰𐌿𐌳𐌰𐌼	raudam
-red	definite	plural	nominative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-red	definite	plural	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-red	definite	plural	genitive	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē	𐍂𐌰𐌿𐌳𐍉𐌽𐍉	raudōnō	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē
-red	definite	plural	dative	𐍂𐌰𐌿𐌳𐌰𐌼	raudam	𐍂𐌰𐌿𐌳𐍉𐌼	raudōm	𐍂𐌰𐌿𐌳𐌰𐌼	raudam
-red		singular	vocative	𐍂𐌰𐌿𐌳𐌰𐌽	raudan	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐍉	raudō
-red		dual	vocative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-red		plural	vocative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna
-well	indefinite	singular	nominative	𐌷𐌰𐌹𐌻𐍃	hails	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻, 𐌷𐌰𐌹𐌻𐌰𐍄𐌰	hail, hailata
-well	indefinite	singular	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐌰	hailana	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻, 𐌷𐌰𐌹𐌻𐌰𐍄𐌰	hail, hailata
-well	indefinite	singular	genitive	𐌷𐌰𐌹𐌻𐌹𐍃	hailis	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉𐍃	hailaizōs	𐌷𐌰𐌹𐌻𐌹𐍃	hailis
-well	indefinite	singular	dative	𐌷𐌰𐌹𐌻𐌰𐌼𐌼𐌰	hailamma 	𐌷𐌰𐌹𐌻𐌰𐌹	hailai 	𐌷𐌰𐌹𐌻𐌰𐌼𐌼𐌰	hailamma 
-well	indefinite	dual	nominative	𐌷𐌰𐌹𐌻𐌰𐌹	hailai	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila
-well	indefinite	dual	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila
-well	indefinite	dual	genitive	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉	hailaizō	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē
-well	indefinite	dual	dative	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 
-well	indefinite	plural	nominative	𐌷𐌰𐌹𐌻𐌰𐌹	hailai	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila
-well	indefinite	plural	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila
-well	indefinite	plural	genitive	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉	hailaizō	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē
-well	indefinite	plural	dative	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 
-well	definite	singular	nominative	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻𐍉	hailō	𐌷𐌰𐌹𐌻𐍉	hailō
-well	definite	singular	accusative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō
-well	definite	singular	genitive	𐌷𐌰𐌹𐌻𐌹𐌽𐍃	hailins	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐌹𐌽𐍃	hailins
-well	definite	singular	dative	𐌷𐌰𐌹𐌻𐌹𐌽	hailin	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐌹𐌽	hailin
-well	definite	dual	nominative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-well	definite	dual	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-well	definite	dual	genitive	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē	𐌷𐌰𐌹𐌻𐍉𐌽𐍉	hailōnō	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē
-well	definite	dual	dative	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 	𐌷𐌰𐌹𐌻𐍉𐌼	hailōm 	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 
-well	definite	plural	nominative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-well	definite	plural	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-well	definite	plural	genitive	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē	𐌷𐌰𐌹𐌻𐍉𐌽𐍉	hailōnō	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē
-well	definite	plural	dative	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 	𐌷𐌰𐌹𐌻𐍉𐌼	hailōm 	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 
-well		singular	vocative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō
-well		dual	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-well		plural	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-hello		singular	vocative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō
-hello		dual	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
-hello		plural	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna
+*	*	*	*	masculine	masculine	feminine	feminine	neuter	neuter									
+*	*	*	*	gothic	latin	gothic	latin	gothic	latin									
+the		singular	nominative	𐍃𐌰	sa	𐍃𐍉	so	𐌸𐌰𐍄𐌰	þata									
+the		singular	vocative	𐌸𐌰𐌽𐌰	þana	𐌸𐍉	þo	𐌸𐌰𐍄𐌰	þata									
+the		singular	accusative	𐌸𐌰𐌽𐌰	þana	𐌸𐍉	þo	𐌸𐌰𐍄𐌰	þata									
+the		singular	genitive	𐌸𐌹𐍃	þis	𐌸𐌹𐌶𐍉𐍃	þizos	𐌸𐌹𐍃	þis									
+the		singular	dative	𐌸𐌰𐌼𐌼𐌰 	þamma	𐌸𐌹𐌶𐌰𐌹 	þizai	𐌸𐌰𐌼𐌼𐌰 	þamma									
+the		dual	nominative	𐌸𐌰𐌹	þai	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		dual	vocative	𐌸𐌰𐌹	þai	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		dual	accusative	𐌸𐌰𐌽𐍃	þans	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		dual	genitive	𐌸𐌹𐌶𐌴	þize	𐌸𐌹𐌶𐍉	þizo	𐌸𐌹𐌶𐌴	þize									
+the		dual	dative	𐌸𐌰𐌹𐌼 	þaim	𐌸𐌰𐌹𐌼 	þaim	𐌸𐌰𐌹𐌼 	þaim									
+the		plural	nominative	𐌸𐌰𐌹	þai	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		plural	vocative	𐌸𐌰𐌹	þai	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		plural	accusative	𐌸𐌰𐌽𐍃	þans	𐌸𐍉𐍃	þos	𐌸𐍉	þo									
+the		plural	genitive	𐌸𐌹𐌶𐌴	þize	𐌸𐌹𐌶𐍉	þizo	𐌸𐌹𐌶𐌴	þize									
+the		plural	dative	𐌸𐌰𐌹𐌼 	þaim	𐌸𐌰𐌹𐌼 	þaim	𐌸𐌰𐌹𐌼 	þaim									
+first		singular	nominative	𐍆𐍂𐌿𐌼𐌰	fruma	𐍆𐍂𐌿𐌼𐌴𐌹	frumei	𐍆𐍂𐌿𐌼𐍉	frumō									
+first		singular	vocative	fruman	𐍆𐍂𐌿𐌼𐌰𐌽	𐍆𐍂𐌿𐌼𐌴𐌹𐌽	frumein	𐍆𐍂𐌿𐌼𐍉	frumō									
+first		singular	accusative	fruman	𐍆𐍂𐌿𐌼𐌰𐌽	𐍆𐍂𐌿𐌼𐌴𐌹𐌽	frumein	𐍆𐍂𐌿𐌼𐍉	frumō									
+first		singular	genitive	𐍆𐍂𐌿𐌼𐌹𐌽𐍃	frumins	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐌹𐌽𐍃	frumins									
+first		singular	dative	𐍆𐍂𐌿𐌼𐌹𐌽	frumin	𐍆𐍂𐌿𐌼𐌴𐌹𐌽	frumein	𐍆𐍂𐌿𐌼𐌹𐌽	frumin									
+first		dual	nominative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		dual	vocative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		dual	accusative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		dual	genitive	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍉	frumeinō	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē									
+first		dual	dative	𐍆𐍂𐌿𐌼𐌰𐌼	frumam	𐍆𐍂𐌿𐌼𐌴𐌹𐌼	frumeim	𐍆𐍂𐌿𐌼𐌰𐌼	frumam									
+first		plural	nominative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		plural	vocative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		plural	accusative	𐍆𐍂𐌿𐌼𐌰𐌽𐍃	frumans	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍃	frumeins	𐍆𐍂𐌿𐌼𐍉𐌽𐌰	frumōna									
+first		plural	genitive	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē	𐍆𐍂𐌿𐌼𐌴𐌹𐌽𐍉	frumeinō	𐍆𐍂𐌿𐌼𐌰𐌽𐌴	frumanē									
+first		plural	dative	𐍆𐍂𐌿𐌼𐌰𐌼	frumam	𐍆𐍂𐌿𐌼𐌴𐌹𐌼	frumeim	𐍆𐍂𐌿𐌼𐌰𐌼	frumam									
+third		singular	nominative	𐌸𐍂𐌹𐌳𐌾𐌰	þridja	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō									
+third		singular	vocative	þridjan	𐌸𐍂𐌹𐌳𐌾𐌰𐌽	𐌸𐍂𐌹𐌳𐌾𐍉𐌽	þridjōn	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō									
+third		singular	accusative	þridjan	𐌸𐍂𐌹𐌳𐌾𐌰𐌽	𐌸𐍂𐌹𐌳𐌾𐍉𐌽	þridjōn	𐌸𐍂𐌹𐌳𐌾𐍉	þridjō									
+third		singular	genitive	𐌸𐍂𐌹𐌳𐌾𐌹𐌽𐍃	þridjins	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐌹𐌽𐍃	þridjins									
+third		singular	dative	𐌸𐍂𐌹𐌳𐌾𐌹𐌽	þridjin	𐌸𐍂𐌹𐌳𐌾𐍉𐌽	þridjōn	𐌸𐍂𐌹𐌳𐌾𐌹𐌽	þridjin									
+third		dual	nominative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		dual	vocative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		dual	accusative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		dual	genitive	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍉	þridjōnō	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē									
+third		dual	dative	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam	𐌸𐍂𐌹𐌳𐌾𐍉𐌼	þridjōm	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam									
+third		plural	nominative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		plural	vocative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		plural	accusative	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐍃	þridjans	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍃	þridjōns	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐌰	þridjōna									
+third		plural	genitive	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē	𐌸𐍂𐌹𐌳𐌾𐍉𐌽𐍉	þridjōnō	𐌸𐍂𐌹𐌳𐌾𐌰𐌽𐌴	þridjanē									
+third		plural	dative	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam	𐌸𐍂𐌹𐌳𐌾𐍉𐌼	þridjōm	𐌸𐍂𐌹𐌳𐌾𐌰𐌼	þridjam									
+big	indefinite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐍃	mikils	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata									
+big	indefinite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌰	mikilana	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata									
+big	indefinite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉𐍃	mikilaizōs	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis									
+big	indefinite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma									
+big	indefinite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+big	indefinite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+big	indefinite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē									
+big	indefinite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim									
+big	indefinite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+big	indefinite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+big	indefinite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē									
+big	indefinite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim									
+big	definite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+big	definite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+big	definite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins									
+big	definite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin									
+big	definite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+big	definite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+big	definite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē									
+big	definite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam									
+big	definite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+big	definite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+big	definite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē									
+big	definite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam									
+big		singular	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+big		dual	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+big		plural	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large	indefinite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐍃	mikils	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata									
+large	indefinite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌰	mikilana	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻, 𐌼𐌹𐌺𐌹𐌻𐌰𐍄𐌰	mikil, mikilata									
+large	indefinite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉𐍃	mikilaizōs	𐌼𐌹𐌺𐌹𐌻𐌹𐍃	mikilis									
+large	indefinite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐌰𐌼𐌼𐌰	mikilamma									
+large	indefinite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+large	indefinite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+large	indefinite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē									
+large	indefinite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim									
+large	indefinite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹	mikilai	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+large	indefinite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐍃	mikilōs	𐌼𐌹𐌺𐌹𐌻𐌰	mikila									
+large	indefinite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐍉	mikilaizō	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌶𐌴	mikilaizē									
+large	indefinite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim	𐌼𐌹𐌺𐌹𐌻𐌰𐌹𐌼	mikilaim									
+large	definite	singular	nominative	𐌼𐌹𐌺𐌹𐌻𐌰	mikila	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+large	definite	singular	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+large	definite	singular	genitive	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐌹𐌽𐍃	mikilins									
+large	definite	singular	dative	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐌹𐌽	mikilin									
+large	definite	dual	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large	definite	dual	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large	definite	dual	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē									
+large	definite	dual	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam									
+large	definite	plural	nominative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large	definite	plural	accusative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large	definite	plural	genitive	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍉	mikilōnō	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐌴	mikilanē									
+large	definite	plural	dative	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam	𐌼𐌹𐌺𐌹𐌻𐍉𐌼	mikilōm	𐌼𐌹𐌺𐌹𐌻𐌰𐌼	mikilam									
+large		singular	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽	mikilan	𐌼𐌹𐌺𐌹𐌻𐍉𐌽	mikilōn	𐌼𐌹𐌺𐌹𐌻𐍉	mikilō									
+large		dual	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+large		plural	vocative	𐌼𐌹𐌺𐌹𐌻𐌰𐌽𐍃	mikilans	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐍃	mikilōns	𐌼𐌹𐌺𐌹𐌻𐍉𐌽𐌰	mikilōna									
+small	indefinite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐍃	leitils	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata									
+small	indefinite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌰	leitilana	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata									
+small	indefinite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉𐍃	leitilaizōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis									
+small	indefinite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma									
+small	indefinite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+small	indefinite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+small	indefinite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē									
+small	indefinite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim									
+small	indefinite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+small	indefinite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+small	indefinite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē									
+small	indefinite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim									
+small	definite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+small	definite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+small	definite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins									
+small	definite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin									
+small	definite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+small	definite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+small	definite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē									
+small	definite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam									
+small	definite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+small	definite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+small	definite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē									
+small	definite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam									
+small		singular	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+small		dual	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+small		plural	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little	indefinite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐍃	leitils	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata									
+little	indefinite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌰	leitilana	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻, 𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐍄𐌰	leitil, leitilata									
+little	indefinite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉𐍃	leitilaizōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐍃	leitilis									
+little	indefinite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼𐌼𐌰	leitilamma									
+little	indefinite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+little	indefinite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+little	indefinite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē									
+little	indefinite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim									
+little	indefinite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹	leitilai	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+little	indefinite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐍃	leitilōs	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila									
+little	indefinite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐍉	leitilaizō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌶𐌴	leitilaizē									
+little	indefinite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌹𐌼	leitilaim									
+little	definite	singular	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰	leitila	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+little	definite	singular	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+little	definite	singular	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽𐍃	leitilins									
+little	definite	singular	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐌹𐌽	leitilin									
+little	definite	dual	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little	definite	dual	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little	definite	dual	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē									
+little	definite	dual	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam									
+little	definite	plural	nominative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little	definite	plural	accusative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little	definite	plural	genitive	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍉	leitilōnō	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐌴	leitilanē									
+little	definite	plural	dative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌼	leitilōm	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌼	leitilam									
+little		singular	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽	leitilan	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽	leitilōn	𐌻𐌴𐌹𐍄𐌹𐌻𐍉	leitilō									
+little		dual	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+little		plural	vocative	𐌻𐌴𐌹𐍄𐌹𐌻𐌰𐌽𐍃	leitilans	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐍃	leitilōns	𐌻𐌴𐌹𐍄𐌹𐌻𐍉𐌽𐌰	leitilōna									
+strong	indefinite	singular	nominative	𐍃𐍅𐌹𐌽𐌸𐍃	swinþs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸, 𐍃𐍅𐌹𐌽𐌸𐌰𐍄𐌰	swinþ, swinþata									
+strong	indefinite	singular	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌰	swinþana	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸, 𐍃𐍅𐌹𐌽𐌸𐌰𐍄𐌰	swinþ, swinþata									
+strong	indefinite	singular	genitive	𐍃𐍅𐌹𐌽𐌸𐌹𐍃	swinþis	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉𐍃	swinþaizōs	𐍃𐍅𐌹𐌽𐌸𐌹𐍃	swinþis									
+strong	indefinite	singular	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼𐌼𐌰	swinþamma	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐌰𐌼𐌼𐌰	swinþamma									
+strong	indefinite	dual	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa									
+strong	indefinite	dual	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa									
+strong	indefinite	dual	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉	swinþaizō	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē									
+strong	indefinite	dual	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim									
+strong	indefinite	plural	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹	swinþai	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa									
+strong	indefinite	plural	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐍃	swinþōs	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa									
+strong	indefinite	plural	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐍉	swinþaizō	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌶𐌴	swinþaizē									
+strong	indefinite	plural	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim	𐍃𐍅𐌹𐌽𐌸𐌰𐌹𐌼	swinþaim									
+strong	definite	singular	nominative	𐍃𐍅𐌹𐌽𐌸𐌰	swinþa	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō									
+strong	definite	singular	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽	swinþan	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō									
+strong	definite	singular	genitive	𐍃𐍅𐌹𐌽𐌸𐌹𐌽𐍃	swinþins	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐌹𐌽𐍃	swinþins									
+strong	definite	singular	dative	𐍃𐍅𐌹𐌽𐌸𐌹𐌽	swinþin	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐌹𐌽	swinþin									
+strong	definite	dual	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+strong	definite	dual	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+strong	definite	dual	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍉	swinþōnō	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē									
+strong	definite	dual	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam	𐍃𐍅𐌹𐌽𐌸𐍉𐌼	swinþōm	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam									
+strong	definite	plural	nominative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+strong	definite	plural	accusative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+strong	definite	plural	genitive	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍉	swinþōnō	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐌴	swinþanē									
+strong	definite	plural	dative	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam	𐍃𐍅𐌹𐌽𐌸𐍉𐌼	swinþōm	𐍃𐍅𐌹𐌽𐌸𐌰𐌼	swinþam									
+strong		singular	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽	swinþan	𐍃𐍅𐌹𐌽𐌸𐍉𐌽	swinþōn	𐍃𐍅𐌹𐌽𐌸𐍉	swinþō									
+strong		dual	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+strong		plural	vocative	𐍃𐍅𐌹𐌽𐌸𐌰𐌽𐍃	swinþans	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐍃	swinþōns	𐍃𐍅𐌹𐌽𐌸𐍉𐌽𐌰	swinþōna									
+good	indefinite	singular	nominative	𐌲𐍉𐌸𐍃	gōþs	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌸, 𐌲𐍉𐌳𐌰𐍄𐌰	gōþ, gōdata									
+good	indefinite	singular	accusative	𐌲𐍉𐌳𐌰𐌽𐌰	gōdana	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌸, 𐌲𐍉𐌳𐌰𐍄𐌰	gōþ, gōdata									
+good	indefinite	singular	genitive	𐌲𐍉𐌳𐌹𐍃	gōdis	𐌲𐍉𐌳𐌰𐌹𐌶𐍉𐍃	gōdaizōs	𐌲𐍉𐌳𐌹𐍃	gōdis									
+good	indefinite	singular	dative	𐌲𐍉𐌳𐌰𐌼𐌼𐌰	gōdamma	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐌰𐌼𐌼𐌰	gōdamma									
+good	indefinite	dual	nominative	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda									
+good	indefinite	dual	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda									
+good	indefinite	dual	genitive	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē	𐌲𐍉𐌳𐌰𐌹𐌶𐍉	gōdaizō	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē									
+good	indefinite	dual	dative	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim									
+good	indefinite	plural	nominative	𐌲𐍉𐌳𐌰𐌹	gōdai	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda									
+good	indefinite	plural	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐍃	gōdōs	𐌲𐍉𐌳𐌰	gōda									
+good	indefinite	plural	genitive	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē	𐌲𐍉𐌳𐌰𐌹𐌶𐍉	gōdaizō	𐌲𐍉𐌳𐌰𐌹𐌶𐌴	gōdaizē									
+good	indefinite	plural	dative	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim	𐌲𐍉𐌳𐌰𐌹𐌼	gōdaim									
+good	definite	singular	nominative	𐌲𐍉𐌳𐌰	gōda	𐌲𐍉𐌳𐍉	gōdō	𐌲𐍉𐌳𐍉	gōdō									
+good	definite	singular	accusative	𐌲𐍉𐌳𐌰𐌽	gōdan	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐍉	gōdō									
+good	definite	singular	genitive	𐌲𐍉𐌳𐌹𐌽𐍃	gōdins	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐌹𐌽𐍃	gōdins									
+good	definite	singular	dative	𐌲𐍉𐌳𐌹𐌽	gōdin	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐌹𐌽	gōdin									
+good	definite	dual	nominative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+good	definite	dual	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+good	definite	dual	genitive	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē	𐌲𐍉𐌳𐍉𐌽𐍉	gōdōnō	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē									
+good	definite	dual	dative	𐌲𐍉𐌳𐌰𐌼	gōdam	𐌲𐍉𐌳𐍉𐌼	gōdōm	𐌲𐍉𐌳𐌰𐌼	gōdam									
+good	definite	plural	nominative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+good	definite	plural	accusative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+good	definite	plural	genitive	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē	𐌲𐍉𐌳𐍉𐌽𐍉	gōdōnō	𐌲𐍉𐌳𐌰𐌽𐌴	gōdanē									
+good	definite	plural	dative	𐌲𐍉𐌳𐌰𐌼	gōdam	𐌲𐍉𐌳𐍉𐌼	gōdōm	𐌲𐍉𐌳𐌰𐌼	gōdam									
+good		singular	vocative	𐌲𐍉𐌳𐌰𐌽	gōdan	𐌲𐍉𐌳𐍉𐌽	gōdōn	𐌲𐍉𐌳𐍉	gōdō									
+good		dual	vocative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+good		plural	vocative	𐌲𐍉𐌳𐌰𐌽𐍃	gōdans	𐌲𐍉𐌳𐍉𐌽𐍃	gōdōns	𐌲𐍉𐌳𐍉𐌽𐌰	gōdōna									
+bad	indefinite	singular	nominative	𐌿𐌱𐌹𐌻𐍃	ubils	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻, 𐌿𐌱𐌹𐌻𐌰𐍄𐌰	ubil, ubilata									
+bad	indefinite	singular	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐌰	ubilana	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻, 𐌿𐌱𐌹𐌻𐌰𐍄𐌰	ubil, ubilata									
+bad	indefinite	singular	genitive	𐌿𐌱𐌹𐌻𐌹𐍃	ubilis	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉𐍃	ubilaizōs	𐌿𐌱𐌹𐌻𐌹𐍃	ubilis									
+bad	indefinite	singular	dative	𐌿𐌱𐌹𐌻𐌰𐌼𐌼𐌰	ubilamma	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐌰𐌼𐌼𐌰	ubilamma									
+bad	indefinite	dual	nominative	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila									
+bad	indefinite	dual	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila									
+bad	indefinite	dual	genitive	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉	ubilaizō	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē									
+bad	indefinite	dual	dative	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim									
+bad	indefinite	plural	nominative	𐌿𐌱𐌹𐌻𐌰𐌹	ubilai	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila									
+bad	indefinite	plural	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐍃	ubilōs	𐌿𐌱𐌹𐌻𐌰	ubila									
+bad	indefinite	plural	genitive	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐍉	ubilaizō	𐌿𐌱𐌹𐌻𐌰𐌹𐌶𐌴	ubilaizē									
+bad	indefinite	plural	dative	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim	𐌿𐌱𐌹𐌻𐌰𐌹𐌼	ubilaim									
+bad	definite	singular	nominative	𐌿𐌱𐌹𐌻𐌰	ubila	𐌿𐌱𐌹𐌻𐍉	ubilō	𐌿𐌱𐌹𐌻𐍉	ubilō									
+bad	definite	singular	accusative	𐌿𐌱𐌹𐌻𐌰𐌽	ubilan	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐍉	ubilō									
+bad	definite	singular	genitive	𐌿𐌱𐌹𐌻𐌹𐌽𐍃	ubilins	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐌹𐌽𐍃	ubilins									
+bad	definite	singular	dative	𐌿𐌱𐌹𐌻𐌹𐌽	ubilin	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐌹𐌽	ubilin									
+bad	definite	dual	nominative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+bad	definite	dual	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+bad	definite	dual	genitive	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē	𐌿𐌱𐌹𐌻𐍉𐌽𐍉	ubilōnō	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē									
+bad	definite	dual	dative	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam	𐌿𐌱𐌹𐌻𐍉𐌼	ubilōm	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam									
+bad	definite	plural	nominative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+bad	definite	plural	accusative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+bad	definite	plural	genitive	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē	𐌿𐌱𐌹𐌻𐍉𐌽𐍉	ubilōnō	𐌿𐌱𐌹𐌻𐌰𐌽𐌴	ubilanē									
+bad	definite	plural	dative	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam	𐌿𐌱𐌹𐌻𐍉𐌼	ubilōm	𐌿𐌱𐌹𐌻𐌰𐌼	ubilam									
+bad		singular	vocative	𐌿𐌱𐌹𐌻𐌰𐌽	ubilan	𐌿𐌱𐌹𐌻𐍉𐌽	ubilōn	𐌿𐌱𐌹𐌻𐍉	ubilō									
+bad		dual	vocative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+bad		plural	vocative	𐌿𐌱𐌹𐌻𐌰𐌽𐍃	ubilans	𐌿𐌱𐌹𐌻𐍉𐌽𐍃	ubilōns	𐌿𐌱𐌹𐌻𐍉𐌽𐌰	ubilōna									
+angry	indefinite	singular	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐍃	þwairhs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷, 𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐍄𐌰	þwairh, þwairhata									
+angry	indefinite	singular	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌰	þwairhana	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷, 𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐍄𐌰	þwairh, þwairhata									
+angry	indefinite	singular	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐍃	þwairhis	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉𐍃	þwairhaizōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐍃	þwairhis									
+angry	indefinite	singular	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼𐌼𐌰	þwairhamma	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼𐌼𐌰	þwairhamma									
+angry	indefinite	dual	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha									
+angry	indefinite	dual	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha									
+angry	indefinite	dual	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉	þwairhaizō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē									
+angry	indefinite	dual	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim									
+angry	indefinite	plural	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹	þwairhai	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha									
+angry	indefinite	plural	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐍃	þwairhōs	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha									
+angry	indefinite	plural	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐍉	þwairhaizō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌶𐌴	þwairhaizē									
+angry	indefinite	plural	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌹𐌼	þwairhaim									
+angry	definite	singular	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰	þwairha	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō									
+angry	definite	singular	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽	þwairhan	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō									
+angry	definite	singular	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽𐍃	þwairhins	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽𐍃	þwairhins									
+angry	definite	singular	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽	þwairhin	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐌹𐌽	þwairhin									
+angry	definite	dual	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+angry	definite	dual	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+angry	definite	dual	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍉	þwairhōnō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē									
+angry	definite	dual	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌼	þwairhōm	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham									
+angry	definite	plural	nominative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+angry	definite	plural	accusative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+angry	definite	plural	genitive	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍉	þwairhōnō	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐌴	þwairhanē									
+angry	definite	plural	dative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌼	þwairhōm	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌼	þwairham									
+angry		singular	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽	þwairhan	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽	þwairhōn	𐌸𐍅𐌰𐌹𐍂𐌷𐍉	þwairhō									
+angry		dual	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+angry		plural	vocative	𐌸𐍅𐌰𐌹𐍂𐌷𐌰𐌽𐍃	þwairhans	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐍃	þwairhōns	𐌸𐍅𐌰𐌹𐍂𐌷𐍉𐌽𐌰	þwairhōna									
+sad	indefinite	singular	nominative	𐌲𐌰𐌿𐍂𐍃	gaurs	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂, 𐌲𐌰𐌿𐍂𐌰𐍄𐌰	gaur, gaurata									
+sad	indefinite	singular	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐌰	gaurana	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂, 𐌲𐌰𐌿𐍂𐌰𐍄𐌰	gaur, gaurata									
+sad	indefinite	singular	genitive	𐌲𐌰𐌿𐍂𐌹𐍃	gauris	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉𐍃	gauraizōs	𐌲𐌰𐌿𐍂𐌹𐍃	gauris									
+sad	indefinite	singular	dative	𐌲𐌰𐌿𐍂𐌰𐌼𐌼𐌰	gauramma	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐌰𐌼𐌼𐌰	gauramma									
+sad	indefinite	dual	nominative	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura									
+sad	indefinite	dual	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura									
+sad	indefinite	dual	genitive	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉	gauraizō	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē									
+sad	indefinite	dual	dative	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim									
+sad	indefinite	plural	nominative	𐌲𐌰𐌿𐍂𐌰𐌹	gaurai	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura									
+sad	indefinite	plural	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐍃	gaurōs	𐌲𐌰𐌿𐍂𐌰	gaura									
+sad	indefinite	plural	genitive	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐍉	gauraizō	𐌲𐌰𐌿𐍂𐌰𐌹𐌶𐌴	gauraizē									
+sad	indefinite	plural	dative	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim	𐌲𐌰𐌿𐍂𐌰𐌹𐌼	gauraim									
+sad	definite	singular	nominative	𐌲𐌰𐌿𐍂𐌰	gaura	𐌲𐌰𐌿𐍂𐍉	gaurō	𐌲𐌰𐌿𐍂𐍉	gaurō									
+sad	definite	singular	accusative	𐌲𐌰𐌿𐍂𐌰𐌽	gauran	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐍉	gaurō									
+sad	definite	singular	genitive	𐌲𐌰𐌿𐍂𐌹𐌽𐍃	gaurins	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐌹𐌽𐍃	gaurins									
+sad	definite	singular	dative	𐌲𐌰𐌿𐍂𐌹𐌽	gaurin	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐌹𐌽	gaurin									
+sad	definite	dual	nominative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+sad	definite	dual	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+sad	definite	dual	genitive	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē	𐌲𐌰𐌿𐍂𐍉𐌽𐍉	gaurōnō	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē									
+sad	definite	dual	dative	𐌲𐌰𐌿𐍂𐌰𐌼	gauram	𐌲𐌰𐌿𐍂𐍉𐌼	gaurōm	𐌲𐌰𐌿𐍂𐌰𐌼	gauram									
+sad	definite	plural	nominative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+sad	definite	plural	accusative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+sad	definite	plural	genitive	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē	𐌲𐌰𐌿𐍂𐍉𐌽𐍉	gaurōnō	𐌲𐌰𐌿𐍂𐌰𐌽𐌴	gauranē									
+sad	definite	plural	dative	𐌲𐌰𐌿𐍂𐌰𐌼	gauram	𐌲𐌰𐌿𐍂𐍉𐌼	gaurōm	𐌲𐌰𐌿𐍂𐌰𐌼	gauram									
+sad		singular	vocative	𐌲𐌰𐌿𐍂𐌰𐌽	gauran	𐌲𐌰𐌿𐍂𐍉𐌽	gaurōn	𐌲𐌰𐌿𐍂𐍉	gaurō									
+sad		dual	vocative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+sad		plural	vocative	𐌲𐌰𐌿𐍂𐌰𐌽𐍃	gaurans	𐌲𐌰𐌿𐍂𐍉𐌽𐍃	gaurōns	𐌲𐌰𐌿𐍂𐍉𐌽𐌰	gaurōna									
+bright	indefinite	singular	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐍃	bairhts	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄, 𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐍄𐌰	bairht, bairhtata									
+bright	indefinite	singular	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌰	bairhtana	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄, 𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐍄𐌰	bairht, bairhtata									
+bright	indefinite	singular	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐍃	bairhtis	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉𐍃	bairhtaizōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐍃	bairhtis									
+bright	indefinite	singular	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼𐌼𐌰	bairhtamma	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼𐌼𐌰	bairhtamma									
+bright	indefinite	dual	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta									
+bright	indefinite	dual	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta									
+bright	indefinite	dual	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉	bairhtaizō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē									
+bright	indefinite	dual	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim									
+bright	indefinite	plural	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹	bairhtai	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta									
+bright	indefinite	plural	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐍃	bairhtōs	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta									
+bright	indefinite	plural	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐍉	bairhtaizō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌶𐌴	bairhtaizē									
+bright	indefinite	plural	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌹𐌼	bairhtaim									
+bright	definite	singular	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰	bairhta	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō									
+bright	definite	singular	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽	bairhtan	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō									
+bright	definite	singular	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽𐍃	bairhtins	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽𐍃	bairhtins									
+bright	definite	singular	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽	bairhtin	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐌹𐌽	bairhtin									
+bright	definite	dual	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+bright	definite	dual	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+bright	definite	dual	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍉	bairhtōnō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē									
+bright	definite	dual	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌼	bairhtōm	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam									
+bright	definite	plural	nominative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+bright	definite	plural	accusative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+bright	definite	plural	genitive	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍉	bairhtōnō	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐌴	bairhtanē									
+bright	definite	plural	dative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌼	bairhtōm	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌼	bairhtam									
+bright		singular	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽	bairhtan	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽	bairhtōn	𐌱𐌰𐌹𐍂𐌷𐍄𐍉	bairhtō									
+bright		dual	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+bright		plural	vocative	𐌱𐌰𐌹𐍂𐌷𐍄𐌰𐌽𐍃	bairhtans	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐍃	bairhtōns	𐌱𐌰𐌹𐍂𐌷𐍄𐍉𐌽𐌰	bairhtōna									
+many	indefinite	singular	nominative	𐌼𐌰𐌽𐌰𐌲𐍃	manags	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲, 𐌼𐌰𐌽𐌰𐌲𐌰𐍄𐌰	manag, managata									
+many	indefinite	singular	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌰	managana	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲, 𐌼𐌰𐌽𐌰𐌲𐌰𐍄𐌰	manag, managata									
+many	indefinite	singular	genitive	𐌼𐌰𐌽𐌰𐌲𐌹𐍃	managis	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉𐍃	managaizōs	𐌼𐌰𐌽𐌰𐌲𐌹𐍃	managis									
+many	indefinite	singular	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼𐌼𐌰	managamma	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐌰𐌼𐌼𐌰	managamma									
+many	indefinite	dual	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa									
+many	indefinite	dual	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa									
+many	indefinite	dual	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉	managaizō	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē									
+many	indefinite	dual	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim									
+many	indefinite	plural	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹	managai	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa									
+many	indefinite	plural	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐍃	managōs	𐌼𐌰𐌽𐌰𐌲𐌰	managa									
+many	indefinite	plural	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐍉	managaizō	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌶𐌴	managaizē									
+many	indefinite	plural	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim	𐌼𐌰𐌽𐌰𐌲𐌰𐌹𐌼	managaim									
+many	definite	singular	nominative	𐌼𐌰𐌽𐌰𐌲𐌰	managa	𐌼𐌰𐌽𐌰𐌲𐍉	managō	𐌼𐌰𐌽𐌰𐌲𐍉	managō									
+many	definite	singular	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽	managan	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐍉	managō									
+many	definite	singular	genitive	𐌼𐌰𐌽𐌰𐌲𐌹𐌽𐍃	managins	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐌹𐌽𐍃	managins									
+many	definite	singular	dative	𐌼𐌰𐌽𐌰𐌲𐌹𐌽	managin	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐌹𐌽	managin									
+many	definite	dual	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+many	definite	dual	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+many	definite	dual	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍉	managōnō	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē									
+many	definite	dual	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam	𐌼𐌰𐌽𐌰𐌲𐍉𐌼	managōm	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam									
+many	definite	plural	nominative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+many	definite	plural	accusative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+many	definite	plural	genitive	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍉	managōnō	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐌴	managanē									
+many	definite	plural	dative	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam	𐌼𐌰𐌽𐌰𐌲𐍉𐌼	managōm	𐌼𐌰𐌽𐌰𐌲𐌰𐌼	managam									
+many		singular	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽	managan	𐌼𐌰𐌽𐌰𐌲𐍉𐌽	managōn	𐌼𐌰𐌽𐌰𐌲𐍉	managō									
+many		dual	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+many		plural	vocative	𐌼𐌰𐌽𐌰𐌲𐌰𐌽𐍃	managans	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐍃	managōns	𐌼𐌰𐌽𐌰𐌲𐍉𐌽𐌰	managōna									
+red	indefinite	singular	nominative	𐍂𐌰𐌿𐌸𐍃	rauþs	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌸, 𐍂𐌰𐌿𐌳𐌰𐍄𐌰	rauþ, raudata									
+red	indefinite	singular	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐌰	raudana	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌸, 𐍂𐌰𐌿𐌳𐌰𐍄𐌰	rauþ, raudata									
+red	indefinite	singular	genitive	𐍂𐌰𐌿𐌳𐌹𐍃	raudis	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉𐍃	raudaizōs	𐍂𐌰𐌿𐌳𐌹𐍃	raudis									
+red	indefinite	singular	dative	𐍂𐌰𐌿𐌳𐌰𐌼𐌼𐌰	raudamma	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐌰𐌼𐌼𐌰	raudamma									
+red	indefinite	dual	nominative	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda									
+red	indefinite	dual	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda									
+red	indefinite	dual	genitive	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉	raudaizō	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē									
+red	indefinite	dual	dative	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim									
+red	indefinite	plural	nominative	𐍂𐌰𐌿𐌳𐌰𐌹	raudai	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda									
+red	indefinite	plural	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐍃	raudōs	𐍂𐌰𐌿𐌳𐌰	rauda									
+red	indefinite	plural	genitive	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐍉	raudaizō	𐍂𐌰𐌿𐌳𐌰𐌹𐌶𐌴	raudaizē									
+red	indefinite	plural	dative	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim	𐍂𐌰𐌿𐌳𐌰𐌹𐌼	raudaim									
+red	definite	singular	nominative	𐍂𐌰𐌿𐌳𐌰	rauda	𐍂𐌰𐌿𐌳𐍉	raudō	𐍂𐌰𐌿𐌳𐍉	raudō									
+red	definite	singular	accusative	𐍂𐌰𐌿𐌳𐌰𐌽	raudan	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐍉	raudō									
+red	definite	singular	genitive	𐍂𐌰𐌿𐌳𐌹𐌽𐍃	raudins	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐌹𐌽𐍃	raudins									
+red	definite	singular	dative	𐍂𐌰𐌿𐌳𐌹𐌽	raudin	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐌹𐌽	raudin									
+red	definite	dual	nominative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+red	definite	dual	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+red	definite	dual	genitive	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē	𐍂𐌰𐌿𐌳𐍉𐌽𐍉	raudōnō	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē									
+red	definite	dual	dative	𐍂𐌰𐌿𐌳𐌰𐌼	raudam	𐍂𐌰𐌿𐌳𐍉𐌼	raudōm	𐍂𐌰𐌿𐌳𐌰𐌼	raudam									
+red	definite	plural	nominative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+red	definite	plural	accusative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+red	definite	plural	genitive	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē	𐍂𐌰𐌿𐌳𐍉𐌽𐍉	raudōnō	𐍂𐌰𐌿𐌳𐌰𐌽𐌴	raudanē									
+red	definite	plural	dative	𐍂𐌰𐌿𐌳𐌰𐌼	raudam	𐍂𐌰𐌿𐌳𐍉𐌼	raudōm	𐍂𐌰𐌿𐌳𐌰𐌼	raudam									
+red		singular	vocative	𐍂𐌰𐌿𐌳𐌰𐌽	raudan	𐍂𐌰𐌿𐌳𐍉𐌽	raudōn	𐍂𐌰𐌿𐌳𐍉	raudō									
+red		dual	vocative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+red		plural	vocative	𐍂𐌰𐌿𐌳𐌰𐌽𐍃	raudans	𐍂𐌰𐌿𐌳𐍉𐌽𐍃	raudōns	𐍂𐌰𐌿𐌳𐍉𐌽𐌰	raudōna									
+well	indefinite	singular	nominative	𐌷𐌰𐌹𐌻𐍃	hails	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻, 𐌷𐌰𐌹𐌻𐌰𐍄𐌰	hail, hailata									
+well	indefinite	singular	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐌰	hailana	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻, 𐌷𐌰𐌹𐌻𐌰𐍄𐌰	hail, hailata									
+well	indefinite	singular	genitive	𐌷𐌰𐌹𐌻𐌹𐍃	hailis	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉𐍃	hailaizōs	𐌷𐌰𐌹𐌻𐌹𐍃	hailis									
+well	indefinite	singular	dative	𐌷𐌰𐌹𐌻𐌰𐌼𐌼𐌰	hailamma 	𐌷𐌰𐌹𐌻𐌰𐌹	hailai 	𐌷𐌰𐌹𐌻𐌰𐌼𐌼𐌰	hailamma 									
+well	indefinite	dual	nominative	𐌷𐌰𐌹𐌻𐌰𐌹	hailai	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila									
+well	indefinite	dual	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila									
+well	indefinite	dual	genitive	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉	hailaizō	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē									
+well	indefinite	dual	dative	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 									
+well	indefinite	plural	nominative	𐌷𐌰𐌹𐌻𐌰𐌹	hailai	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila									
+well	indefinite	plural	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐍃	hailōs	𐌷𐌰𐌹𐌻𐌰	haila									
+well	indefinite	plural	genitive	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐍉	hailaizō	𐌷𐌰𐌹𐌻𐌰𐌹𐌶𐌴	hailaizē									
+well	indefinite	plural	dative	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 	𐌷𐌰𐌹𐌻𐌰𐌹𐌼	hailaim 									
+well	definite	singular	nominative	𐌷𐌰𐌹𐌻𐌰	haila	𐌷𐌰𐌹𐌻𐍉	hailō	𐌷𐌰𐌹𐌻𐍉	hailō									
+well	definite	singular	accusative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō									
+well	definite	singular	genitive	𐌷𐌰𐌹𐌻𐌹𐌽𐍃	hailins	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐌹𐌽𐍃	hailins									
+well	definite	singular	dative	𐌷𐌰𐌹𐌻𐌹𐌽	hailin	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐌹𐌽	hailin									
+well	definite	dual	nominative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+well	definite	dual	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+well	definite	dual	genitive	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē	𐌷𐌰𐌹𐌻𐍉𐌽𐍉	hailōnō	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē									
+well	definite	dual	dative	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 	𐌷𐌰𐌹𐌻𐍉𐌼	hailōm 	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 									
+well	definite	plural	nominative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+well	definite	plural	accusative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+well	definite	plural	genitive	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē	𐌷𐌰𐌹𐌻𐍉𐌽𐍉	hailōnō	𐌷𐌰𐌹𐌻𐌰𐌽𐌴	hailanē									
+well	definite	plural	dative	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 	𐌷𐌰𐌹𐌻𐍉𐌼	hailōm 	𐌷𐌰𐌹𐌻𐌰𐌼	hailam 									
+well		singular	vocative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō									
+well		dual	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+well		plural	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+hello		singular	vocative	𐌷𐌰𐌹𐌻𐌰𐌽	hailan	𐌷𐌰𐌹𐌻𐍉𐌽	hailōn	𐌷𐌰𐌹𐌻𐍉	hailō									
+hello		dual	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+hello		plural	vocative	𐌷𐌰𐌹𐌻𐌰𐌽𐍃	hailans	𐌷𐌰𐌹𐌻𐍉𐌽𐍃	hailōns	𐌷𐌰𐌹𐌻𐍉𐌽𐌰	hailōna									
+blind	indefinite	singular	nominative	𐌱𐌻𐌹𐌽𐌳𐍃	blinds	𐌱𐌻𐌹𐌽𐌳𐌰	blinda	𐌱𐌻𐌹𐌽𐌳, 𐌱𐌻𐌹𐌽𐌳𐌰𐍄𐌰	blind, blindata									
+blind	indefinite	singular	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐌰	blindana	𐌱𐌻𐌹𐌽𐌳𐌰	blinda	𐌱𐌻𐌹𐌽𐌳, 𐌱𐌻𐌹𐌽𐌳𐌰𐍄𐌰	blind, blindata									
+blind	indefinite	singular	genitive	𐌱𐌻𐌹𐌽𐌳𐌹𐍃	blindis	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐍉𐍃	blindaizōs	𐌱𐌻𐌹𐌽𐌳𐌹𐍃	blindis									
+blind	indefinite	singular	dative	𐌱𐌻𐌹𐌽𐌳𐌰𐌼𐌼𐌰	blindamma	𐌱𐌻𐌹𐌽𐌳𐌰𐌹	blindai	𐌱𐌻𐌹𐌽𐌳𐌰𐌼𐌼𐌰	blindamma									
+blind	indefinite	dual	nominative	𐌱𐌻𐌹𐌽𐌳𐌰𐌹	blindai	𐌱𐌻𐌹𐌽𐌳𐍉𐍃	blindōs	𐌱𐌻𐌹𐌽𐌳𐌰	blinda									
+blind	indefinite	dual	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐍃	blindōs	𐌱𐌻𐌹𐌽𐌳𐌰	blinda									
+blind	indefinite	dual	genitive	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐌴	blindaizē	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐍉	blindaizō	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐌴	blindaizē									
+blind	indefinite	dual	dative	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim									
+blind	indefinite	plural	nominative	𐌱𐌻𐌹𐌽𐌳𐌰𐌹	blindai	𐌱𐌻𐌹𐌽𐌳𐍉𐍃	blindōs	𐌱𐌻𐌹𐌽𐌳𐌰	blinda									
+blind	indefinite	plural	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐍃	blindōs	𐌱𐌻𐌹𐌽𐌳𐌰	blinda									
+blind	indefinite	plural	genitive	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐌴	blindaizē	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐍉	blindaizō	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌶𐌴	blindaizē									
+blind	indefinite	plural	dative	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim	𐌱𐌻𐌹𐌽𐌳𐌰𐌹𐌼	blindaim									
+blind	definite	singular	nominative	𐌱𐌻𐌹𐌽𐌳𐌰	blinda	𐌱𐌻𐌹𐌽𐌳𐍉	blindō	𐌱𐌻𐌹𐌽𐌳𐍉	blindō									
+blind	definite	singular	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽	blindan	𐌱𐌻𐌹𐌽𐌳𐍉𐌽	blindōn	𐌱𐌻𐌹𐌽𐌳𐍉	blindō									
+blind	definite	singular	genitive	𐌱𐌻𐌹𐌽𐌳𐌹𐌽𐍃	blindins	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐌹𐌽𐍃	blindins									
+blind	definite	singular	dative	𐌱𐌻𐌹𐌽𐌳𐌹𐌽	blindin	𐌱𐌻𐌹𐌽𐌳𐍉𐌽	blindōn	𐌱𐌻𐌹𐌽𐌳𐌹𐌽	blindin									
+blind	definite	dual	nominative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+blind	definite	dual	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+blind	definite	dual	genitive	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐌴	blindanē	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍉	blindōnō	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐌴	blindanē									
+blind	definite	dual	dative	𐌱𐌻𐌹𐌽𐌳𐌰𐌼	blindam 	𐌱𐌻𐌹𐌽𐌳𐍉𐌼	blindōm 	𐌱𐌻𐌹𐌽𐌳𐌰𐌼	blindam 									
+blind	definite	plural	nominative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+blind	definite	plural	accusative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+blind	definite	plural	genitive	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐌴	blindanē	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍉	blindōnō	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐌴	blindanē									
+blind	definite	plural	dative	𐌱𐌻𐌹𐌽𐌳𐌰𐌼	blindam 	𐌱𐌻𐌹𐌽𐌳𐍉𐌼	blindōm 	𐌱𐌻𐌹𐌽𐌳𐌰𐌼	blindam 									
+blind		singular	vocative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽	blindan	𐌱𐌻𐌹𐌽𐌳𐍉𐌽	blindōn	𐌱𐌻𐌹𐌽𐌳𐍉	blindō									
+blind		dual	vocative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+blind		plural	vocative	𐌱𐌻𐌹𐌽𐌳𐌰𐌽𐍃	blindans	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐍃	blindōns	𐌱𐌻𐌹𐌽𐌳𐍉𐌽𐌰	blindōna									
+wild	indefinite	singular	nominative	𐍅𐌹𐌻𐌸𐌴𐌹𐍃	wilþeis	𐍅𐌹𐌻𐌸𐌹	wilþi	𐍅𐌹𐌻𐌸𐌹, 𐍅𐌹𐌻𐌸𐌾𐌰𐍄𐌰	wilþi, wilþjata									
+wild	indefinite	singular	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐌰	wilþjana	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja	𐍅𐌹𐌻𐌸𐌹, 𐍅𐌹𐌻𐌸𐌾𐌰𐍄𐌰	wilþi, wilþjata									
+wild	indefinite	singular	genitive	𐍅𐌹𐌻𐌸𐌴𐌹𐍃	wilþeis	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐍉𐍃	wilþjaizōs	𐍅𐌹𐌻𐌸𐌴𐌹𐍃	wilþeis									
+wild	indefinite	singular	dative	𐍅𐌹𐌻𐌸𐌾𐌰𐌼𐌼𐌰	wilþjamma	𐍅𐌹𐌻𐌸𐌾𐌰𐌹	wilþjai	𐍅𐌹𐌻𐌸𐌾𐌰𐌼𐌼𐌰	wilþjamma									
+wild	indefinite	dual	nominative	𐍅𐌹𐌻𐌸𐌾𐌰𐌹	wilþjai	𐍅𐌹𐌻𐌸𐌾𐍉𐍃	wilþjōs	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja									
+wild	indefinite	dual	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐍃	wilþjōs	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja									
+wild	indefinite	dual	genitive	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐌴	wilþjaizē	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐍉	wilþjaizō	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐌴	wilþjaizē									
+wild	indefinite	dual	dative	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim									
+wild	indefinite	plural	nominative	𐍅𐌹𐌻𐌸𐌾𐌰𐌹	wilþjai	𐍅𐌹𐌻𐌸𐌾𐍉𐍃	wilþjōs	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja									
+wild	indefinite	plural	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐍃	wilþjōs	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja									
+wild	indefinite	plural	genitive	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐌴	wilþjaizē	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐍉	wilþjaizō	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌶𐌴	wilþjaizē									
+wild	indefinite	plural	dative	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim	𐍅𐌹𐌻𐌸𐌾𐌰𐌹𐌼	wilþjaim									
+wild	definite	singular	nominative	𐍅𐌹𐌻𐌸𐌾𐌰	wilþja	𐍅𐌹𐌻𐌸𐌾𐍉	wilþjō	𐍅𐌹𐌻𐌸𐌾𐍉	wilþjō									
+wild	definite	singular	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽	wilþjan	𐍅𐌹𐌻𐌸𐌾𐍉𐌽	wilþjōn	𐍅𐌹𐌻𐌸𐌾𐍉	wilþjō									
+wild	definite	singular	genitive	𐍅𐌹𐌻𐌸𐌾𐌹𐌽𐍃	wilþjins	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐌹𐌽𐍃	wilþjins									
+wild	definite	singular	dative	𐍅𐌹𐌻𐌸𐌾𐌹𐌽	wilþjin	𐍅𐌹𐌻𐌸𐌾𐍉𐌽	wilþjōn	𐍅𐌹𐌻𐌸𐌾𐌹𐌽	wilþjin									
+wild	definite	dual	nominative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+wild	definite	dual	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+wild	definite	dual	genitive	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐌴	wilþjanē	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍉	wilþjōnō	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐌴	wilþjanē									
+wild	definite	dual	dative	𐍅𐌹𐌻𐌸𐌾𐌰𐌼	wilþjam 	𐍅𐌹𐌻𐌸𐌾𐍉𐌼	wilþjōm 	𐍅𐌹𐌻𐌸𐌾𐌰𐌼	wilþjam 									
+wild	definite	plural	nominative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+wild	definite	plural	accusative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+wild	definite	plural	genitive	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐌴	wilþjanē	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍉	wilþjōnō	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐌴	wilþjanē									
+wild	definite	plural	dative	𐍅𐌹𐌻𐌸𐌾𐌰𐌼	wilþjam 	𐍅𐌹𐌻𐌸𐌾𐍉𐌼	wilþjōm 	𐍅𐌹𐌻𐌸𐌾𐌰𐌼	wilþjam 									
+wild		singular	vocative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽	wilþjan	𐍅𐌹𐌻𐌸𐌾𐍉𐌽	wilþjōn	𐍅𐌹𐌻𐌸𐌾𐍉	wilþjō									
+wild		dual	vocative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+wild		plural	vocative	𐍅𐌹𐌻𐌸𐌾𐌰𐌽𐍃	wilþjans	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐍃	wilþjōns	𐍅𐌹𐌻𐌸𐌾𐍉𐌽𐌰	wilþjōna									
+clean	indefinite	singular	nominative	𐌷𐍂𐌰𐌹𐌽𐍃	hrains	𐌷𐍂𐌰𐌹𐌽𐍃	hrains	𐌷𐍂𐌰𐌹𐌽, 𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐍄𐌰	hrain, hrainjata									
+clean	indefinite	singular	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐌰	hrainjana	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja	𐌷𐍂𐌰𐌹𐌽, 𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐍄𐌰	hrain, hrainjata									
+clean	indefinite	singular	genitive	𐌷𐍂𐌰𐌹𐌽𐌹𐍃	hrainis	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐍉𐍃	hrainjaizōs	𐌷𐍂𐌰𐌹𐌽𐌹𐍃	hrainis									
+clean	indefinite	singular	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼𐌼𐌰	hrainjamma	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹	hrainjai	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼𐌼𐌰	hrainjamma									
+clean	indefinite	dual	nominative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹	hrainjai	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐍃	hrainjōs	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja									
+clean	indefinite	dual	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐍃	hrainjōs	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja									
+clean	indefinite	dual	genitive	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐌴	hrainjaizē	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐍉	hrainjaizō	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐌴	hrainjaizē									
+clean	indefinite	dual	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim									
+clean	indefinite	plural	nominative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹	hrainjai	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐍃	hrainjōs	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja									
+clean	indefinite	plural	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐍃	hrainjōs	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja									
+clean	indefinite	plural	genitive	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐌴	hrainjaizē	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐍉	hrainjaizō	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌶𐌴	hrainjaizē									
+clean	indefinite	plural	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌹𐌼	hrainjaim									
+clean	definite	singular	nominative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰	hrainja	𐌷𐍂𐌰𐌹𐌽𐌾𐍉	hrainjō	𐌷𐍂𐌰𐌹𐌽𐌾𐍉	hrainjō									
+clean	definite	singular	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽	hrainjan	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽	hrainjōn	𐌷𐍂𐌰𐌹𐌽𐌾𐍉	hrainjō									
+clean	definite	singular	genitive	𐌷𐍂𐌰𐌹𐌽𐌾𐌹𐌽𐍃	hrainjins	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐌹𐌽𐍃	hrainjins									
+clean	definite	singular	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌹𐌽	hrainjin	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽	hrainjōn	𐌷𐍂𐌰𐌹𐌽𐌾𐌹𐌽	hrainjin									
+clean	definite	dual	nominative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+clean	definite	dual	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+clean	definite	dual	genitive	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐌴	hrainjanē	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍉	hrainjōnō	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐌴	hrainjanē									
+clean	definite	dual	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼	hrainjam 	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌼	hrainjōm 	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼	hrainjam 									
+clean	definite	plural	nominative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+clean	definite	plural	accusative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+clean	definite	plural	genitive	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐌴	hrainjanē	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍉	hrainjōnō	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐌴	hrainjanē									
+clean	definite	plural	dative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼	hrainjam 	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌼	hrainjōm 	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌼	hrainjam 									
+clean		singular	vocative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽	hrainjan	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽	hrainjōn	𐌷𐍂𐌰𐌹𐌽𐌾𐍉	hrainjō									
+clean		dual	vocative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+clean		plural	vocative	𐌷𐍂𐌰𐌹𐌽𐌾𐌰𐌽𐍃	hrainjans	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐍃	hrainjōns	𐌷𐍂𐌰𐌹𐌽𐌾𐍉𐌽𐌰	hrainjōna									
+hard	indefinite	singular	nominative	𐌷𐌰𐍂𐌳𐌿𐍃	hardus	𐌷𐌰𐍂𐌳𐌿𐍃	hardus	𐌷𐌰𐍂𐌳𐌿, 𐌷𐌰𐍂𐌳𐌾𐌰𐍄𐌰	hardu, hardjata									
+hard	indefinite	singular	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐌰	hardjana	𐌷𐌰𐍂𐌳𐌾𐌰	hardja	𐌷𐌰𐍂𐌳𐌿, 𐌷𐌰𐍂𐌳𐌾𐌰𐍄𐌰	hardu, hardjata									
+hard	indefinite	singular	genitive	*𐌷𐌰𐍂𐌳𐌰𐌿𐍃	*hardaus	*𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐍉𐍃	*hardjaizōs	*𐌷𐌰𐍂𐌳𐌰𐌿𐍃	*hardaus									
+hard	indefinite	singular	dative	*𐌷𐌰𐍂𐌳𐌾𐌰𐌼𐌼𐌰	*hardjamma	*𐌷𐌰𐍂𐌳𐌾𐌰𐌹	*hardjai	*𐌷𐌰𐍂𐌳𐌾𐌰𐌼𐌼𐌰	*hardjamma									
+hard	indefinite	dual	nominative	𐌷𐌰𐍂𐌳𐌾𐌰𐌹	hardjai	𐌷𐌰𐍂𐌳𐌾𐍉𐍃	hardjōs	*𐌷𐌰𐍂𐌳𐌾𐌰	*hardja									
+hard	indefinite	dual	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐍃	hardjōs	*𐌷𐌰𐍂𐌳𐌾𐌰	*hardja									
+hard	indefinite	dual	genitive	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐌴	hardjaizē	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐍉	hardjaizō	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐌴	hardjaizē									
+hard	indefinite	dual	dative	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim									
+hard	indefinite	plural	nominative	𐌷𐌰𐍂𐌳𐌾𐌰𐌹	hardjai	𐌷𐌰𐍂𐌳𐌾𐍉𐍃	hardjōs	*𐌷𐌰𐍂𐌳𐌾𐌰	*hardja									
+hard	indefinite	plural	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐍃	hardjōs	*𐌷𐌰𐍂𐌳𐌾𐌰	*hardja									
+hard	indefinite	plural	genitive	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐌴	hardjaizē	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐍉	hardjaizō	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌶𐌴	hardjaizē									
+hard	indefinite	plural	dative	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim	𐌷𐌰𐍂𐌳𐌾𐌰𐌹𐌼	hardjaim									
+hard	definite	singular	nominative	𐌷𐌰𐍂𐌳𐌾𐌰	hardja	𐌷𐌰𐍂𐌳𐌾𐍉	hardjō	𐌷𐌰𐍂𐌳𐌾𐍉	hardjō									
+hard	definite	singular	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽	hardjan	𐌷𐌰𐍂𐌳𐌾𐍉𐌽	hardjōn	𐌷𐌰𐍂𐌳𐌾𐍉	hardjō									
+hard	definite	singular	genitive	𐌷𐌰𐍂𐌳𐌾𐌹𐌽𐍃	hardjins	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐌹𐌽𐍃	hardjins									
+hard	definite	singular	dative	𐌷𐌰𐍂𐌳𐌾𐌹𐌽	hardjin	𐌷𐌰𐍂𐌳𐌾𐍉𐌽	hardjōn	𐌷𐌰𐍂𐌳𐌾𐌹𐌽	hardjin									
+hard	definite	dual	nominative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									
+hard	definite	dual	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									
+hard	definite	dual	genitive	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐌴	hardjanē	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍉	hardjōnō	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐌴	hardjanē									
+hard	definite	dual	dative	𐌷𐌰𐍂𐌳𐌾𐌰𐌼	hardjam 	𐌷𐌰𐍂𐌳𐌾𐍉𐌼	hardjōm 	𐌷𐌰𐍂𐌳𐌾𐌰𐌼	hardjam 									
+hard	definite	plural	nominative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									
+hard	definite	plural	accusative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									
+hard	definite	plural	genitive	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐌴	hardjanē	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍉	hardjōnō	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐌴	hardjanē									
+hard	definite	plural	dative	𐌷𐌰𐍂𐌳𐌾𐌰𐌼	hardjam 	𐌷𐌰𐍂𐌳𐌾𐍉𐌼	hardjōm 	𐌷𐌰𐍂𐌳𐌾𐌰𐌼	hardjam 									
+hard		singular	vocative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽	hardjan	𐌷𐌰𐍂𐌳𐌾𐍉𐌽	hardjōn	𐌷𐌰𐍂𐌳𐌾𐍉	hardjō									
+hard		dual	vocative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									
+hard		plural	vocative	𐌷𐌰𐍂𐌳𐌾𐌰𐌽𐍃	hardjans	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐍃	hardjōns	𐌷𐌰𐍂𐌳𐌾𐍉𐌽𐌰	hardjōna									

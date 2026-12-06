@@ -56,7 +56,7 @@ foreign_terms_from_termaxis = {
         number :  singular dual plural
         motion :  approached acquired associated departed leveraged surpassed
         role   :  agent patient stimulus location possessor interior surface presence aid lack interest time
-        degree :  positive comparative superlative
+        degree :  positive
 
         progress: atelic
         tense  :  present past
@@ -66,7 +66,7 @@ foreign_terms_from_termaxis = {
     **parse_any.tokens_from_token('''
         verb : wait fight fall lead shut run walk break carry step find request eat see ask grow create stand rule hang call sleep boast dance cry blow
         noun : day word gift stranger son wealth bread head army herdsman kin shackle doctrine man heart water name tongue wisdom sister friend king city
-        adjective: blind middle wild clean hard
+        adjective: blind wild clean hard
     '''),
 }
 
@@ -92,6 +92,16 @@ possessive_pronoun_annotation = possessive_pronoun_annotation.restrict(foreign_t
 lexical_noun_annotation = lexical_noun_annotation.restrict(foreign_terms_from_termaxis)
 
 # LANGUAGES #
+
+def definiteness(machine, tree, memory):
+    '''creates articles when necessary to express definiteness'''
+    definiteness = memory['definiteness'] if 'definiteness' in memory else 'indefinite'
+    subjectivity = memory['subjectivity']
+    nounform = memory['noun-form']
+    if definiteness == 'definite' and subjectivity != 'addressee' and nounform != 'personal': 
+        return [['det','the'], tree]
+    else:
+        return tree
 
 foreign_language = Language(
     ListSemantics(
@@ -135,7 +145,9 @@ foreign_language = Language(
     list_tools,
     rule_tools,
     RuleFormatting(),
-    substitutions = []
+    substitutions = [
+        {'n': definiteness}, # Gothic needs annotations to simplify the definition of articles
+    ]
 )
 
 # DEMONSTRATIONS #
@@ -468,8 +480,9 @@ write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
             substitutions = [{'declined': list_tools.replace(['cloze', 'n'])}],
         ) for demonstration in demonstrations],
         defaults.override(
-            (declension_noun_traversal * axis['number'] * axis['noun'])
-                & noun_template_whitelist
+            ((declension_noun_traversal * axis['number'] * axis['noun'])
+            & noun_template_whitelist)
+            - constant['dual']
         ),
         tag_templates ={
             'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
@@ -506,10 +519,34 @@ write(f'flashcards/{foreign_folder}/adjective-agreement.html',
              * axis['degree']
              * axis['adjective'])
             & noun_template_whitelist) 
+            - constant['dual']
         ),
         tag_templates ={
             'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
             'test'       : parse.term_from_termaxis('lexical definite'),
+        },
+    ))
+
+write(f'flashcards/{foreign_folder}/pronoun-possessives.html', 
+    deck_generation.generate(
+        [demonstration.generator(
+            tree_lookup = template_tree_lookup,
+            substitutions = [{'declined': list_tools.replace([['cloze','det'], ['lexical', 'n']])}],
+        ) for demonstration in demonstrations],
+        defaults.override(
+            (((  axis['number'] 
+               * possession_traversal 
+               * declension_noun_traversal 
+               * possessor_pronoun_traversal)
+              & possessor_possession_whitelist)
+             * constant['exclusive-possessor']  
+             * constant['familiar-possessor']
+            )
+            & noun_template_whitelist
+        ),
+        tag_templates ={
+            'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
+            'test'       : parse.term_from_termaxis('personal-possessive adefinite'),
         },
     ))
 

@@ -1,0 +1,92 @@
+*	*	*	*	*	*	nominative	nominative	vocative	vocative	accusative	accusative	genitive	genitive	dative	dative
+*	*	*	*	*	*	gothic	latin	gothic	latin	gothic	latin	gothic	latin	gothic	latin
+personal-possessor	singular-possessor	1-possessor		masculine	singular	𐌼𐌴𐌹𐌽𐌰𐍃	meinas	𐌼𐌴𐌹𐌽𐌰n𐌰	meinana	𐌼𐌴𐌹𐌽𐌰n𐌰	meinana	𐌼𐌴𐌹𐌽𐌰𐌹𐍃	meinais	𐌼𐌴𐌹𐌽𐌰𐌼𐌼𐌰	meinamma
+personal-possessor	singular-possessor	2-possessor		masculine	singular	𐌸𐌴𐌹𐌽𐌰𐍃	þeinas	𐌸𐌴𐌹𐌽𐌰n𐌰	þeinana	𐌸𐌴𐌹𐌽𐌰n𐌰	þeinana	𐌸𐌴𐌹𐌽𐌰𐌹𐍃	þeinais	𐌸𐌴𐌹𐌽𐌰𐌼𐌼𐌰	þeinamma
+personal-possessor	dual-possessor	1-possessor		masculine	singular	𐌿𐌲𐌺𐌰𐍂𐌰𐍃	**ugkaras	𐌿𐌲𐌺𐌰𐍂𐌰n𐌰	**ugkarana	𐌿𐌲𐌺𐌰𐍂𐌰n𐌰	**ugkarana	𐌿𐌲𐌺𐌰𐍂𐌰𐌹𐍃	**ugkarais	𐌿𐌲𐌺𐌰𐍂𐌰𐌼𐌼𐌰	**ugkaramma
+personal-possessor	dual-possessor	2-possessor		masculine	singular	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐍃	iggqaras	𐌹𐌲𐌲𐌵𐌰𐍂𐌰n𐌰	iggqarana	𐌹𐌲𐌲𐌵𐌰𐍂𐌰n𐌰	iggqarana	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹𐍃	iggqarais	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌼𐌼𐌰	iggqaramma
+personal-possessor	plural-possessor	1-possessor		masculine	singular	𐌿𐌽𐍃𐌰𐍂𐌰𐍃	unsaras	𐌿𐌽𐍃𐌰𐍂𐌰n𐌰	unsarana	𐌿𐌽𐍃𐌰𐍂𐌰n𐌰	unsarana	𐌿𐌽𐍃𐌰𐍂𐌰𐌹𐍃	unsarais	𐌿𐌽𐍃𐌰𐍂𐌰𐌼𐌼𐌰	unsaramma
+personal-possessor	plural-possessor	2-possessor		masculine	singular	𐌹𐌶𐍅𐌰𐍂𐌰𐍃	izwaras	𐌹𐌶𐍅𐌰𐍂𐌰n𐌰	izwarana	𐌹𐌶𐍅𐌰𐍂𐌰n𐌰	izwarana	𐌹𐌶𐍅𐌰𐍂𐌰𐌹𐍃	izwarais	𐌹𐌶𐍅𐌰𐍂𐌰𐌼𐌼𐌰	izwaramma
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	masculine	singular	𐌹𐍃𐍃	iss	𐌹𐍃𐌰n𐌰	isana	𐌹𐍃𐌰n𐌰	isana	𐌹𐍃𐌹𐍃	isis	𐌹𐍃𐌰𐌼𐌼𐌰	isamma
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	masculine	singular	𐌹𐌶𐍉𐍃𐍃	izōss	𐌹𐌶𐍉𐍃𐌰n𐌰	izōsana	𐌹𐌶𐍉𐍃𐌰n𐌰	izōsana	𐌹𐌶𐍉𐍃𐌹𐍃	izōsis	𐌹𐌶𐍉𐍃𐌰𐌼𐌼𐌰	izōsamma
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	masculine	singular	𐌹𐍃𐍃	iss	𐌹𐍃𐌰n𐌰	isana	𐌹𐍃𐌰n𐌰	isana	𐌹𐍃𐌹𐍃	isis	𐌹𐍃𐌰𐌼𐌼𐌰	isamma
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	masculine	singular	𐌹𐌶𐌴𐍃	izēs	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	masculine	singular	𐌹𐌶𐍉𐍃	izōs	𐌹𐌶𐍉𐌰n𐌰	izōana	𐌹𐌶𐍉𐌰n𐌰	izōana	𐌹𐌶𐍉𐌹𐍃	izōis	𐌹𐌶𐍉𐌰𐌼𐌼𐌰	izōamma
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	masculine	singular	𐌹𐌶𐌴𐍃	izēs	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	masculine	singular	𐌹𐌶𐌴𐍃	izēs	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	masculine	singular	𐌹𐌶𐍉𐍃	izōs	𐌹𐌶𐍉𐌰n𐌰	izōana	𐌹𐌶𐍉𐌰n𐌰	izōana	𐌹𐌶𐍉𐌹𐍃	izōis	𐌹𐌶𐍉𐌰𐌼𐌼𐌰	izōamma
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	masculine	singular	𐌹𐌶𐌴𐍃	izēs	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌰n𐌰	izēana	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	singular-possessor	1-possessor		masculine	plural	𐌼𐌴𐌹𐌽𐌰𐌹	meinaái	𐌼𐌴𐌹𐌽𐌰𐌹	meinaái	𐌼𐌴𐌹𐌽𐌰n𐍃	meinans	𐌼𐌴𐌹𐌽𐌰𐌹z𐌴	meinaáizē	𐌼𐌴𐌹𐌽𐌰𐌹𐌼	meinaáim
+personal-possessor	singular-possessor	2-possessor		masculine	plural	𐌸𐌴𐌹𐌽𐌰𐌹	þeinaái	𐌸𐌴𐌹𐌽𐌰𐌹	þeinaái	𐌸𐌴𐌹𐌽𐌰n𐍃	þeinans	𐌸𐌴𐌹𐌽𐌰𐌹z𐌴	þeinaáizē	𐌸𐌴𐌹𐌽𐌰𐌹𐌼	þeinaáim
+personal-possessor	dual-possessor	1-possessor		masculine	plural	𐌿𐌲𐌺𐌰𐍂𐌰𐌹	**ugkaraái	𐌿𐌲𐌺𐌰𐍂𐌰𐌹	**ugkaraái	𐌿𐌲𐌺𐌰𐍂𐌰n𐍃	**ugkarans	𐌿𐌲𐌺𐌰𐍂𐌰𐌹z𐌴	**ugkaraáizē	𐌿𐌲𐌺𐌰𐍂𐌰𐌹𐌼	**ugkaraáim
+personal-possessor	dual-possessor	2-possessor		masculine	plural	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹	iggqaraái	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹	iggqaraái	𐌹𐌲𐌲𐌵𐌰𐍂𐌰n𐍃	iggqarans	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹z𐌴	iggqaraáizē	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹𐌼	iggqaraáim
+personal-possessor	plural-possessor	1-possessor		masculine	plural	𐌿𐌽𐍃𐌰𐍂𐌰𐌹	unsaraái	𐌿𐌽𐍃𐌰𐍂𐌰𐌹	unsaraái	𐌿𐌽𐍃𐌰𐍂𐌰n𐍃	unsarans	𐌿𐌽𐍃𐌰𐍂𐌰𐌹z𐌴	unsaraáizē	𐌿𐌽𐍃𐌰𐍂𐌰𐌹𐌼	unsaraáim
+personal-possessor	plural-possessor	2-possessor		masculine	plural	𐌹𐌶𐍅𐌰𐍂𐌰𐌹	izwaraái	𐌹𐌶𐍅𐌰𐍂𐌰𐌹	izwaraái	𐌹𐌶𐍅𐌰𐍂𐌰n𐍃	izwarans	𐌹𐌶𐍅𐌰𐍂𐌰𐌹z𐌴	izwaraáizē	𐌹𐌶𐍅𐌰𐍂𐌰𐌹𐌼	izwaraáim
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	masculine	plural	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰n𐍃	isans	𐌹𐍃𐌰𐌹z𐌴	isáizē	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	masculine	plural	𐌹𐌶𐍉𐍃𐌰𐌹	izōsái	𐌹𐌶𐍉𐍃𐌰𐌹	izōsái	𐌹𐌶𐍉𐍃𐌰n𐍃	izōsans	𐌹𐌶𐍉𐍃𐌰𐌹z𐌴	izōsáizē	𐌹𐌶𐍉𐍃𐌰𐌹𐌼	izōsáim
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	masculine	plural	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰n𐍃	isans	𐌹𐍃𐌰𐌹z𐌴	isáizē	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	masculine	plural	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰n𐍃	izēans	𐌹𐌶𐌴𐌰𐌹z𐌴	izēáizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	masculine	plural	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰n𐍃	izōans	𐌹𐌶𐍉𐌰𐌹z𐌴	izōáizē	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	masculine	plural	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰n𐍃	izēans	𐌹𐌶𐌴𐌰𐌹z𐌴	izēáizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	masculine	plural	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰n𐍃	izēans	𐌹𐌶𐌴𐌰𐌹z𐌴	izēáizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	masculine	plural	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰n𐍃	izōans	𐌹𐌶𐍉𐌰𐌹z𐌴	izōáizē	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	masculine	plural	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰n𐍃	izēans	𐌹𐌶𐌴𐌰𐌹z𐌴	izēáizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	singular-possessor	1-possessor		neuter	singular	𐌼𐌴𐌹𐌽𐌰(𐍄𐌰)	meina(ta)	𐌼𐌴𐌹𐌽𐌰(𐍄𐌰)	meina(ta)	𐌼𐌴𐌹𐌽𐌰(𐍄𐌰)	meina(ta)	𐌼𐌴𐌹𐌽𐌰𐌹𐍃	meinais	𐌼𐌴𐌹𐌽𐌰𐌼𐌼𐌰	meinamma
+personal-possessor	singular-possessor	2-possessor		neuter	singular	𐌸𐌴𐌹𐌽𐌰(𐍄𐌰)	þeina(ta)	𐌸𐌴𐌹𐌽𐌰(𐍄𐌰)	þeina(ta)	𐌸𐌴𐌹𐌽𐌰(𐍄𐌰)	þeina(ta)	𐌸𐌴𐌹𐌽𐌰𐌹𐍃	þeinais	𐌸𐌴𐌹𐌽𐌰𐌼𐌼𐌰	þeinamma
+personal-possessor	dual-possessor	1-possessor		neuter	singular	𐌿𐌲𐌺𐌰𐍂𐌰(𐍄𐌰)	**ugkara(ta)	𐌿𐌲𐌺𐌰𐍂𐌰(𐍄𐌰)	**ugkara(ta)	𐌿𐌲𐌺𐌰𐍂𐌰(𐍄𐌰)	**ugkara(ta)	𐌿𐌲𐌺𐌰𐍂𐌰𐌹𐍃	**ugkarais	𐌿𐌲𐌺𐌰𐍂𐌰𐌼𐌼𐌰	**ugkaramma
+personal-possessor	dual-possessor	2-possessor		neuter	singular	𐌹𐌲𐌲𐌵𐌰𐍂𐌰(𐍄𐌰)	iggqara(ta)	𐌹𐌲𐌲𐌵𐌰𐍂𐌰(𐍄𐌰)	iggqara(ta)	𐌹𐌲𐌲𐌵𐌰𐍂𐌰(𐍄𐌰)	iggqara(ta)	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹𐍃	iggqarais	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌼𐌼𐌰	iggqaramma
+personal-possessor	plural-possessor	1-possessor		neuter	singular	𐌿𐌽𐍃𐌰𐍂𐌰(𐍄𐌰)	unsara(ta)	𐌿𐌽𐍃𐌰𐍂𐌰(𐍄𐌰)	unsara(ta)	𐌿𐌽𐍃𐌰𐍂𐌰(𐍄𐌰)	unsara(ta)	𐌿𐌽𐍃𐌰𐍂𐌰𐌹𐍃	unsarais	𐌿𐌽𐍃𐌰𐍂𐌰𐌼𐌼𐌰	unsaramma
+personal-possessor	plural-possessor	2-possessor		neuter	singular	𐌹𐌶𐍅𐌰𐍂𐌰(𐍄𐌰)	izwara(ta)	𐌹𐌶𐍅𐌰𐍂𐌰(𐍄𐌰)	izwara(ta)	𐌹𐌶𐍅𐌰𐍂𐌰(𐍄𐌰)	izwara(ta)	𐌹𐌶𐍅𐌰𐍂𐌰𐌹𐍃	izwarais	𐌹𐌶𐍅𐌰𐍂𐌰𐌼𐌼𐌰	izwaramma
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	neuter	singular	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃𐌹𐍃	isis	𐌹𐍃𐌰𐌼𐌼𐌰	isamma
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	neuter	singular	𐌹𐌶𐍉𐍃(𐌰𐍄𐌰)	izōs(ata)	𐌹𐌶𐍉𐍃(𐌰𐍄𐌰)	izōs(ata)	𐌹𐌶𐍉𐍃(𐌰𐍄𐌰)	izōs(ata)	𐌹𐌶𐍉𐍃𐌹𐍃	izōsis	𐌹𐌶𐍉𐍃𐌰𐌼𐌼𐌰	izōsamma
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	neuter	singular	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃(𐌰𐍄𐌰)	is(ata)	𐌹𐍃𐌹𐍃	isis	𐌹𐍃𐌰𐌼𐌼𐌰	isamma
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	neuter	singular	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	neuter	singular	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉𐌹𐍃	izōis	𐌹𐌶𐍉𐌰𐌼𐌼𐌰	izōamma
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	neuter	singular	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	neuter	singular	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	neuter	singular	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉(𐌰𐍄𐌰)	izō(ata)	𐌹𐌶𐍉𐌹𐍃	izōis	𐌹𐌶𐍉𐌰𐌼𐌼𐌰	izōamma
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	neuter	singular	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴(𐌰𐍄𐌰)	izē(ata)	𐌹𐌶𐌴𐌹𐍃	izēis	𐌹𐌶𐌴𐌰𐌼𐌼𐌰	izēamma
+personal-possessor	singular-possessor	1-possessor		neuter	plural	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰𐌹z𐌴	meinaizē	𐌼𐌴𐌹𐌽𐌰𐌹𐌼	meinaáim
+personal-possessor	singular-possessor	2-possessor		neuter	plural	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰𐌹z𐌴	þeinaizē	𐌸𐌴𐌹𐌽𐌰𐌹𐌼	þeinaáim
+personal-possessor	dual-possessor	1-possessor		neuter	plural	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰𐌹z𐌴	**ugkaraizē	𐌿𐌲𐌺𐌰𐍂𐌰𐌹𐌼	**ugkaraáim
+personal-possessor	dual-possessor	2-possessor		neuter	plural	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹z𐌴	iggqaraizē	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹𐌼	iggqaraáim
+personal-possessor	plural-possessor	1-possessor		neuter	plural	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰𐌹z𐌴	unsaraizē	𐌿𐌽𐍃𐌰𐍂𐌰𐌹𐌼	unsaraáim
+personal-possessor	plural-possessor	2-possessor		neuter	plural	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰𐌹z𐌴	izwaraizē	𐌹𐌶𐍅𐌰𐍂𐌰𐌹𐌼	izwaraáim
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	neuter	plural	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰𐌹z𐌴	isaizē	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	neuter	plural	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰𐌹z𐌴	izōsaizē	𐌹𐌶𐍉𐍃𐌰𐌹𐌼	izōsáim
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	neuter	plural	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰𐌹z𐌴	isaizē	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	neuter	plural	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐌴	izēaizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	neuter	plural	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰𐌹z𐌴	izōaizē	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	neuter	plural	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐌴	izēaizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	neuter	plural	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐌴	izēaizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	neuter	plural	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰𐌹z𐌴	izōaizē	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	neuter	plural	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐌴	izēaizē	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	singular-possessor	1-possessor		feminine	singular	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰	meina	𐌼𐌴𐌹𐌽𐌰𐌹z𐍉𐍃	meinaáizōs	𐌼𐌴𐌹𐌽𐌰𐌹	meinaái
+personal-possessor	singular-possessor	2-possessor		feminine	singular	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰	þeina	𐌸𐌴𐌹𐌽𐌰𐌹z𐍉𐍃	þeinaáizōs	𐌸𐌴𐌹𐌽𐌰𐌹	þeinaái
+personal-possessor	dual-possessor	1-possessor		feminine	singular	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰	**ugkara	𐌿𐌲𐌺𐌰𐍂𐌰𐌹z𐍉𐍃	**ugkaraáizōs	𐌿𐌲𐌺𐌰𐍂𐌰𐌹	**ugkaraái
+personal-possessor	dual-possessor	2-possessor		feminine	singular	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰	iggqara	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹z𐍉𐍃	iggqaraáizōs	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹	iggqaraái
+personal-possessor	plural-possessor	1-possessor		feminine	singular	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰	unsara	𐌿𐌽𐍃𐌰𐍂𐌰𐌹z𐍉𐍃	unsaraáizōs	𐌿𐌽𐍃𐌰𐍂𐌰𐌹	unsaraái
+personal-possessor	plural-possessor	2-possessor		feminine	singular	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰	izwara	𐌹𐌶𐍅𐌰𐍂𐌰𐌹z𐍉𐍃	izwaraáizōs	𐌹𐌶𐍅𐌰𐍂𐌰𐌹	izwaraái
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	feminine	singular	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰𐌹z𐍉𐍃	isáizōs	𐌹𐍃𐌰𐌹	isái
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	feminine	singular	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰	izōsa	𐌹𐌶𐍉𐍃𐌰𐌹z𐍉𐍃	izōsáizōs	𐌹𐌶𐍉𐍃𐌰𐌹	izōsái
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	feminine	singular	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰	isa	𐌹𐍃𐌰𐌹z𐍉𐍃	isáizōs	𐌹𐍃𐌰𐌹	isái
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	feminine	singular	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐍉𐍃	izēáizōs	𐌹𐌶𐌴𐌰𐌹	izēái
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	feminine	singular	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰𐌹z𐍉𐍃	izōáizōs	𐌹𐌶𐍉𐌰𐌹	izōái
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	feminine	singular	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐍉𐍃	izēáizōs	𐌹𐌶𐌴𐌰𐌹	izēái
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	feminine	singular	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐍉𐍃	izēáizōs	𐌹𐌶𐌴𐌰𐌹	izēái
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	feminine	singular	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰	izōa	𐌹𐌶𐍉𐌰𐌹z𐍉𐍃	izōáizōs	𐌹𐌶𐍉𐌰𐌹	izōái
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	feminine	singular	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰	izēa	𐌹𐌶𐌴𐌰𐌹z𐍉𐍃	izēáizōs	𐌹𐌶𐌴𐌰𐌹	izēái
+personal-possessor	singular-possessor	1-possessor		feminine	plural	𐌼𐌴𐌹𐌽𐌰𐍉𐍃	meinaōs	𐌼𐌴𐌹𐌽𐌰𐍉𐍃	meinaōs	𐌼𐌴𐌹𐌽𐌰𐍉𐍃	meinaōs	𐌼𐌴𐌹𐌽𐌰𐌹	meinaái	𐌼𐌴𐌹𐌽𐌰𐌹𐌼	meinaáim
+personal-possessor	singular-possessor	2-possessor		feminine	plural	𐌸𐌴𐌹𐌽𐌰𐍉𐍃	þeinaōs	𐌸𐌴𐌹𐌽𐌰𐍉𐍃	þeinaōs	𐌸𐌴𐌹𐌽𐌰𐍉𐍃	þeinaōs	𐌸𐌴𐌹𐌽𐌰𐌹	þeinaái	𐌸𐌴𐌹𐌽𐌰𐌹𐌼	þeinaáim
+personal-possessor	dual-possessor	1-possessor		feminine	plural	𐌿𐌲𐌺𐌰𐍂𐌰𐍉𐍃	**ugkaraōs	𐌿𐌲𐌺𐌰𐍂𐌰𐍉𐍃	**ugkaraōs	𐌿𐌲𐌺𐌰𐍂𐌰𐍉𐍃	**ugkaraōs	𐌿𐌲𐌺𐌰𐍂𐌰𐌹	**ugkaraái	𐌿𐌲𐌺𐌰𐍂𐌰𐌹𐌼	**ugkaraáim
+personal-possessor	dual-possessor	2-possessor		feminine	plural	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐍉𐍃	iggqaraōs	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐍉𐍃	iggqaraōs	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐍉𐍃	iggqaraōs	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹	iggqaraái	𐌹𐌲𐌲𐌵𐌰𐍂𐌰𐌹𐌼	iggqaraáim
+personal-possessor	plural-possessor	1-possessor		feminine	plural	𐌿𐌽𐍃𐌰𐍂𐌰𐍉𐍃	unsaraōs	𐌿𐌽𐍃𐌰𐍂𐌰𐍉𐍃	unsaraōs	𐌿𐌽𐍃𐌰𐍂𐌰𐍉𐍃	unsaraōs	𐌿𐌽𐍃𐌰𐍂𐌰𐌹	unsaraái	𐌿𐌽𐍃𐌰𐍂𐌰𐌹𐌼	unsaraáim
+personal-possessor	plural-possessor	2-possessor		feminine	plural	𐌹𐌶𐍅𐌰𐍂𐌰𐍉𐍃	izwaraōs	𐌹𐌶𐍅𐌰𐍂𐌰𐍉𐍃	izwaraōs	𐌹𐌶𐍅𐌰𐍂𐌰𐍉𐍃	izwaraōs	𐌹𐌶𐍅𐌰𐍂𐌰𐌹	izwaraái	𐌹𐌶𐍅𐌰𐍂𐌰𐌹𐌼	izwaraáim
+personal-possessor	singular-possessor	3-possessor	masculine-possessor	feminine	plural	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	singular-possessor	3-possessor	feminine-possessor	feminine	plural	𐌹𐌶𐍉𐍃𐍉𐍃	izōsōs	𐌹𐌶𐍉𐍃𐍉𐍃	izōsōs	𐌹𐌶𐍉𐍃𐍉𐍃	izōsōs	𐌹𐌶𐍉𐍃𐌰𐌹	izōsái	𐌹𐌶𐍉𐍃𐌰𐌹𐌼	izōsáim
+personal-possessor	singular-possessor	3-possessor	neuter-possessor	feminine	plural	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐍉𐍃	isōs	𐌹𐍃𐌰𐌹	isái	𐌹𐍃𐌰𐌹𐌼	isáim
+personal-possessor	dual-possessor	3-possessor	masculine-possessor	feminine	plural	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	dual-possessor	3-possessor	feminine-possessor	feminine	plural	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	dual-possessor	3-possessor	neuter-possessor	feminine	plural	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	masculine-possessor	feminine	plural	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
+personal-possessor	plural-possessor	3-possessor	feminine-possessor	feminine	plural	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐍉𐍃	izōōs	𐌹𐌶𐍉𐌰𐌹	izōái	𐌹𐌶𐍉𐌰𐌹𐌼	izōáim
+personal-possessor	plural-possessor	3-possessor	neuter-possessor	feminine	plural	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐍉𐍃	izēōs	𐌹𐌶𐌴𐌰𐌹	izēái	𐌹𐌶𐌴𐌰𐌹𐌼	izēáim
