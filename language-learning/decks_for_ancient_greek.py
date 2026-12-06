@@ -149,9 +149,7 @@ foreign_language = Language(
     rule_tools,
     RuleFormatting(),
     substitutions = [
-        # {'n': definiteness}, 
-        # sources stress that the language had no definite articles,
-        # though Gothic had a demonstrative that could function as one
+        {'n': definiteness}, # Ancient Greek needs annotations to simplify the definition of articles
     ]
 )
 
@@ -599,7 +597,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/ancient-greek/finite-conjugation.html', 
+deck_path = 'flashcards/ancient-greek'
+deck_format = 'html'
+
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -616,7 +617,7 @@ write('flashcards/ancient-greek/finite-conjugation.html',
     ))
 
 """
-write('flashcards/ancient-greek/participle-declension.html', 
+write(f'{deck_path}/participle-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -638,7 +639,7 @@ write('flashcards/ancient-greek/participle-declension.html',
     ))
 """
 
-write('flashcards/ancient-greek/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -658,7 +659,7 @@ write('flashcards/ancient-greek/adpositions.html',
         },
     ))
 
-write('flashcards/ancient-greek/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -676,7 +677,7 @@ write('flashcards/ancient-greek/lexical-noun-declension.html',
     ))
 
 
-write('flashcards/ancient-greek/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -692,7 +693,7 @@ write('flashcards/ancient-greek/pronoun-declension.html',
         },
     ))
 
-# write('flashcards/ancient-greek/adjective-agreement.html', 
+# wfrite('{deck_path}/adjective-agreement.{deck_format}', 
 #     deck_generation.generate(
 #         [demonstration.generator(
 #             tree_lookup = template_tree_lookup,
@@ -711,7 +712,7 @@ write('flashcards/ancient-greek/pronoun-declension.html',
 #         },
 #     ))
 
-write('flashcards/ancient-greek/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

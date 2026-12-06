@@ -432,7 +432,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/romance/italian/finite-conjugation.html', 
+deck_path = 'flashcards/romance/italian'
+deck_format = 'html'
+
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -448,7 +451,7 @@ write('flashcards/romance/italian/finite-conjugation.html',
         },
     ))
 
-write('flashcards/romance/italian/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -468,7 +471,7 @@ write('flashcards/romance/italian/adpositions.html',
         },
     ))
 
-write('flashcards/romance/italian/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -485,7 +488,7 @@ write('flashcards/romance/italian/pronoun-declension.html',
         },
     ))
 
-write('flashcards/romance/italian/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -506,7 +509,7 @@ write('flashcards/romance/italian/adjective-agreement.html',
         },
     ))
 
-write('flashcards/romance/italian/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

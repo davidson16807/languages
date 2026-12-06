@@ -148,7 +148,9 @@ foreign_language = Language(
     rule_tools,
     RuleFormatting(),
     substitutions = [
-        {'n': definiteness}, # Gothic needs annotations to simplify the definition of articles
+        # {'n': definiteness}, 
+        # sources stress that the language had no definite articles,
+        # though Gothic had a demonstrative that could function as one
     ]
 )
 
@@ -448,9 +450,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-foreign_folder = 'germanic/gothic'
+deck_path = 'flashcards/germanic/gothic'
+deck_format = 'html'
 
-write(f'flashcards/{foreign_folder}/finite-conjugation.html', 
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -467,7 +470,7 @@ write(f'flashcards/{foreign_folder}/finite-conjugation.html',
         },
     ))
 
-write(f'flashcards/{foreign_folder}/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -487,7 +490,7 @@ write(f'flashcards/{foreign_folder}/adpositions.html',
         },
     ))
 
-write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -504,7 +507,7 @@ write(f'flashcards/{foreign_folder}/lexical-noun-declension.html',
         },
     ))
 
-write(f'flashcards/{foreign_folder}/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -520,7 +523,7 @@ write(f'flashcards/{foreign_folder}/pronoun-declension.html',
         },
     ))
 
-write(f'flashcards/{foreign_folder}/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -542,7 +545,7 @@ write(f'flashcards/{foreign_folder}/adjective-agreement.html',
         },
     ))
 
-write(f'flashcards/{foreign_folder}/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

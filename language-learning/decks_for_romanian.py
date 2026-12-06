@@ -450,7 +450,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/romance/romanian/finite-conjugation.html', 
+deck_path = 'flashcards/romance/romanian'
+deck_format = 'html'
+
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -466,7 +469,7 @@ write('flashcards/romance/romanian/finite-conjugation.html',
         },
     ))
 
-write('flashcards/romance/romanian/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -486,7 +489,7 @@ write('flashcards/romance/romanian/adpositions.html',
         },
     ))
 
-write('flashcards/romance/romanian/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -503,7 +506,7 @@ write('flashcards/romance/romanian/lexical-noun-declension.html',
         },
     ))
 
-write('flashcards/romance/romanian/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -520,7 +523,7 @@ write('flashcards/romance/romanian/pronoun-declension.html',
         },
     ))
 
-write('flashcards/romance/romanian/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -541,7 +544,7 @@ write('flashcards/romance/romanian/adjective-agreement.html',
         },
     ))
 
-write('flashcards/romance/romanian/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

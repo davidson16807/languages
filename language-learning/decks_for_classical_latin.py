@@ -525,7 +525,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/romance/latin/nonfinite-conjugation.html', 
+deck_path = 'flashcards/romance/latin'
+deck_format = 'html'
+
+write(f'{deck_path}/nonfinite-conjugation.{deck_format}', 
     deck_generation.generate(
         [
             emoji_demonstration.generator(),
@@ -551,7 +554,7 @@ write('flashcards/romance/latin/nonfinite-conjugation.html',
         },
     ))
 
-write('flashcards/romance/latin/finite-conjugation.html', 
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -567,7 +570,7 @@ write('flashcards/romance/latin/finite-conjugation.html',
         },
     ))
 
-write('flashcards/romance/latin/participle-declension.html', 
+write(f'{deck_path}/participle-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -589,7 +592,7 @@ write('flashcards/romance/latin/participle-declension.html',
         },
     ))
 
-write('flashcards/romance/latin/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -609,7 +612,7 @@ write('flashcards/romance/latin/adpositions.html',
         },
     ))
 
-write('flashcards/romance/latin/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -627,7 +630,7 @@ write('flashcards/romance/latin/lexical-noun-declension.html',
     ))
 
 
-write('flashcards/romance/latin/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -644,7 +647,7 @@ write('flashcards/romance/latin/pronoun-declension.html',
         },
     ))
 
-write('flashcards/romance/latin/correlative-declension.html', 
+write(f'{deck_path}/correlative-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -661,7 +664,7 @@ write('flashcards/romance/latin/correlative-declension.html',
         },
     ))
 
-write('flashcards/romance/latin/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -681,7 +684,7 @@ write('flashcards/romance/latin/adjective-agreement.html',
         },
     ))
 
-write('flashcards/romance/latin/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

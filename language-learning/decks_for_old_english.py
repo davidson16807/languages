@@ -483,7 +483,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/germanic/old-english/finite-conjugation.html', 
+deck_path = 'flashcards/germanic/old-english'
+deck_format = 'html'
+
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -500,7 +503,7 @@ write('flashcards/germanic/old-english/finite-conjugation.html',
     ))
 
 """
-write('flashcards/germanic/old-english/participle-declension.html', 
+write(f'{deck_path}/participle-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -522,7 +525,7 @@ write('flashcards/germanic/old-english/participle-declension.html',
     ))
 """
 
-write('flashcards/germanic/old-english/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -542,7 +545,7 @@ write('flashcards/germanic/old-english/adpositions.html',
         },
     ))
 
-write('flashcards/germanic/old-english/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -558,7 +561,7 @@ write('flashcards/germanic/old-english/lexical-noun-declension.html',
         },
     ))
 
-write('flashcards/germanic/old-english/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -575,7 +578,7 @@ write('flashcards/germanic/old-english/pronoun-declension.html',
         },
     ))
 
-write('flashcards/germanic/old-english/correlative-declension.html', 
+write(f'{deck_path}/correlative-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -592,7 +595,7 @@ write('flashcards/germanic/old-english/correlative-declension.html',
         },
     ))
 
-write('flashcards/germanic/old-english/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -612,7 +615,7 @@ write('flashcards/germanic/old-english/adjective-agreement.html',
         },
     ))
 
-write('flashcards/germanic/old-english/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

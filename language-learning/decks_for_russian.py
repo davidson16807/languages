@@ -575,7 +575,10 @@ declension_noun_traversal = (
 
 # DECK #
 
-write('flashcards/slavic/russian/finite-conjugation.html', 
+deck_path = 'flashcards/slavic/russian'
+deck_format = 'html'
+
+write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -593,7 +596,7 @@ write('flashcards/slavic/russian/finite-conjugation.html',
     ))
 
 """
-write('flashcards/slavic/russian/participle-declension.html', 
+write(f'{deck_path}/participle-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = UniformDictLookup(
@@ -615,7 +618,7 @@ write('flashcards/slavic/russian/participle-declension.html',
     ))
 """
 
-write('flashcards/slavic/russian/adpositions.html', 
+write(f'{deck_path}/adpositions.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -635,7 +638,7 @@ write('flashcards/slavic/russian/adpositions.html',
         },
     ))
 
-write('flashcards/slavic/russian/lexical-noun-declension.html',
+write(f'{deck_path}/lexical-noun-declension.{deck_format}',
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -653,7 +656,7 @@ write('flashcards/slavic/russian/lexical-noun-declension.html',
     ))
 
 
-write('flashcards/slavic/russian/pronoun-declension.html', 
+write(f'{deck_path}/pronoun-declension.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -670,7 +673,7 @@ write('flashcards/slavic/russian/pronoun-declension.html',
         },
     ))
 
-write('flashcards/slavic/russian/adjective-agreement.html', 
+write(f'{deck_path}/adjective-agreement.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,
@@ -689,7 +692,7 @@ write('flashcards/slavic/russian/adjective-agreement.html',
         },
     ))
 
-write('flashcards/slavic/russian/pronoun-possessives.html', 
+write(f'{deck_path}/pronoun-possessives.{deck_format}', 
     deck_generation.generate(
         [demonstration.generator(
             tree_lookup = template_tree_lookup,

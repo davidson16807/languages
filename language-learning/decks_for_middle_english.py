@@ -398,8 +398,8 @@ declension_noun_traversal = (
 
 # DECK #
 
-deck_format = 'html'
 deck_path = 'flashcards/germanic/middle-english'
+deck_format = 'html'
 
 write(f'{deck_path}/finite-conjugation.{deck_format}', 
     deck_generation.generate(
