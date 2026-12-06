@@ -4,7 +4,7 @@ start_time = time.time()
 
 from tools.labels import TermLabelEditing
 from tools.parsing import TermParsing
-from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup
+from tools.dictstores import DictSpace, UniformDictLookup, NestedDictLookup, DictLookup
 from tools.regular import RegularInflectionFallbackLookup, RegularTagpointFallbackLookup
 from tools.dictbundles import DictBundles
 from tools.indexing import DictTupleIndexing
@@ -333,6 +333,23 @@ gender_agreement_traversal = parse.tokenpath(
     neuter     animal
     ''')
 
+definiteness_traversal = parse.termpath(
+    'definiteness_traversal',
+    'definiteness',
+    '''
+    definite
+    indefinite
+    ''')
+
+# adjectives take the weak declension when definite and the strong declension otherwise
+definiteness_strength_lookup = DictLookup(
+    'definiteness-strength',
+    DictTupleIndexing(['definiteness']),
+    {
+        ('definite',):   {'strength':'weak'},
+        ('indefinite',): {'strength':'strong'},
+    })
+
 noun_gender_lookup = (
     noun_gender_population.index([
         *noun_gender_annotation.annotate(
@@ -516,14 +533,15 @@ write(f'flashcards/{foreign_folder}/adjective-agreement.html',
             ((  axis['number']
              * gender_agreement_traversal
              * declension_noun_traversal
+             * definiteness_strength_lookup(definiteness_traversal)
              * axis['degree']
              * axis['adjective'])
-            & noun_template_whitelist) 
+            & noun_template_whitelist)
             - constant['dual']
         ),
         tag_templates ={
             'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
-            'test'       : parse.term_from_termaxis('lexical definite'),
+            'test'       : parse.term_from_termaxis('lexical'),
         },
     ))
 

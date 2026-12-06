@@ -592,8 +592,9 @@ write('flashcards/germanic/old-english/adjective-agreement.html',
             ((  axis['number']
              * gender_agreement_traversal
              * declension_noun_traversal
+             * axis['strength']
              * axis['adjective'])
-            & noun_template_whitelist) 
+            & noun_template_whitelist)
         ),
         tag_templates ={
             'dummy'      : parse.term_from_termaxis('lexical 3 singular'),
