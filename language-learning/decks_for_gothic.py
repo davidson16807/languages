@@ -134,6 +134,8 @@ foreign_language = Language(
             declension_population.index([
                 *lexical_noun_annotation.annotate(
                     tsv_parsing.rows('data/inflection/indo-european/germanic/gothic/adjective-agreements.tsv')),
+                *possessive_pronoun_annotation.annotate(
+                    tsv_parsing.rows('data/inflection/indo-european/germanic/gothic/pronoun-possessives.tsv')),
             ])),
     ),
     RuleSyntax(
@@ -444,6 +446,8 @@ declension_noun_traversal = (
         & template_verb_whitelist))
 )
 
+# DECK #
+
 foreign_folder = 'germanic/gothic'
 
 write(f'flashcards/{foreign_folder}/finite-conjugation.html', 
@@ -552,6 +556,7 @@ write(f'flashcards/{foreign_folder}/pronoun-possessives.html',
               & possessor_possession_whitelist)
              * constant['exclusive-possessor']  
              * constant['familiar-possessor']
+             - constant['dual']
             )
             & noun_template_whitelist
         ),
