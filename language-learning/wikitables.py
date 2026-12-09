@@ -54,7 +54,7 @@ def rows_from_table(table):
                         cells[(x+dx, y+dy, z)] = line
     extent = lambda i: max([0, *[key[i]+1 for key in cells]])
     return [[cells.get((x, y, z), '') for x in range(extent(0)) for z in range(extent(2))]
-            for y in range(extent(1))]
+        for y in range(len(nodes_from_node(table, {NodeKind.TABLE_ROW})))]
 
 class WikiTables:
     def __init__(self, wtp):
